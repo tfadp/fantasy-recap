@@ -1,0 +1,130 @@
+MOP — 2026 Week 12
+
+SCOREBOARD
+  NJIGGAS 144.77 def. Kindofblue 101.59  (by 43.18)
+  Based God 145.89 def. BaruchAtahAdonai M. 117.24  (by 28.65)
+  LLTM for commish  165.66 def. i jus went up in my Price 94.11  (by 71.55)
+  #surfordrown 161.22 def. T-Mac n CMCheese 160.99  (by 0.23)
+  Olave me or Hate me… 108.5 def. All Hail the Robot Buddha 99.04  (by 9.46)
+  I want Moore 121.62 def. Windsor Terror 84.22  (by 37.4)
+
+THE WEEK IN ONE GLANCE
+  high: LLTM for commish  165.66
+  low:  Windsor Terror 84.22
+  league average: 125.4
+  closest: #surfordrown over T-Mac n CMCheese by 0.23
+  blowout: LLTM for commish  over i jus went up in my Price by 71.55
+  upset: Based God (115.48 avg) beat BaruchAtahAdonai M. (136.73 avg), 145.89 to 117.24
+  unlucky: T-Mac n CMCheese scored 160.99 and still lost to #surfordrown (161.22); that score would have beaten 9 of the other 11 teams
+  lucky:   Olave me or Hate me… won with just 108.5 against All Hail the Robot Buddha's 99.04
+
+PLAYERS
+    48.2  Jahmyr Gibbs (RB, I want Moore)
+    44.0  Chuba Hubbard (RB, LLTM for commish )
+    43.0  DeVonta Smith (WR, LLTM for commish )
+    42.0  Rhamondre Stevenson (RB, Based God)
+    33.3  Javonte Williams (RB, BaruchAtahAdonai M.)
+  worst start: Colston Loveland (TE) -0.5 for Windsor Terror
+
+BENCH LEGENDS (losing teams, single legal swap only)
+  Pittsburgh Steelers (26.75, jxllokreflo) - would have replaced Houston Texans (3.0) at DEF, +23.75
+  Carnell Tate (22.1, jxllokreflo) - would have replaced Ja'Marr Chase (2.5) at WR, +19.6
+  Aaron Jones Sr. (14.0, tfadp) - would have replaced Dallas Goedert (1.9) at FLEX, +12.1
+  Cooper Kupp (13.8, tfadp) - would have replaced Dallas Goedert (1.9) at FLEX, +11.9
+  Germie Bernard (6.8, soneal718) - would have replaced Xavier Hutchinson (2.1) at WR, +4.7
+  Will Shipley (4.6, oliverslater) - would have replaced Saquon Barkley (0.7) at RB, +3.9
+  Kenny Gainwell (6.3, RobotBuddha) - would have replaced Darren Waller (2.4) at FLEX, +3.9
+  Jadarian Price (4.4, oliverslater) - would have replaced Saquon Barkley (0.7) at RB, +3.7
+  NOT a flip: BaruchAtahAdonai M. only clears 145.89 with a full optimal lineup (165.29), which is several swaps. Do not write this as could-have-won.
+
+STARTED NOBODY
+  All Hail the Robot Buddha left DEF empty and took a 0 there (L by 9.46)
+
+STUDS WHO FAILED (played, under 50% of this week's positional median)
+  Colston Loveland (TE, Windsor Terror) -0.5 vs TE median 4.0 = -12.5%, Out now - listed after the game, so he got hurt in it or since; he was active at kickoff
+  Saquon Barkley (RB, i jus went up in my Price) 0.7 vs RB median 16.5 = 4.2%, Questionable now - listed after the game, so he got hurt in it or since; he was active at kickoff
+  Breece Hall (RB, Windsor Terror) 2.3 vs RB median 16.5 = 13.9%
+  Xavier Hutchinson (WR, Windsor Terror) 2.1 vs WR median 11.7 = 17.9%
+  Josh Downs (WR, All Hail the Robot Buddha) 2.3 vs WR median 11.7 = 19.7%
+  Ja'Marr Chase (WR, BaruchAtahAdonai M.) 2.5 vs WR median 11.7 = 21.4%
+  Bo Nix (QB, i jus went up in my Price) 3.46 vs QB median 15.32 = 22.6%
+  Chase Brown (RB, I want Moore) 4.0 vs RB median 16.5 = 24.2%
+
+STARTED A ZERO (bye, inactive or scratched; not a bust, a lineup problem)
+  Olave me or Hate me… started Bhayshul Tuten (RB) [Out as of today, not necessarily at kickoff] for 0.0
+
+CALL THE DOCTOR (bottom scorers)
+  Windsor Terror (4-8, 84.22) - rank 12/12 this week; here for: one of the week's lowest scores
+  i jus went up in my Price (1-11, 94.11) - rank 11/12 this week; here for: one of the week's lowest scores, record (1-11)
+  All Hail the Robot Buddha (2-10, 99.04) - rank 10/12 this week; here for: one of the week's lowest scores, record (2-10)
+
+TOILET BOWL: Windsor Terror 84.22
+
+WAIVER WIRE GENIUS (started, 10+, top-3 or swung the game)
+  xainshawty -> Michael Mayer 18.3 (bigger than the 0.23 margin)
+  zazach -> Cleveland Browns 11.0 (bigger than the 9.46 margin)
+
+STANDINGS
+   1. I want Moore  10-2  PF 1483.73  PA 1236.05
+   2. NJIGGAS  9-3  PF 1661.77  PA 1332.96
+   3. Kindofblue  8-4  PF 1332.12  PA 1332.94
+   4. BaruchAtahAdonai M.  7-5  PF 1621.23  PA 1358.97
+   5. #surfordrown  7-5  PF 1432.82  PA 1466.68  (up 1)
+   6. Based God  7-5  PF 1416.12  PA 1406.41  (up 1)
+   7. T-Mac n CMCheese  6-6  PF 1603.09  PA 1438.25  (down 2)
+   8. Olave me or Hate me…  6-6  PF 1398.9  PA 1356.69
+   9. LLTM for commish   5-7  PF 1362.97  PA 1467.05  (up 1)
+  10. Windsor Terror  4-8  PF 1464.2  PA 1591.12  (down 1)
+  11. All Hail the Robot Buddha  2-10  PF 1245.4  PA 1577.29
+  12. i jus went up in my Price  1-11  PF 1056.79  PA 1514.73
+
+STREAKS
+  I want Moore: 6 straight wins  (WWLWWLWWWWWW)
+  NJIGGAS: 4 straight wins  (LWWLWWWLWWWW)
+  LLTM for commish : 2 straight wins  (WWLWLLLLLLWW)
+  i jus went up in my Price: 9 straight losses  (LLWLLLLLLLLL)
+  All Hail the Robot Buddha: 4 straight losses  (LWLLLLLWLLLL)
+  T-Mac n CMCheese: 2 straight losses  (LWLWLLWWWWLL)
+
+HISTORY (39 prior weeks on record)
+  LLTM for commish 's 165.66 is the best since NJIGGAS put up 171.71 in 2026 week 10
+
+WAIVER PICKUPS, BY POINTS SCORED THIS WEEK
+  1. Michael Mayer (xainshawty, 11/29) — 18.3 points (started at TE)
+  2. J.J. McCarthy (bbasse3267, 11/27) — 13.62 points (started at QB)
+  3. New England Patriots (bbasse3267, 11/25) — 12.75 points (started at DEF)
+  4. Cleveland Browns (zazach, 11/25) — 11.0 points (started at DEF)
+  5. Josh Cameron (juliansryan, 11/27) — 10.8 points (started at FLEX)
+  6. Chicago Bears (RobotBuddha, 11/26) — 1.75 points (benched)
+  7. Brian Thomas Jr. (soneal718, 11/27) — 1.7 points (benched)
+  8. Tai Felton (soneal718, 11/25) — 1.1 points (benched)
+  9. Brandon Aiyuk (yogz, 11/25) — 0.0 points (benched)
+  best add: Michael Mayer — 18.3 for xainshawty
+  worst add: Josh Cameron — started at FLEX, 10.8 for juliansryan
+
+POWER RANKINGS (through this week)
+1. NJIGGAS — 86.0 (–)   [record 9-3]
+2. T-Mac n CMCheese — 72.1 (↑2)   [record 6-6]
+3. BaruchAtahAdonai M. — 72.1 (↓1)   [record 7-5]
+4. I want Moore — 66.6 (↓1)   [record 10-2]
+5. LLTM for commish  — 55.7 (↑3)   [record 5-7]
+6. Windsor Terror — 50.2 (↓1)   [record 4-8]
+7. #surfordrown — 49.4 (↑3)   [record 7-5]
+8. Olave me or Hate me… — 48.2 (↓2)   [record 6-6]
+9. Based God — 47.1 (–)   [record 7-5]
+10. Kindofblue — 39.9 (↓3)   [record 8-4]
+11. All Hail the Robot Buddha — 19.3 (–)   [record 2-10]
+12. i jus went up in my Price — 6.0 (–)   [record 1-11]
+
+MOVES
+  free_agent: Michael Mayer to #surfordrown; dropped Tre' Harris off #surfordrown
+  free_agent: J.J. McCarthy to NJIGGAS; dropped Alvin Kamara off NJIGGAS
+  free_agent: Brian Thomas Jr. to Windsor Terror; dropped Pat Bryant off Windsor Terror
+  free_agent: Josh Cameron to Based God; dropped Evan Engram off Based God
+  free_agent: Chicago Bears to All Hail the Robot Buddha; dropped Detroit Lions off All Hail the Robot Buddha
+  free_agent: Evan Engram to Based God; dropped Sione Vaki off Based God
+  free_agent: Cleveland Browns to Olave me or Hate me…; dropped Dallas Cowboys off Olave me or Hate me…
+  free_agent: Brandon Aiyuk to LLTM for commish ; dropped Ja'Kobi Lane off LLTM for commish 
+  free_agent: Tai Felton to Windsor Terror
+  free_agent: New England Patriots to NJIGGAS; dropped Chicago Bears off NJIGGAS
+  free_agent: Sione Vaki to Based God; dropped Michael Mayer off Based God
