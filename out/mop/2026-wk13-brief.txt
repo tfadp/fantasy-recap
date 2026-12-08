@@ -1,0 +1,138 @@
+MOP — 2026 Week 13
+
+SCOREBOARD
+  BaruchAtahAdonai M. 150.17 def. NJIGGAS 98.32  (by 51.85)
+  Kindofblue 133.48 def. LLTM for commish  99.35  (by 34.13)
+  T-Mac n CMCheese 168.42 def. Based God 79.19  (by 89.23)
+  i jus went up in my Price 135.42 def. All Hail the Robot Buddha 111.43  (by 23.99)
+  I want Moore 85.82 def. #surfordrown 82.33  (by 3.49)
+  Olave me or Hate me… 109.86 def. Windsor Terror 76.4  (by 33.46)
+
+THE WEEK IN ONE GLANCE
+  high: T-Mac n CMCheese 168.42
+  low:  Windsor Terror 76.4
+  league average: 110.85
+  closest: I want Moore over #surfordrown by 3.49
+  blowout: T-Mac n CMCheese over Based God by 89.23
+  upset: i jus went up in my Price (88.07 avg) beat All Hail the Robot Buddha (103.78 avg), 135.42 to 111.43
+  unlucky: All Hail the Robot Buddha scored 111.43 and still lost to i jus went up in my Price (135.42); that score would have beaten 7 of the other 11 teams
+  lucky:   I want Moore won with just 85.82 against #surfordrown's 82.33
+
+PLAYERS
+    40.9  Justin Jefferson (WR, T-Mac n CMCheese)
+    31.5  Pat Bryant (WR, Kindofblue)
+    30.7  Carnell Tate (WR, BaruchAtahAdonai M.)
+    29.9  Rome Odunze (WR, i jus went up in my Price)
+   29.32  Brock Purdy (QB, NJIGGAS)
+  worst start: Cam Skattebo (RB) 0.0 for All Hail the Robot Buddha
+
+BENCH LEGENDS (losing teams, single legal swap only)
+  KC Concepcion Jr. (17.4, juliansryan) - would have replaced Josh Cameron (3.5) at FLEX, +13.9
+  Trevor Lawrence (13.56, soneal718) - would have replaced Jayden Daniels (0.4) at QB, +13.16
+  Darren Waller (12.1, RobotBuddha) - would have replaced Cooper Kupp (2.2) at FLEX, +9.9
+  Mack Hollins (9.2, soneal718) - would have replaced Germie Bernard (1.3) at FLEX, +7.9
+  Treylon Burks (9.6, RobotBuddha) - would have replaced Cooper Kupp (2.2) at FLEX, +7.4
+  DK Metcalf (9.9, bbasse3267) - would have replaced Jameson Williams (3.4) at WR, +6.5
+  Joe Milton (11.8, xainshawty) - would have replaced Sam Darnold (6.28) at QB, +5.52  WOULD HAVE FLIPPED THE GAME
+  Caleb Douglas (11.0, yogz) - would have replaced David Montgomery (7.9) at FLEX, +3.1
+
+STUDS WHO FAILED (played, under 50% of this week's positional median)
+  Washington Commanders (DEF, Kindofblue) -0.5 vs DEF median 7.38 = -6.8%
+  Jayden Daniels (QB, Windsor Terror) 0.4 vs QB median 15.26 = 2.6%, Out now - listed after the game, so he got hurt in it or since; he was active at kickoff
+  Germie Bernard (WR, Windsor Terror) 1.3 vs WR median 9.2 = 14.1%
+  Mike Gesicki (TE, LLTM for commish ) 2.2 vs TE median 10.8 = 20.4%
+  Chris Olave (WR, Olave me or Hate me…) 1.9 vs WR median 9.2 = 20.7%
+  Kyren Williams (RB, NJIGGAS) 2.5 vs RB median 11.8 = 21.2%, Questionable now - listed after the game, so he got hurt in it or since; he was active at kickoff
+  Jalen Coker (WR, #surfordrown) 2.0 vs WR median 9.2 = 21.7%
+  Cooper Kupp (WR, All Hail the Robot Buddha) 2.2 vs WR median 9.2 = 23.9%
+
+STARTED A ZERO (bye, inactive or scratched; not a bust, a lineup problem)
+  All Hail the Robot Buddha started Cam Skattebo (RB) [Out as of today, not necessarily at kickoff] for 0.0
+
+CALL THE DOCTOR (bottom scorers)
+  Windsor Terror (4-9, 76.4) - rank 12/12 this week; here for: one of the week's lowest scores
+  Based God (7-6, 79.19) - rank 11/12 this week; here for: one of the week's lowest scores
+  #surfordrown (7-6, 82.33) - rank 10/12 this week; here for: one of the week's lowest scores
+  i jus went up in my Price (2-11, 135.42) - rank 3/12 this week; here for: record (2-11)
+  All Hail the Robot Buddha (2-11, 111.43) - rank 5/12 this week; here for: record (2-11)
+
+TOILET BOWL: Windsor Terror 76.4
+
+WAIVER WIRE GENIUS (started, 10+, top-3 or swung the game)
+  xainshawty -> AJ Barner 16.6 (top-3 on roster)
+  yogz -> Philadelphia Eagles 14.75 (top-3 on roster)
+
+STANDINGS
+   1. I want Moore  11-2  PF 1569.55  PA 1318.38
+   2. NJIGGAS  9-4  PF 1760.09  PA 1483.13
+   3. Kindofblue  9-4  PF 1465.6  PA 1432.29
+   4. BaruchAtahAdonai M.  8-5  PF 1771.4  PA 1457.29
+   5. T-Mac n CMCheese  7-6  PF 1771.51  PA 1517.44  (up 2)
+   6. #surfordrown  7-6  PF 1515.15  PA 1552.5  (down 1)
+   7. Olave me or Hate me…  7-6  PF 1508.76  PA 1433.09  (up 1)
+   8. Based God  7-6  PF 1495.31  PA 1574.83  (down 2)
+   9. LLTM for commish   5-8  PF 1462.32  PA 1600.53
+  10. Windsor Terror  4-9  PF 1540.6  PA 1700.98
+  11. All Hail the Robot Buddha  2-11  PF 1356.83  PA 1712.71
+  12. i jus went up in my Price  2-11  PF 1192.21  PA 1626.16
+
+STREAKS
+  I want Moore: 7 straight wins  (WWLWWLWWWWWWW)
+  Olave me or Hate me…: 2 straight wins  (WWLLLWLWWLLWW)
+  All Hail the Robot Buddha: 5 straight losses  (LWLLLLLWLLLLL)
+  Windsor Terror: 2 straight losses  (LLLLWWLLWLWLL)
+
+HISTORY (40 prior weeks on record)
+  T-Mac n CMCheese's 168.42 is the best since NJIGGAS put up 171.71 in 2026 week 10
+
+WAIVER PICKUPS, BY POINTS SCORED THIS WEEK
+  1. Cam Ward (oliverslater, 12/02) — 26.1 points (benched)
+  2. AJ Barner (xainshawty, 12/02) — 16.6 points (started at TE)
+  3. Philadelphia Eagles (yogz, 12/02) — 14.75 points (started at DEF)
+  4. Emanuel Wilson (oliverslater, 12/06) — 11.2 points (benched)
+  5. Elic Ayomanor (oliverslater, 12/04) — 10.4 points (benched)
+  6. Mack Hollins (soneal718, 12/02) — 9.2 points (benched)
+  7. Marvin Harrison Jr. (yogz, 12/02) — 8.8 points (started at FLEX)
+  8. Buffalo Bills (juliansryan, 12/02) — 6.25 points (started at DEF)
+  9. Romeo Doubs (soneal718, 12/06) — 3.9 points (started at WR)
+  10. Tre' Harris (soneal718, 12/02) — 2.9 points (started at WR)
+  11. Cooper Kupp (RobotBuddha, 12/03) — 2.2 points (started at FLEX)
+  12. Rico Dowdle (xainshawty, 12/03) — 0.3 points (benched)
+  best add: AJ Barner — 16.6 for xainshawty
+  worst add: Cooper Kupp — started at FLEX, 2.2 for RobotBuddha
+
+POWER RANKINGS (through this week)
+1. T-Mac n CMCheese — 79.2 (↑1)   [record 7-6]
+2. BaruchAtahAdonai M. — 71.2 (↑1)   [record 8-5]
+3. NJIGGAS — 70.6 (↓2)   [record 9-4]
+4. I want Moore — 54.1 (–)   [record 11-2]
+5. #surfordrown — 48.0 (↑2)   [record 7-6]
+6. Kindofblue — 47.7 (↑4)   [record 9-4]
+7. Olave me or Hate me… — 46.0 (↑1)   [record 7-6]
+8. LLTM for commish  — 44.0 (↓3)   [record 5-8]
+9. Based God — 43.9 (–)   [record 7-6]
+10. Windsor Terror — 31.8 (↓4)   [record 4-9]
+11. All Hail the Robot Buddha — 25.7 (–)   [record 2-11]
+12. i jus went up in my Price — 15.3 (–)   [record 2-11]
+
+MOVES
+  free_agent: dropped Germie Bernard off Windsor Terror
+  free_agent: dropped Lamar Jackson off T-Mac n CMCheese
+  free_agent: dropped Samaje Perine off BaruchAtahAdonai M.
+  free_agent: Emanuel Wilson to i jus went up in my Price
+  free_agent: Romeo Doubs to Windsor Terror; dropped Jerry Jeudy off Windsor Terror
+  free_agent: dropped Jadarian Price off i jus went up in my Price
+  free_agent: Jerry Jeudy to Windsor Terror; dropped Tyrone Tracy Jr. off Windsor Terror
+  free_agent: Elic Ayomanor to i jus went up in my Price
+  free_agent: dropped Chimere Dike off i jus went up in my Price
+  free_agent: dropped Jonathon Brooks off I want Moore
+  free_agent: Cooper Kupp to All Hail the Robot Buddha; dropped Kenny Gainwell off All Hail the Robot Buddha
+  free_agent: Rico Dowdle to #surfordrown; dropped Ted Hurst III off #surfordrown
+  free_agent: Ted Hurst III to #surfordrown; dropped Kenyon Sadiq off #surfordrown
+  free_agent: Marvin Harrison Jr. to LLTM for commish ; dropped Antonio Williams off LLTM for commish 
+  free_agent: Cam Ward to i jus went up in my Price; dropped Jack Bech off i jus went up in my Price
+  free_agent: Buffalo Bills to Based God; dropped New York Giants off Based God
+  free_agent: Philadelphia Eagles to LLTM for commish ; dropped New York Jets off LLTM for commish 
+  free_agent: Mack Hollins to Windsor Terror; dropped Xavier Hutchinson off Windsor Terror
+  free_agent: AJ Barner to #surfordrown; dropped Tyler Shough off #surfordrown
+  free_agent: Tre' Harris to Windsor Terror; dropped Brian Thomas Jr. off Windsor Terror
