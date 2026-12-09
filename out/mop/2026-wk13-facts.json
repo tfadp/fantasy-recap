@@ -157,7 +157,7 @@
           "nfl_team": "DAL",
           "slot": "RB",
           "points": 7.6,
-          "injury": null
+          "injury": "Questionable"
         },
         {
           "player_id": "12501",
@@ -2050,7 +2050,7 @@
         "nfl_team": "DAL",
         "slot": "FLEX",
         "points": 20.9,
-        "injury": null
+        "injury": "Questionable"
       },
       "worst_starter": {
         "player_id": "11566",
@@ -2154,7 +2154,7 @@
           "nfl_team": "DAL",
           "slot": "FLEX",
           "points": 20.9,
-          "injury": null
+          "injury": "Questionable"
         },
         {
           "player_id": "13274",
@@ -3894,7 +3894,7 @@
           "nfl_team": "DAL",
           "slot": "FLEX",
           "points": 20.9,
-          "injury": null
+          "injury": "Questionable"
         },
         "winner_def": {
           "player_id": "CLE",
