@@ -4198,6 +4198,107 @@
       "movement": -1
     }
   ],
+  "playoffs": {
+    "playoff_week_start": 15,
+    "playoff_teams": 7,
+    "regular_season_over": true,
+    "in_playoff_weeks": false,
+    "seeds_ok": true,
+    "made_it": [
+      "#1 I want Moore (treypaulino, 11-3)",
+      "#2 NJIGGAS (bbasse3267, 10-4)",
+      "#3 Kindofblue (tfadp, 10-4)",
+      "#4 BaruchAtahAdonai M. (jxllokreflo, 9-5)",
+      "#5 Olave me or Hate me\u2026 (zazach, 8-6)",
+      "#6 Based God (juliansryan, 8-6)",
+      "#7 T-Mac n CMCheese (rthd20, 7-7)"
+    ],
+    "byes": [
+      "#1 I want Moore (treypaulino, 11-3)"
+    ],
+    "missed": [
+      "#surfordrown (xainshawty, 7-7)",
+      "LLTM for commish  (yogz, 5-9)",
+      "Windsor Terror (soneal718, 4-10)",
+      "i jus went up in my Price (oliverslater, 3-11)",
+      "All Hail the Robot Buddha (RobotBuddha, 2-12)"
+    ],
+    "first_out": "#surfordrown (xainshawty, 7-7)",
+    "championship": [
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#4 BaruchAtahAdonai M. (jxllokreflo, 9-5)",
+        "t2": "#5 Olave me or Hate me\u2026 (zazach, 8-6)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#2 NJIGGAS (bbasse3267, 10-4)",
+        "t2": "#7 T-Mac n CMCheese (rthd20, 7-7)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#3 Kindofblue (tfadp, 10-4)",
+        "t2": "#6 Based God (juliansryan, 8-6)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "#1 I want Moore (treypaulino, 11-3)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      }
+    ],
+    "consolation": [
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "LLTM for commish  (yogz, 5-9)",
+        "t2": "#surfordrown (xainshawty, 7-7)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "All Hail the Robot Buddha (RobotBuddha, 2-12)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "i jus went up in my Price (oliverslater, 3-11)",
+        "t2": "Windsor Terror (soneal718, 4-10)",
+        "winner": null,
+        "score": null
+      }
+    ]
+  },
   "power_rankings_audit": "PR inputs (weights pf 0.4, last2 0.25, record 0.25, consistency 0.1; pf_mode value, consistency_mode spec)\n  BaruchAtahAdonai M.: PF 1920.4 -> 100.0 | L2 149.58 -> 96.51 | win% 64.29 | stdev 24.93 -> 0.0 | = 80.2\n  T-Mac n CMCheese: PF 1907.62 -> 97.95 | L2 152.26 -> 100.0 | win% 50.0 | stdev 21.39 -> 10.11 | = 77.69\n  NJIGGAS: PF 1908.47 -> 98.08 | L2 123.35 -> 62.41 | win% 71.43 | stdev 18.99 -> 20.2 | = 74.71\n  Kindofblue: PF 1615.49 -> 51.03 | L2 141.69 -> 86.25 | win% 71.43 | stdev 24.0 -> 0.0 | = 59.83\n  Olave me or Hate me\u2026: PF 1648.74 -> 56.37 | L2 124.92 -> 64.45 | win% 57.14 | stdev 19.13 -> 19.61 | = 54.91\n  I want Moore: PF 1690.49 -> 63.07 | L2 103.38 -> 36.44 | win% 78.57 | stdev 28.18 -> 0.0 | = 53.98\n  Based God: PF 1617.04 -> 51.28 | L2 100.46 -> 32.64 | win% 57.14 | stdev 25.6 -> 0.0 | = 42.96\n  #surfordrown: PF 1618.26 -> 51.47 | L2 92.72 -> 22.57 | win% 50.0 | stdev 36.03 -> 0.0 | = 38.73\n  LLTM for commish : PF 1577.64 -> 44.95 | L2 107.33 -> 41.57 | win% 35.71 | stdev 22.45 -> 5.66 | = 37.87\n  Windsor Terror: PF 1614.91 -> 50.93 | L2 75.36 -> 0.0 | win% 28.57 | stdev 26.43 -> 0.0 | = 27.51\n  i jus went up in my Price: PF 1297.8 -> 0.0 | L2 120.5 -> 58.7 | win% 21.43 | stdev 20.42 -> 14.19 | = 21.45\n  All Hail the Robot Buddha: PF 1429.07 -> 21.08 | L2 91.84 -> 21.43 | win% 14.29 | stdev 18.01 -> 24.32 | = 19.79",
   "qc_audit": "QC audit - MOP week 14, 2026\n  games counted: 6\n  max score: 149.89 (Kindofblue)\n  min score: 72.24 (All Hail the Robot Buddha)\n  waiver window: the week's own transactions, from the API\n  history: 41 prior weeks\n  check: 12 teams, each exactly once\n  check: 6 games\n  check: winners and margins recomputed\n  check: totals match starter sums\n  check: high 149.89, low 72.24, toilet bowl matches\n  check: bench swaps legal and single; 2 genuine flip(s): T-Mac n CMCheese, I want Moore\n  check: 12 K/DEF starters counted\n  check: power rankings 1-12, movement nets to zero\n  check: standings computed from weeks 1-14, 14 games each; differs from the live API totals, which is expected when re-running a past week\n  check: every cited number computed here; the model adds no arithmetic"
 }

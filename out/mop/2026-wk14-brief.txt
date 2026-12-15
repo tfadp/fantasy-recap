@@ -103,19 +103,28 @@ WAIVER PICKUPS, BY POINTS SCORED THIS WEEK
   best add: Anthony Richardson Sr. — 26.5 for jxllokreflo
   worst add: Las Vegas Raiders — started at DEF, 2.0 for bbasse3267
 
-POWER RANKINGS (through this week)
-1. BaruchAtahAdonai M. — 80.2 (↑1)   [record 9-5]
-2. T-Mac n CMCheese — 77.7 (↓1)   [record 7-7]
-3. NJIGGAS — 74.7 (–)   [record 10-4]
-4. Kindofblue — 59.8 (↑2)   [record 10-4]
-5. Olave me or Hate me… — 54.9 (↑2)   [record 8-6]
-6. I want Moore — 54.0 (↓2)   [record 11-3]
-7. Based God — 43.0 (↑2)   [record 8-6]
-8. #surfordrown — 38.7 (↓3)   [record 7-7]
-9. LLTM for commish  — 37.9 (↓1)   [record 5-9]
-10. Windsor Terror — 27.5 (–)   [record 4-10]
-11. i jus went up in my Price — 21.4 (↑1)   [record 3-11]
-12. All Hail the Robot Buddha — 19.8 (↓1)   [record 2-12]
+PLAYOFF PICTURE (replaces the Power Rankings for the rest of the season)
+  Playoffs start week 15, 7 teams.
+  MADE THE PLAYOFFS (seed order):
+    #1 I want Moore (treypaulino, 11-3)
+    #2 NJIGGAS (bbasse3267, 10-4)
+    #3 Kindofblue (tfadp, 10-4)
+    #4 BaruchAtahAdonai M. (jxllokreflo, 9-5)
+    #5 Olave me or Hate me… (zazach, 8-6)
+    #6 Based God (juliansryan, 8-6)
+    #7 T-Mac n CMCheese (rthd20, 7-7)
+  FIRST-ROUND BYE: #1 I want Moore (treypaulino, 11-3)
+  MISSED THE PLAYOFFS: #surfordrown (xainshawty, 7-7); LLTM for commish  (yogz, 5-9); Windsor Terror (soneal718, 4-10); i jus went up in my Price (oliverslater, 3-11); All Hail the Robot Buddha (RobotBuddha, 2-12)
+  FIRST TEAM OUT: #surfordrown (xainshawty, 7-7)
+  CHAMPIONSHIP BRACKET:
+    [round 1, week 15] #4 BaruchAtahAdonai M. (jxllokreflo, 9-5) vs #5 Olave me or Hate me… (zazach, 8-6) - upcoming
+    [round 1, week 15] #2 NJIGGAS (bbasse3267, 10-4) vs #7 T-Mac n CMCheese (rthd20, 7-7) - upcoming
+    [round 1, week 15] #3 Kindofblue (tfadp, 10-4) vs #6 Based God (juliansryan, 8-6) - upcoming
+    [round 2, week 16] #1 I want Moore (treypaulino, 11-3) waits for the winner
+  LOSERS BRACKET (teams that missed; do not say what winning or losing it means):
+    [round 1, week 15] LLTM for commish  (yogz, 5-9) vs #surfordrown (xainshawty, 7-7) - upcoming
+    [round 2, week 16] All Hail the Robot Buddha (RobotBuddha, 2-12) waits for the winner
+    [round 2, week 16] i jus went up in my Price (oliverslater, 3-11) vs Windsor Terror (soneal718, 4-10) - upcoming
 
 MOVES
   free_agent: dropped Chris Rodriguez Jr. off i jus went up in my Price
