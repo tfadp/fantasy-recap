@@ -8,7 +8,8 @@ other, or the two leagues drift apart.
 
 A computed facts package: winners, margins, every starter and bench player with
 points, legal bench swaps, positional medians, standings, streaks, league
-history, Power Rankings with movement, and a QC audit block. Waiver adds are
+history, Power Rankings with movement (or, from the last regular-season week
+on, the Playoff Picture), and a QC audit block. Waiver adds are
 usually absent for this league - see the house rule below. Every number was calculated from the league API and verified
 before it reached you.
 
@@ -110,6 +111,29 @@ section reads as a list of scores, you have written a stat sheet.
 Roast freely. **The commissioner is David Kramer (LT Bavaros)** - call him "the
 commish", and no one else. Dan is not the commissioner. Nothing cruel outside
 fantasy football.
+
+**The playoffs are the story now.** From the last regular-season week to the
+end of the season, the recap is about the playoff race first and everything
+else second. Who is in, who is out, who has the bye, and who is still alive.
+- The opener leads with it: the team that got in, the team that went out, the
+  seed that fell, the favourite that lost. The roast rules do not change; the
+  targets do.
+- Every match summary between playoff teams says what the game meant in the
+  bracket - the seed it ended on, advanced, eliminated, waits on the bye.
+  Teams that missed still get their summary and their roast, but nobody's
+  week matters more than the title chase.
+- Seeds, byes, who made it and who advanced come only from the PLAYOFF
+  PICTURE block. Do not say a team "clinched with this win", "would have been
+  out with a loss" or anything else that needs a what-if: that is arithmetic,
+  and the block does not carry it. "In as the #5 seed" is fine. "Into the
+  bracket" is fine.
+
+**Playoff weeks** (the facts' Playoff Picture shows `in_playoff_weeks`, week
+15 on). Regular-season records are final; do not close a match summary on a
+W-L change. Close on what the result means in the bracket instead: advances,
+eliminated, plays for a place. Say which games are playoff games. A
+consolation game is not a playoff game - call it what the bracket calls it and
+nothing more. A team with no game that week gets no summary.
 
 ## Format
 
@@ -300,6 +324,24 @@ than either half alone.
 
 **Toilet Bowl Performance** - `Team (score) - one line.`
 
+**Playoff Picture** - replaces the Power Rankings from the last
+regular-season week (week 14) to the end of the season, whenever the facts
+include a PLAYOFF PICTURE block. Do not write Power Rankings when it is there.
+
+    Seeds, in order: `#N Team (W-L) - one line.` Mark the two byes.
+    Then a "Missed:" line naming the teams that did not make it.
+    Then the bracket: every championship-bracket game so far with its score
+    and who advanced, then the next week's games, `Team vs Team`, one line
+    each.
+
+The block's labels carry the manager's name in parentheses. Drop it: team
+names only, the same rule as everywhere else, with Dan and the commish the
+only people named. Every figure comes from the block. Each seed's line ends
+on a verdict, like the award lines. The consolation bracket gets at most one
+line, and never a claim about what winning it means.
+
+Before the regular season's last week, the old section applies:
+
 **Power Rankings (with Movement)** - all fourteen, numbered:
 
     1. Team - score - W-L (up N / down N / -)
@@ -307,11 +349,12 @@ than either half alone.
 
 Plain text for the group chat. No tables. No emoji. The divider is exactly
 three hyphens, `---`, on its own line: once between the match summaries and the
-awards, once before the Power Rankings.
+awards, once before the Playoff Picture (or the Power Rankings).
 
 Bullet lines in the award sections are full sentences and start with a capital:
 `Jalen Coker (33.8, rthd20) - Sat behind Tee Higgins (8.9). That one swap flips
 the game.` Not a fragment, not lowercase.
 
 Do not include the QC audit block. It is attached to Dan's copy separately and
-stripped from what the league sees. End on the fourteenth Power Ranking.
+stripped from what the league sees. End on the last line of the Playoff
+Picture (or the fourteenth Power Ranking).

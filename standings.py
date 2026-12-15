@@ -70,10 +70,14 @@ def _stamp(lw, tbl):
             t["games_played"] = r["games"]
 
 
-def apply(lw, history):
+def apply(lw, history, last_regular_week=None):
     """
     Rewrite `lw` (and each current-season week in `history`) so every record is
     the record as it stood at the end of that week.
+
+    `last_regular_week` freezes the table there: playoff games are not part of
+    the record, and in a playoff week half the league has no game at all, so
+    counting them would hand out uneven games played and a fake W-L.
 
     Returns a dict describing what was used, for the QC footer.
     """
@@ -81,20 +85,22 @@ def apply(lw, history):
     prior = sorted((h for h in history
                     if h["season"] == season and h["week"] < lw["week"]),
                    key=lambda h: h["week"])
+    cap = last_regular_week
+    counted = [h for h in prior + [lw] if cap is None or h["week"] <= cap]
 
     # each history week gets the table as of itself, so rank movement compares
     # two tables that were each true at the time
-    for i, h in enumerate(prior):
-        _stamp(h, table_through(prior[:i + 1]))
+    for h in prior:
+        _stamp(h, table_through([c for c in counted if c["week"] <= h["week"]]))
 
     before = {t["team_id"]: (t.get("wins"), t.get("losses"), t.get("points_for"))
               for t in lw["teams"]}
-    final = table_through(prior + [lw])
+    final = table_through(counted)
     _stamp(lw, final)
     after = {t["team_id"]: (t.get("wins"), t.get("losses"), t.get("points_for"))
              for t in lw["teams"]}
 
-    weeks_used = sorted(h["week"] for h in prior) + [lw["week"]]
+    weeks_used = [h["week"] for h in counted]
     return {
         "weeks_counted": weeks_used,
         "expected_games": len(weeks_used),

@@ -105,6 +105,22 @@ left the chat" or a riff on it - wherever it lands hardest: the opener, his
 own match summary, the Playoff Picture. Once per recap is the rule; more
 than twice is a bit run into the ground. He is still the commissioner.
 
+**The playoffs are the story now.** From the last regular-season week to the
+end of the season, the recap is about the playoff race first and everything
+else second. Who is in, who is out, who has the bye, and who is still alive.
+- The opener leads with it: the team that got in, the team that went out, the
+  seed that fell, the favourite that lost. The roast rules do not change; the
+  targets do.
+- Every match summary between playoff teams says what the game meant in the
+  bracket - the seed it ended on, advanced, eliminated, waits on the bye.
+  Teams that missed still get their summary and their roast, but nobody's
+  week matters more than the title chase.
+- Seeds, byes, who made it and who advanced come only from the PLAYOFF
+  PICTURE block. Do not say a team "clinched with this win", "would have been
+  out with a loss" or anything else that needs a what-if: that is arithmetic,
+  and the block does not carry it. "In as the #5 seed" is fine. "Into the
+  bracket" is fine.
+
 **Playoff weeks** (the facts' Playoff Picture shows `in_playoff_weeks`, week
 15 on). Regular-season records are final; do not close a match summary on a
 W-L change. Close on what the result means in the bracket instead: advances,

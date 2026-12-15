@@ -367,6 +367,19 @@ def _latest_played_week(cfg):
         f"{state.get('season_start_date')}). Nothing to write.")
 
 
+def _last_regular_week(cfg):
+    """Last regular-season week, so playoff games stay out of the W-L."""
+    if cfg.get("playoffs"):
+        return int(cfg["playoffs"]["start_week"]) - 1
+    if cfg["platform"] == "sleeper":
+        try:
+            s = sleeper._get(f"/league/{cfg['league_id']}").get("settings") or {}
+            return int(s.get("playoff_week_start") or 15) - 1
+        except Exception:
+            return None
+    return None
+
+
 def do_league(cfg, week, force, do_write, note=None, skip_written=False):
     if cfg["platform"] == "sleeper":
         if week:
@@ -402,7 +415,7 @@ def do_league(cfg, week, force, do_write, note=None, skip_written=False):
     # season's own results. Must run before analyze and power_rankings, both of
     # which read lw["teams"]. See standings.py for why the API's own numbers
     # are not trustworthy outside the live Tuesday run.
-    stand = standings.apply(lw, history)
+    stand = standings.apply(lw, history, last_regular_week=_last_regular_week(cfg))
 
     a = analyze.analyze(lw, history)
     a["standings_source"] = stand
@@ -415,12 +428,14 @@ def do_league(cfg, week, force, do_write, note=None, skip_written=False):
         display_scale=cfg.get("pr_display_scale", "score"))
     power_rankings.add_movement(pr, _load_previous_power(cfg["name"], lw))
     a["power_rankings"] = pr
-    if cfg["platform"] == "sleeper":
-        try:
+    try:  # a bracket hiccup should not sink the recap
+        if cfg["platform"] == "sleeper":
             a["playoffs"] = playoffs.compute(cfg["league_id"], lw)
-        except Exception as e:  # a bracket hiccup should not sink the recap
-            print(f"playoffs: skipped ({e})")
-            a["playoffs"] = None
+        elif cfg.get("playoffs"):
+            a["playoffs"] = playoffs.compute_from_results(lw, history, cfg["playoffs"])
+    except Exception as e:
+        print(f"playoffs: skipped ({e})")
+        a["playoffs"] = None
     a["power_rankings_audit"] = power_rankings.audit_block(
         pr, pf_mode=cfg.get("pr_pf_mode", "value"),
         consistency_mode=cfg.get("pr_consistency_mode", "spec"))

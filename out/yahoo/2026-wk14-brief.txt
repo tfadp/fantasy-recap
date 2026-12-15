@@ -126,21 +126,28 @@ WAIVER PICKUPS, BY POINTS SCORED THIS WEEK
   best add: Anthony Richardson Sr. — 28.6 for Ass in a Box
   worst add: Brenton Strange — started at TE, 0 for Scott
 
-POWER RANKINGS (through this week)
-1. Gowanus Heights Hex — 81.5 (–)   [record 10-4]
-2. ‘Ster the Pot — 75.2 (↑2)   [record 9-5]
-3. 1.21 Gigawatts — 68.6 (–)   [record 7-7]
-4. Krispy — 66.2 (↑1)   [record 7-7]
-5. Schmul Gone Wild — 64.7 (↓3)   [record 9-5]
-6. Ass in a Box — 58.8 (↑2)   [record 9-5]
-7. THE FURY — 57.1 (↓1)   [record 7-7]
-8. Philly Special — 53.6 (↓1)   [record 5-9]
-9. Busta Skreen — 47.3 (↑2)   [record 8-6]
-10. Anchor Down — 38.8 (↓1)   [record 6-8]
-11. Dread the Bred — 37.6 (↓1)   [record 8-6]
-12. Canes to the Cup — 25.6 (–)   [record 4-10]
-13. LT Bavaros — 15.6 (↑1)   [record 3-11]
-14. Sleeping With The Fishes — 11.0 (↓1)   [record 6-8]
+PLAYOFF PICTURE (replaces the Power Rankings for the rest of the season)
+  Playoffs start week 15, 6 teams.
+  MADE THE PLAYOFFS (seed order):
+    #1 Gowanus Heights Hex (Aaron, 10-4)
+    #2 ‘Ster the Pot (Matthew, 9-5)
+    #3 Schmul Gone Wild (Rick, 9-5)
+    #4 Ass in a Box (Ass in a Box, 9-5)
+    #5 Busta Skreen (David, 8-6)
+    #6 Dread the Bred (Jared Kramer, 8-6)
+  FIRST-ROUND BYE: #1 Gowanus Heights Hex (Aaron, 10-4); #2 ‘Ster the Pot (Matthew, 9-5)
+  MISSED THE PLAYOFFS: #7 1.21 Gigawatts (Scott, 7-7); #8 Krispy (Fran, 7-7); #9 THE FURY (DAVID DEROSE, 7-7); #10 Anchor Down (Eliza, 6-8); #11 Sleeping With The Fishes (William, 6-8); #12 Philly Special (Daniel Porter, 5-9); #13 Canes to the Cup (Jonathan, 4-10); #14 LT Bavaros (David Kramer, 3-11)
+  FIRST TEAM OUT: #7 1.21 Gigawatts (Scott, 7-7)
+  CHAMPIONSHIP BRACKET:
+    [round 1, week 15] #1 Gowanus Heights Hex (Aaron, 10-4) waits for the winner
+    [round 1, week 15] #2 ‘Ster the Pot (Matthew, 9-5) waits for the winner
+    [round 1, week 15] #3 Schmul Gone Wild (Rick, 9-5) vs #6 Dread the Bred (Jared Kramer, 8-6) - upcoming
+    [round 1, week 15] #4 Ass in a Box (Ass in a Box, 9-5) vs #5 Busta Skreen (David, 8-6) - upcoming
+  LOSERS BRACKET (teams that missed; do not say what winning or losing it means):
+    [round 1, week 15] #7 1.21 Gigawatts (Scott, 7-7) waits for the winner
+    [round 1, week 15] #8 Krispy (Fran, 7-7) waits for the winner
+    [round 1, week 15] #9 THE FURY (DAVID DEROSE, 7-7) vs #12 Philly Special (Daniel Porter, 5-9) - upcoming
+    [round 1, week 15] #10 Anchor Down (Eliza, 6-8) vs #11 Sleeping With The Fishes (William, 6-8) - upcoming
 
 MOVES
   free_agent: Marvin Harrison Jr. to ‘Ster the Pot; dropped Sam Roush off ‘Ster the Pot

@@ -21,7 +21,15 @@
       "display_name": "Bring It On",
       "prompt_file": "prompts/yahoo.md",
       "seasons_back": 2,
-      "_voice": "No lore or chat file by choice: the style guide carries the voice, and from week 2 on the previous write-ups in out/yahoo/ carry it forward."
+      "_voice": "No lore or chat file by choice: the style guide carries the voice, and from week 2 on the previous write-ups in out/yahoo/ carry it forward.",
+      "playoffs": {
+        "_comment": "From the league's Scoring & Settings page: 6 teams, weeks 15-17, reseeding on, higher seed wins ties. Consolation is seeds 7-12 with two byes, as Yahoo draws it. The extension does not send these.",
+        "start_week": 15,
+        "teams": 6,
+        "byes": 2,
+        "consolation": 6,
+        "reseed": true
+      }
     },
     {
       "_comment": "Parked. The API adapter is written if you ever want it, but the extension is the route.",

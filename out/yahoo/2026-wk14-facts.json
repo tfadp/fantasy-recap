@@ -5148,6 +5148,120 @@
       "movement": -1
     }
   ],
+  "playoffs": {
+    "playoff_week_start": 15,
+    "playoff_teams": 6,
+    "regular_season_over": true,
+    "in_playoff_weeks": false,
+    "seeds_ok": true,
+    "made_it": [
+      "#1 Gowanus Heights Hex (Aaron, 10-4)",
+      "#2 \u2018Ster the Pot (Matthew, 9-5)",
+      "#3 Schmul Gone Wild (Rick, 9-5)",
+      "#4 Ass in a Box (Ass in a Box, 9-5)",
+      "#5 Busta Skreen (David, 8-6)",
+      "#6 Dread the Bred (Jared Kramer, 8-6)"
+    ],
+    "byes": [
+      "#1 Gowanus Heights Hex (Aaron, 10-4)",
+      "#2 \u2018Ster the Pot (Matthew, 9-5)"
+    ],
+    "missed": [
+      "#7 1.21 Gigawatts (Scott, 7-7)",
+      "#8 Krispy (Fran, 7-7)",
+      "#9 THE FURY (DAVID DEROSE, 7-7)",
+      "#10 Anchor Down (Eliza, 6-8)",
+      "#11 Sleeping With The Fishes (William, 6-8)",
+      "#12 Philly Special (Daniel Porter, 5-9)",
+      "#13 Canes to the Cup (Jonathan, 4-10)",
+      "#14 LT Bavaros (David Kramer, 3-11)"
+    ],
+    "first_out": "#7 1.21 Gigawatts (Scott, 7-7)",
+    "championship": [
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#1 Gowanus Heights Hex (Aaron, 10-4)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#2 \u2018Ster the Pot (Matthew, 9-5)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#3 Schmul Gone Wild (Rick, 9-5)",
+        "t2": "#6 Dread the Bred (Jared Kramer, 8-6)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#4 Ass in a Box (Ass in a Box, 9-5)",
+        "t2": "#5 Busta Skreen (David, 8-6)",
+        "winner": null,
+        "score": null
+      }
+    ],
+    "consolation": [
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#7 1.21 Gigawatts (Scott, 7-7)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#8 Krispy (Fran, 7-7)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#9 THE FURY (DAVID DEROSE, 7-7)",
+        "t2": "#12 Philly Special (Daniel Porter, 5-9)",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#10 Anchor Down (Eliza, 6-8)",
+        "t2": "#11 Sleeping With The Fishes (William, 6-8)",
+        "winner": null,
+        "score": null
+      }
+    ]
+  },
   "power_rankings_audit": "PR inputs (weights pf 0.4, last2 0.25, record 0.25, consistency 0.1; pf_mode value, consistency_mode spec)\n  Gowanus Heights Hex: PF 1392.85 -> 96.54 | L2 122.58 -> 100.0 | win% 71.43 | stdev 20.67 -> 0.0 | = 81.47\n  \u2018Ster the Pot: PF 1393.25 -> 96.68 | L2 109.62 -> 79.46 | win% 64.29 | stdev 17.54 -> 6.41 | = 75.25\n  1.21 Gigawatts: PF 1402.2 -> 100.0 | L2 100.22 -> 64.57 | win% 50.0 | stdev 18.77 -> 0.0 | = 68.64\n  Krispy: PF 1353.95 -> 82.13 | L2 111.25 -> 82.05 | win% 50.0 | stdev 18.21 -> 2.83 | = 66.15\n  Schmul Gone Wild: PF 1370.5 -> 88.26 | L2 93.15 -> 53.37 | win% 64.29 | stdev 20.71 -> 0.0 | = 64.72\n  Ass in a Box: PF 1318.5 -> 68.99 | L2 97.67 -> 60.53 | win% 64.29 | stdev 18.96 -> 0.0 | = 58.8\n  THE FURY: PF 1331.45 -> 73.79 | L2 97.25 -> 59.86 | win% 50.0 | stdev 18.46 -> 1.5 | = 57.13\n  Philly Special: PF 1389.55 -> 95.31 | L2 75.95 -> 26.11 | win% 35.71 | stdev 24.13 -> 0.0 | = 53.58\n  Busta Skreen: PF 1267.15 -> 49.97 | L2 89.33 -> 47.31 | win% 57.14 | stdev 16.45 -> 12.22 | = 47.32\n  Anchor Down: PF 1243.55 -> 41.23 | L2 88.7 -> 46.32 | win% 42.86 | stdev 20.86 -> 0.0 | = 38.79\n  Dread the Bred: PF 1252.2 -> 44.43 | L2 69.65 -> 16.13 | win% 57.14 | stdev 15.9 -> 15.16 | = 37.61\n  Canes to the Cup: PF 1216.6 -> 31.25 | L2 67.88 -> 13.33 | win% 28.57 | stdev 13.83 -> 26.2 | = 25.6\n  LT Bavaros: PF 1151.3 -> 7.06 | L2 78.2 -> 29.68 | win% 21.43 | stdev 19.6 -> 0.0 | = 15.6\n  Sleeping With The Fishes: PF 1132.25 -> 0.0 | L2 59.47 -> 0.0 | win% 42.86 | stdev 18.28 -> 2.46 | = 10.96",
   "qc_audit": "QC audit - Bring It On Season 19 week 14, 2026\n  games counted: 7\n  max score: 125.7 (\u2018Ster the Pot)\n  min score: 59 (Canes to the Cup)\n  waiver window: the week's own transactions, from the API\n  history: 13 prior weeks\n  check: 14 teams, each exactly once\n  check: 7 games\n  check: winners and margins recomputed\n  check: totals match starter sums\n  check: high 125.7, low 59, toilet bowl matches\n  check: bench swaps legal and single; 0 genuine flip(s)\n  check: 28 K/DEF starters counted\n  check: power rankings 1-14, movement nets to zero\n  check: standings computed from weeks 1-14, 14 games each; differs from the live API totals, which is expected when re-running a past week\n  check: every cited number computed here; the model adds no arithmetic"
 }
