@@ -21,7 +21,7 @@ callbacks land on the right team.
 | soneal718 | Windsor Terror |  |  |
 | tfadp | Kindofblue | Danwitdashifts | Dan |
 | treypaulino | Nice Juds | 2025 New York Yankees |  |
-| xainshawty | We Getting Shoughed Tn🎶 |  | Zain (commissioner) |
+| xainshawty | We Getting Shoughed Tn🎶 |  | Zain (commissioner; missed the 2026 playoffs at 7-7 and left the group chat) |
 | yogz | Legacy LeaversTM |  |  |
 | zazach | Los Penguinos | Chicken Salad |  |
 

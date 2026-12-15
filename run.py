@@ -30,6 +30,7 @@ import analyze  # noqa: E402
 import env  # noqa: E402
 import nfl_status  # noqa: E402
 import power_rankings  # noqa: E402
+import playoffs  # noqa: E402
 import qc  # noqa: E402
 import schema  # noqa: E402
 import standings  # noqa: E402
@@ -209,7 +210,13 @@ def brief(a):
                      f"{w['points']} for {w['manager']}")
 
     pr = a.get("power_rankings") or []
-    if pr:
+    po = a.get("playoffs")
+    if po:
+        # once the bracket is set, the playoff picture replaces the rankings
+        L.append("")
+        L.append("PLAYOFF PICTURE (replaces the Power Rankings for the rest of the season)")
+        L.append(playoffs.render(po, int(a["week"])))
+    elif pr:
         L.append("")
         L.append("POWER RANKINGS (through this week)")
         L.append(power_rankings.render(pr))
@@ -408,6 +415,12 @@ def do_league(cfg, week, force, do_write, note=None, skip_written=False):
         display_scale=cfg.get("pr_display_scale", "score"))
     power_rankings.add_movement(pr, _load_previous_power(cfg["name"], lw))
     a["power_rankings"] = pr
+    if cfg["platform"] == "sleeper":
+        try:
+            a["playoffs"] = playoffs.compute(cfg["league_id"], lw)
+        except Exception as e:  # a bracket hiccup should not sink the recap
+            print(f"playoffs: skipped ({e})")
+            a["playoffs"] = None
     a["power_rankings_audit"] = power_rankings.audit_block(
         pr, pf_mode=cfg.get("pr_pf_mode", "value"),
         consistency_mode=cfg.get("pr_consistency_mode", "spec"))

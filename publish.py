@@ -178,6 +178,7 @@ SECTIONS = {
     "Waiver Wire Genius",
     "Toilet Bowl Performance",
     "Power Rankings (with Movement)",
+    "Playoff Picture",
 }
 
 def md_to_html(md):
