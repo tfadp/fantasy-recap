@@ -1,0 +1,5153 @@
+{
+  "league": "Bring It On Season 19",
+  "source": "yahoo",
+  "season": "2026",
+  "week": 14,
+  "games": [
+    {
+      "matchup_id": "0",
+      "winner": "\u2018Ster the Pot",
+      "winner_points": 125.7,
+      "loser": "Philly Special",
+      "loser_points": 100.45,
+      "margin": 25.25,
+      "winner_id": "14",
+      "loser_id": "10",
+      "expected_margin": -1.66,
+      "upset_size": 1.66
+    },
+    {
+      "matchup_id": "1",
+      "winner": "Ass in a Box",
+      "winner_points": 111.6,
+      "loser": "LT Bavaros",
+      "loser_points": 95.1,
+      "margin": 16.5,
+      "winner_id": "4",
+      "loser_id": "1",
+      "expected_margin": 11.59,
+      "upset_size": -11.59
+    },
+    {
+      "matchup_id": "2",
+      "winner": "1.21 Gigawatts",
+      "winner_points": 97.65,
+      "loser": "Dread the Bred",
+      "loser_points": 71.05,
+      "margin": 26.6,
+      "winner_id": "2",
+      "loser_id": "7",
+      "expected_margin": 9.49,
+      "upset_size": -9.49
+    },
+    {
+      "matchup_id": "3",
+      "winner": "Krispy",
+      "winner_points": 103.35,
+      "loser": "Anchor Down",
+      "loser_points": 71.1,
+      "margin": 32.25,
+      "winner_id": "9",
+      "loser_id": "3",
+      "expected_margin": 6.01,
+      "upset_size": -6.01
+    },
+    {
+      "matchup_id": "4",
+      "winner": "Busta Skreen",
+      "winner_points": 112.95,
+      "loser": "Canes to the Cup",
+      "loser_points": 59,
+      "margin": 53.95,
+      "winner_id": "5",
+      "loser_id": "6",
+      "expected_margin": -0.27,
+      "upset_size": 0.27
+    },
+    {
+      "matchup_id": "5",
+      "winner": "Gowanus Heights Hex",
+      "winner_points": 122.4,
+      "loser": "THE FURY",
+      "loser_points": 98.4,
+      "margin": 24.0,
+      "winner_id": "8",
+      "loser_id": "13",
+      "expected_margin": 2.88,
+      "upset_size": -2.88
+    },
+    {
+      "matchup_id": "6",
+      "winner": "Schmul Gone Wild",
+      "winner_points": 71.7,
+      "loser": "Sleeping With The Fishes",
+      "loser_points": 61.65,
+      "margin": 10.05,
+      "winner_id": "11",
+      "loser_id": "12",
+      "expected_margin": 17.56,
+      "upset_size": -17.56
+    }
+  ],
+  "teams": [
+    {
+      "team_id": "10",
+      "team": "Philly Special",
+      "manager": "Daniel Porter",
+      "matchup_id": "0",
+      "points": 100.45,
+      "opponent": "\u2018Ster the Pot",
+      "opponent_id": "14",
+      "opponent_points": 125.7,
+      "result": "L",
+      "margin": 25.25,
+      "top_starter": {
+        "injury": null,
+        "name": "Chuba Hubbard",
+        "nfl_team": "CAR",
+        "player_id": "33514",
+        "points": 37.5,
+        "pos": "RB",
+        "slot": "RB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Joe Milton",
+        "nfl_team": "PHI",
+        "player_id": "41060",
+        "points": 2.65,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "optimal_points": 100.45,
+      "points_left_on_bench": 0.0,
+      "lineup_efficiency": 1.0,
+      "bench_mistakes": [],
+      "best_legal_swap": null,
+      "total_after_best_swap": 100.45,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Joe Milton",
+          "nfl_team": "PHI",
+          "player_id": "41060",
+          "points": 2.65,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Chuba Hubbard",
+          "nfl_team": "CAR",
+          "player_id": "33514",
+          "points": 37.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Bhayshul Tuten",
+          "nfl_team": "JAX",
+          "player_id": "41900",
+          "points": 13.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Jakobi Meyers",
+          "nfl_team": "JAX",
+          "player_id": "32231",
+          "points": 14.8,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Konata Mumpfield",
+          "nfl_team": "LAR",
+          "player_id": "42035",
+          "points": 4.7,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Brock Bowers",
+          "nfl_team": "LV",
+          "player_id": "40878",
+          "points": 5.5,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Adonai Mitchell",
+          "nfl_team": "NYJ",
+          "player_id": "40915",
+          "points": 6.1,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Eddy Pineiro",
+          "nfl_team": "SF",
+          "player_id": "31482",
+          "points": 12.3,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Falcons",
+          "nfl_team": "ATL",
+          "player_id": "Falcons",
+          "points": 3,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Devaughn Vele",
+          "nfl_team": "NO",
+          "player_id": "41097",
+          "points": 3.1,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": "Q",
+          "name": "D'Andre Swift",
+          "nfl_team": "CHI",
+          "player_id": "32705",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Sean Tucker",
+          "nfl_team": "TB",
+          "player_id": "40742",
+          "points": 2.4,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": "O",
+          "name": "Tucker Kraft",
+          "nfl_team": "GB",
+          "player_id": "40102",
+          "points": 4.7,
+          "pos": "TE",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "Davante Adams",
+          "nfl_team": "LAR",
+          "player_id": "27581",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        }
+      ],
+      "all_play_record": "8-5",
+      "week_rank": 6
+    },
+    {
+      "team_id": "14",
+      "team": "\u2018Ster the Pot",
+      "manager": "Matthew",
+      "matchup_id": "0",
+      "points": 125.7,
+      "opponent": "Philly Special",
+      "opponent_id": "10",
+      "opponent_points": 100.45,
+      "result": "W",
+      "margin": 25.25,
+      "top_starter": {
+        "injury": null,
+        "name": "Josh Allen",
+        "nfl_team": "BUF",
+        "player_id": "30977",
+        "points": 37.7,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Treylon Burks",
+        "nfl_team": "WAS",
+        "player_id": "33973",
+        "points": 0,
+        "pos": "WR",
+        "slot": "WR"
+      },
+      "optimal_points": 131.6,
+      "points_left_on_bench": 5.9,
+      "lineup_efficiency": 0.9552,
+      "bench_mistakes": [
+        {
+          "benched": "Marvin Harrison Jr.",
+          "benched_points": 3.8,
+          "started": "Treylon Burks",
+          "started_points": 0,
+          "cost": 3.8
+        },
+        {
+          "benched": "Isiah Pacheco",
+          "benched_points": 7.7,
+          "started": "Breece Hall",
+          "started_points": 5.6,
+          "cost": 2.1
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Marvin Harrison Jr.",
+        "benched_pos": "WR",
+        "benched_points": 3.8,
+        "started": "Treylon Burks",
+        "started_slot": "WR",
+        "started_points": 0,
+        "swing": 3.8
+      },
+      "total_after_best_swap": 129.5,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Josh Allen",
+          "nfl_team": "BUF",
+          "player_id": "30977",
+          "points": 37.7,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Blake Corum",
+          "nfl_team": "LAR",
+          "player_id": "40962",
+          "points": 11.1,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Jordan Mason",
+          "nfl_team": "MIN",
+          "player_id": "34320",
+          "points": 10,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Treylon Burks",
+          "nfl_team": "WAS",
+          "player_id": "33973",
+          "points": 0,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Chris Olave",
+          "nfl_team": "NO",
+          "player_id": "33966",
+          "points": 20.6,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Travis Kelce",
+          "nfl_team": "KC",
+          "player_id": "26686",
+          "points": 16,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Breece Hall",
+          "nfl_team": "NYJ",
+          "player_id": "33991",
+          "points": 5.6,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Drew Stevens",
+          "nfl_team": "WAS",
+          "player_id": "43370",
+          "points": 8.7,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Seahawks",
+          "nfl_team": "SEA",
+          "player_id": "Seahawks",
+          "points": 16,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": "Q",
+          "name": "CeeDee Lamb",
+          "nfl_team": "DAL",
+          "player_id": "32687",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Harrison Wallace III",
+          "nfl_team": "ARI",
+          "player_id": "42979",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Marvin Harrison Jr.",
+          "nfl_team": "HOU",
+          "player_id": "40893",
+          "points": 3.8,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Isiah Pacheco",
+          "nfl_team": "DET",
+          "player_id": "34207",
+          "points": 7.7,
+          "pos": "RB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "13-0",
+      "week_rank": 1
+    },
+    {
+      "team_id": "1",
+      "team": "LT Bavaros",
+      "manager": "David Kramer",
+      "matchup_id": "1",
+      "points": 95.1,
+      "opponent": "Ass in a Box",
+      "opponent_id": "4",
+      "opponent_points": 111.6,
+      "result": "L",
+      "margin": 16.5,
+      "top_starter": {
+        "injury": null,
+        "name": "Jared Goff",
+        "nfl_team": "DET",
+        "player_id": "29235",
+        "points": 28.7,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Dalton Schultz",
+        "nfl_team": "HOU",
+        "player_id": "31107",
+        "points": 3.1,
+        "pos": "TE",
+        "slot": "TE"
+      },
+      "optimal_points": 107.7,
+      "points_left_on_bench": 12.6,
+      "lineup_efficiency": 0.883,
+      "bench_mistakes": [
+        {
+          "benched": "Tre Tucker",
+          "benched_points": 14.7,
+          "started": "Stefon Diggs",
+          "started_points": 4.8,
+          "cost": 9.9
+        },
+        {
+          "benched": "Cooper Kupp",
+          "benched_points": 6.2,
+          "started": "Stefon Diggs",
+          "started_points": 4.8,
+          "cost": 1.4
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Tre Tucker",
+        "benched_pos": "WR",
+        "benched_points": 14.7,
+        "started": "Stefon Diggs",
+        "started_slot": "WR",
+        "started_points": 4.8,
+        "swing": 9.9
+      },
+      "total_after_best_swap": 105.0,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Jared Goff",
+          "nfl_team": "DET",
+          "player_id": "29235",
+          "points": 28.7,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Tony Pollard",
+          "nfl_team": "TEN",
+          "player_id": "31960",
+          "points": 19.8,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Kyren Williams",
+          "nfl_team": "LAR",
+          "player_id": "34120",
+          "points": 3.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "DJ Moore",
+          "nfl_team": "BUF",
+          "player_id": "30994",
+          "points": 13,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Stefon Diggs",
+          "nfl_team": "WAS",
+          "player_id": "28534",
+          "points": 4.8,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Dalton Schultz",
+          "nfl_team": "HOU",
+          "player_id": "31107",
+          "points": 3.1,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Josh Jacobs",
+          "nfl_team": "GB",
+          "player_id": "31856",
+          "points": 15.1,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Joey Slye",
+          "nfl_team": "TEN",
+          "player_id": "32384",
+          "points": 6.1,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Broncos",
+          "nfl_team": "DEN",
+          "player_id": "Broncos",
+          "points": 1,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Tre Tucker",
+          "nfl_team": "LV",
+          "player_id": "40114",
+          "points": 14.7,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Brock Purdy",
+          "nfl_team": "SF",
+          "player_id": "34218",
+          "points": 21.65,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Cooper Kupp",
+          "nfl_team": "SEA",
+          "player_id": "30182",
+          "points": 6.2,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Rams",
+          "nfl_team": "LAR",
+          "player_id": "Rams",
+          "points": 1,
+          "pos": "DEF",
+          "slot": null
+        }
+      ],
+      "all_play_record": "5-8",
+      "week_rank": 9
+    },
+    {
+      "team_id": "4",
+      "team": "Ass in a Box",
+      "manager": "Ass in a Box",
+      "matchup_id": "1",
+      "points": 111.6,
+      "opponent": "LT Bavaros",
+      "opponent_id": "1",
+      "opponent_points": 95.1,
+      "result": "W",
+      "margin": 16.5,
+      "top_starter": {
+        "injury": null,
+        "name": "Anthony Richardson Sr.",
+        "nfl_team": "IND",
+        "player_id": "40040",
+        "points": 28.6,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "T.J. Hockenson",
+        "nfl_team": "MIN",
+        "player_id": "31840",
+        "points": 4.8,
+        "pos": "TE",
+        "slot": "TE"
+      },
+      "optimal_points": 111.6,
+      "points_left_on_bench": 0.0,
+      "lineup_efficiency": 1.0,
+      "bench_mistakes": [],
+      "best_legal_swap": null,
+      "total_after_best_swap": 111.6,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Anthony Richardson Sr.",
+          "nfl_team": "IND",
+          "player_id": "40040",
+          "points": 28.6,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "James Cook III",
+          "nfl_team": "BUF",
+          "player_id": "34019",
+          "points": 23.7,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Travis Etienne Jr.",
+          "nfl_team": "NO",
+          "player_id": "33413",
+          "points": 11.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Christian Watson",
+          "nfl_team": "GB",
+          "player_id": "33989",
+          "points": 10.8,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Pat Bryant",
+          "nfl_team": "DEN",
+          "player_id": "41860",
+          "points": 13.9,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "T.J. Hockenson",
+          "nfl_team": "MIN",
+          "player_id": "31840",
+          "points": 4.8,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": "Q",
+          "name": "Deebo Samuel Sr.",
+          "nfl_team": "SF",
+          "player_id": "31868",
+          "points": 8.2,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Will Reichard",
+          "nfl_team": "MIN",
+          "player_id": "41093",
+          "points": 6.7,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Panthers",
+          "nfl_team": "CAR",
+          "player_id": "Panthers",
+          "points": 3,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Germie Bernard",
+          "nfl_team": "PIT",
+          "player_id": "42669",
+          "points": 2.6,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "George Pickens",
+          "nfl_team": "DAL",
+          "player_id": "34007",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "J.J. McCarthy",
+          "nfl_team": "NYG",
+          "player_id": "40905",
+          "points": 13.8,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Matthew Stafford",
+          "nfl_team": "LAR",
+          "player_id": "9265",
+          "points": 7.4,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "TreVeyon Henderson",
+          "nfl_team": "NE",
+          "player_id": "41823",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "10-3",
+      "week_rank": 4
+    },
+    {
+      "team_id": "2",
+      "team": "1.21 Gigawatts",
+      "manager": "Scott",
+      "matchup_id": "2",
+      "points": 97.65,
+      "opponent": "Dread the Bred",
+      "opponent_id": "7",
+      "opponent_points": 71.05,
+      "result": "W",
+      "margin": 26.6,
+      "top_starter": {
+        "injury": null,
+        "name": "Jonathan Taylor",
+        "nfl_team": "IND",
+        "player_id": "32711",
+        "points": 19.5,
+        "pos": "RB",
+        "slot": "RB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Brenton Strange",
+        "nfl_team": "JAX",
+        "player_id": "40078",
+        "points": 0,
+        "pos": "TE",
+        "slot": "TE"
+      },
+      "optimal_points": 107.05,
+      "points_left_on_bench": 9.4,
+      "lineup_efficiency": 0.9122,
+      "bench_mistakes": [
+        {
+          "benched": "Khalil Shakir",
+          "benched_points": 12.3,
+          "started": "Tee Higgins",
+          "started_points": 4.6,
+          "cost": 7.7
+        },
+        {
+          "benched": "RJ Harvey",
+          "benched_points": 8.1,
+          "started": "Jaylen Warren",
+          "started_points": 6.4,
+          "cost": 1.7
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Khalil Shakir",
+        "benched_pos": "WR",
+        "benched_points": 12.3,
+        "started": "Tee Higgins",
+        "started_slot": "WR",
+        "started_points": 4.6,
+        "swing": 7.7
+      },
+      "total_after_best_swap": 105.35,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Joe Burrow",
+          "nfl_team": "CIN",
+          "player_id": "32671",
+          "points": 16.85,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Jonathan Taylor",
+          "nfl_team": "IND",
+          "player_id": "32711",
+          "points": 19.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Jaylen Warren",
+          "nfl_team": "PIT",
+          "player_id": "34447",
+          "points": 6.4,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Tee Higgins",
+          "nfl_team": "CIN",
+          "player_id": "32703",
+          "points": 4.6,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Zay Flowers",
+          "nfl_team": "BAL",
+          "player_id": "40039",
+          "points": 14.8,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Brenton Strange",
+          "nfl_team": "JAX",
+          "player_id": "40078",
+          "points": 0,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Kyle Monangai",
+          "nfl_team": "CHI",
+          "player_id": "42025",
+          "points": 15.2,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Matt Gay",
+          "nfl_team": "LV",
+          "player_id": "31977",
+          "points": 16.3,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Eagles",
+          "nfl_team": "PHI",
+          "player_id": "Eagles",
+          "points": 4,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "RJ Harvey",
+          "nfl_team": "DEN",
+          "player_id": "41845",
+          "points": 8.1,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Khalil Shakir",
+          "nfl_team": "BUF",
+          "player_id": "34104",
+          "points": 12.3,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Keenan Allen",
+          "nfl_team": "SF",
+          "player_id": "26699",
+          "points": 2.9,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Audric Estime",
+          "nfl_team": "NO",
+          "player_id": "41019",
+          "points": 0.8,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "Kenny Gainwell",
+          "nfl_team": "TB",
+          "player_id": "33538",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "6-7",
+      "week_rank": 8
+    },
+    {
+      "team_id": "7",
+      "team": "Dread the Bred",
+      "manager": "Jared Kramer",
+      "matchup_id": "2",
+      "points": 71.05,
+      "opponent": "1.21 Gigawatts",
+      "opponent_id": "2",
+      "opponent_points": 97.65,
+      "result": "L",
+      "margin": 26.6,
+      "top_starter": {
+        "injury": "Q",
+        "name": "Patrick Mahomes",
+        "nfl_team": "KC",
+        "player_id": "30123",
+        "points": 16.35,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Samaje Perine",
+        "nfl_team": "CIN",
+        "player_id": "30227",
+        "points": 2.1,
+        "pos": "RB",
+        "slot": "RB"
+      },
+      "optimal_points": 81.25,
+      "points_left_on_bench": 10.2,
+      "lineup_efficiency": 0.8745,
+      "bench_mistakes": [
+        {
+          "benched": "Austin Ekeler",
+          "benched_points": 8.8,
+          "started": "Samaje Perine",
+          "started_points": 2.1,
+          "cost": 6.7
+        },
+        {
+          "benched": "Jordan Addison",
+          "benched_points": 6,
+          "started": "Rashee Rice",
+          "started_points": 2.5,
+          "cost": 3.5
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Austin Ekeler",
+        "benched_pos": "RB",
+        "benched_points": 8.8,
+        "started": "Samaje Perine",
+        "started_slot": "RB",
+        "started_points": 2.1,
+        "swing": 6.7
+      },
+      "total_after_best_swap": 77.75,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": "Q",
+          "name": "Patrick Mahomes",
+          "nfl_team": "KC",
+          "player_id": "30123",
+          "points": 16.35,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Bucky Irving",
+          "nfl_team": "TB",
+          "player_id": "40993",
+          "points": 5.8,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Samaje Perine",
+          "nfl_team": "CIN",
+          "player_id": "30227",
+          "points": 2.1,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Amon-Ra St. Brown",
+          "nfl_team": "DET",
+          "player_id": "33500",
+          "points": 15.2,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Malik Nabers",
+          "nfl_team": "NYG",
+          "player_id": "40899",
+          "points": 6.6,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Harold Fannin Jr.",
+          "nfl_team": "CLE",
+          "player_id": "41877",
+          "points": 10.5,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Rashee Rice",
+          "nfl_team": "KC",
+          "player_id": "40084",
+          "points": 2.5,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Cam Little",
+          "nfl_team": "JAX",
+          "player_id": "41062",
+          "points": 8,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Lions",
+          "nfl_team": "DET",
+          "player_id": "Lions",
+          "points": 4,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Will Shipley",
+          "nfl_team": "PHI",
+          "player_id": "41002",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Chig Okonkwo",
+          "nfl_team": "WAS",
+          "player_id": "34099",
+          "points": 1.2,
+          "pos": "TE",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Austin Ekeler",
+          "nfl_team": "WAS",
+          "player_id": "30423",
+          "points": 8.8,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Jordan Addison",
+          "nfl_team": "MIN",
+          "player_id": "40042",
+          "points": 6,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "Lamar Jackson",
+          "nfl_team": "BAL",
+          "player_id": "31002",
+          "points": 0,
+          "pos": "QB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "2-11",
+      "week_rank": 12
+    },
+    {
+      "team_id": "3",
+      "team": "Anchor Down",
+      "manager": "Eliza",
+      "matchup_id": "3",
+      "points": 71.1,
+      "opponent": "Krispy",
+      "opponent_id": "9",
+      "opponent_points": 103.35,
+      "result": "L",
+      "margin": 32.25,
+      "top_starter": {
+        "injury": null,
+        "name": "Chase Brown",
+        "nfl_team": "CIN",
+        "player_id": "40196",
+        "points": 17,
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Sam LaPorta",
+        "nfl_team": "DET",
+        "player_id": "40064",
+        "points": 2.8,
+        "pos": "TE",
+        "slot": "TE"
+      },
+      "optimal_points": 73.9,
+      "points_left_on_bench": 2.8,
+      "lineup_efficiency": 0.9621,
+      "bench_mistakes": [
+        {
+          "benched": "DK Metcalf",
+          "benched_points": 9.1,
+          "started": "Rome Odunze",
+          "started_points": 6.3,
+          "cost": 2.8
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "DK Metcalf",
+        "benched_pos": "WR",
+        "benched_points": 9.1,
+        "started": "Rome Odunze",
+        "started_slot": "WR",
+        "started_points": 6.3,
+        "swing": 2.8
+      },
+      "total_after_best_swap": 73.9,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Kirk Cousins",
+          "nfl_team": "MIN",
+          "player_id": "25812",
+          "points": 7.2,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Derrick Henry",
+          "nfl_team": "BAL",
+          "player_id": "29279",
+          "points": 8.6,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Dylan Sampson",
+          "nfl_team": "CLE",
+          "player_id": "41907",
+          "points": 10.1,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Tetairoa McMillan",
+          "nfl_team": "CAR",
+          "player_id": "41793",
+          "points": 13.1,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Rome Odunze",
+          "nfl_team": "CHI",
+          "player_id": "40901",
+          "points": 6.3,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Sam LaPorta",
+          "nfl_team": "DET",
+          "player_id": "40064",
+          "points": 2.8,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Chase Brown",
+          "nfl_team": "CIN",
+          "player_id": "40196",
+          "points": 17,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Tyler Bass",
+          "nfl_team": "BUF",
+          "player_id": "32858",
+          "points": 2,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Steelers",
+          "nfl_team": "PIT",
+          "player_id": "Steelers",
+          "points": 4,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Cam Skattebo",
+          "nfl_team": "NYG",
+          "player_id": "41922",
+          "points": 5.2,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "DK Metcalf",
+          "nfl_team": "PIT",
+          "player_id": "31896",
+          "points": 9.1,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Malachi Fields",
+          "nfl_team": "NYG",
+          "player_id": "42696",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Alvin Kamara",
+          "nfl_team": "NO",
+          "player_id": "30180",
+          "points": 0.5,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "De'Zhaun Stribling",
+          "nfl_team": "SF",
+          "player_id": "42655",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        }
+      ],
+      "all_play_record": "3-10",
+      "week_rank": 11
+    },
+    {
+      "team_id": "9",
+      "team": "Krispy",
+      "manager": "Fran",
+      "matchup_id": "3",
+      "points": 103.35,
+      "opponent": "Anchor Down",
+      "opponent_id": "3",
+      "opponent_points": 71.1,
+      "result": "W",
+      "margin": 32.25,
+      "top_starter": {
+        "injury": null,
+        "name": "Shedeur Sanders",
+        "nfl_team": "CLE",
+        "player_id": "41930",
+        "points": 18.05,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Saquon Barkley",
+        "nfl_team": "PHI",
+        "player_id": "30972",
+        "points": 5.1,
+        "pos": "RB",
+        "slot": "RB"
+      },
+      "optimal_points": 106.35,
+      "points_left_on_bench": 3.0,
+      "lineup_efficiency": 0.9718,
+      "bench_mistakes": [
+        {
+          "benched": "Buccaneers",
+          "benched_points": 12,
+          "started": "Jaguars",
+          "started_points": 9,
+          "cost": 3
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Buccaneers",
+        "benched_pos": "DEF",
+        "benched_points": 12,
+        "started": "Jaguars",
+        "started_slot": "DEF",
+        "started_points": 9,
+        "swing": 3
+      },
+      "total_after_best_swap": 106.35,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Shedeur Sanders",
+          "nfl_team": "CLE",
+          "player_id": "41930",
+          "points": 18.05,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Jonah Coleman",
+          "nfl_team": "DEN",
+          "player_id": "42730",
+          "points": 9.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Saquon Barkley",
+          "nfl_team": "PHI",
+          "player_id": "30972",
+          "points": 5.1,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Justin Jefferson",
+          "nfl_team": "MIN",
+          "player_id": "32692",
+          "points": 8.3,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Ladd McConkey",
+          "nfl_team": "LAC",
+          "player_id": "40908",
+          "points": 12,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Isaiah Likely",
+          "nfl_team": "NYG",
+          "player_id": "34095",
+          "points": 12.6,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Jacory Croskey-Merritt",
+          "nfl_team": "WAS",
+          "player_id": "42010",
+          "points": 13.4,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Ka'imi Fairbairn",
+          "nfl_team": "HOU",
+          "player_id": "29792",
+          "points": 15,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Jaguars",
+          "nfl_team": "JAX",
+          "player_id": "Jaguars",
+          "points": 9,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": "Q",
+          "name": "Trevor Lawrence",
+          "nfl_team": "JAX",
+          "player_id": "33389",
+          "points": 8.95,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": "Q",
+          "name": "Javonte Williams",
+          "nfl_team": "DAL",
+          "player_id": "33423",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Omar Cooper Jr.",
+          "nfl_team": "NYJ",
+          "player_id": "42652",
+          "points": 1.9,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Buccaneers",
+          "nfl_team": "TB",
+          "player_id": "Buccaneers",
+          "points": 12,
+          "pos": "DEF",
+          "slot": null
+        }
+      ],
+      "all_play_record": "9-4",
+      "week_rank": 5
+    },
+    {
+      "team_id": "5",
+      "team": "Busta Skreen",
+      "manager": "David",
+      "matchup_id": "4",
+      "points": 112.95,
+      "opponent": "Canes to the Cup",
+      "opponent_id": "6",
+      "opponent_points": 59,
+      "result": "W",
+      "margin": 53.95,
+      "top_starter": {
+        "injury": null,
+        "name": "Jaxon Smith-Njigba",
+        "nfl_team": "SEA",
+        "player_id": "40041",
+        "points": 35.1,
+        "pos": "WR",
+        "slot": "WR"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Josh Downs",
+        "nfl_team": "KC",
+        "player_id": "40126",
+        "points": 1.7,
+        "pos": "WR",
+        "slot": "W/R/T"
+      },
+      "optimal_points": 117.05,
+      "points_left_on_bench": 4.1,
+      "lineup_efficiency": 0.965,
+      "bench_mistakes": [
+        {
+          "benched": "Mike Washington Jr.",
+          "benched_points": 5.8,
+          "started": "Josh Downs",
+          "started_points": 1.7,
+          "cost": 4.1
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Mike Washington Jr.",
+        "benched_pos": "RB",
+        "benched_points": 5.8,
+        "started": "Josh Downs",
+        "started_slot": "W/R/T",
+        "started_points": 1.7,
+        "swing": 4.1
+      },
+      "total_after_best_swap": 117.05,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "C.J. Stroud",
+          "nfl_team": "HOU",
+          "player_id": "40030",
+          "points": 15.8,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Ashton Jeanty",
+          "nfl_team": "LV",
+          "player_id": "41791",
+          "points": 8.55,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Raheim Sanders",
+          "nfl_team": "CLE",
+          "player_id": "42139",
+          "points": 22.7,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Luther Burden III",
+          "nfl_team": "CHI",
+          "player_id": "41824",
+          "points": 12.1,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Jaxon Smith-Njigba",
+          "nfl_team": "SEA",
+          "player_id": "40041",
+          "points": 35.1,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Tyler Higbee",
+          "nfl_team": "LAR",
+          "player_id": "29344",
+          "points": 3.7,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Josh Downs",
+          "nfl_team": "KC",
+          "player_id": "40126",
+          "points": 1.7,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Wil Lutz",
+          "nfl_team": "DEN",
+          "player_id": "29754",
+          "points": 12.3,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Raiders",
+          "nfl_team": "LV",
+          "player_id": "Raiders",
+          "points": 1,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Mike Washington Jr.",
+          "nfl_team": "LV",
+          "player_id": "42744",
+          "points": 5.8,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": "D",
+          "name": "Ollie Gordon II",
+          "nfl_team": "MIA",
+          "player_id": "41969",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": "Q",
+          "name": "Quinshon Judkins",
+          "nfl_team": "CLE",
+          "player_id": "41821",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Eli Raridon",
+          "nfl_team": "NE",
+          "player_id": "42717",
+          "points": 0,
+          "pos": "TE",
+          "slot": null
+        },
+        {
+          "injury": "O",
+          "name": "Drake Maye",
+          "nfl_team": "NE",
+          "player_id": "40881",
+          "points": 0,
+          "pos": "QB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "11-2",
+      "week_rank": 3
+    },
+    {
+      "team_id": "6",
+      "team": "Canes to the Cup",
+      "manager": "Jonathan",
+      "matchup_id": "4",
+      "points": 59,
+      "opponent": "Busta Skreen",
+      "opponent_id": "5",
+      "opponent_points": 112.95,
+      "result": "L",
+      "margin": 53.95,
+      "top_starter": {
+        "injury": null,
+        "name": "Bo Nix",
+        "nfl_team": "DEN",
+        "player_id": "40875",
+        "points": 20.3,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": "Q",
+        "name": "Darren Waller",
+        "nfl_team": "CAR",
+        "player_id": "28592",
+        "points": 0,
+        "pos": "TE",
+        "slot": "TE"
+      },
+      "optimal_points": 66.6,
+      "points_left_on_bench": 7.6,
+      "lineup_efficiency": 0.8859,
+      "bench_mistakes": [
+        {
+          "benched": "Caleb Douglas",
+          "benched_points": 9.4,
+          "started": "Mike Evans",
+          "started_points": 1.8,
+          "cost": 7.6
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Caleb Douglas",
+        "benched_pos": "WR",
+        "benched_points": 9.4,
+        "started": "Mike Evans",
+        "started_slot": "W/R/T",
+        "started_points": 1.8,
+        "swing": 7.6
+      },
+      "total_after_best_swap": 66.6,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Bo Nix",
+          "nfl_team": "DEN",
+          "player_id": "40875",
+          "points": 20.3,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Woody Marks",
+          "nfl_team": "HOU",
+          "player_id": "41902",
+          "points": 5.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Kenneth Walker III",
+          "nfl_team": "KC",
+          "player_id": "33996",
+          "points": 7.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Emeka Egbuka",
+          "nfl_team": "TB",
+          "player_id": "41804",
+          "points": 3.9,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Garrett Wilson",
+          "nfl_team": "NYJ",
+          "player_id": "33965",
+          "points": 4.6,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": "Q",
+          "name": "Darren Waller",
+          "nfl_team": "CAR",
+          "player_id": "28592",
+          "points": 0,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": "Q",
+          "name": "Mike Evans",
+          "nfl_team": "SF",
+          "player_id": "27535",
+          "points": 1.8,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Cairo Santos",
+          "nfl_team": "CHI",
+          "player_id": "28227",
+          "points": 13.4,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Bears",
+          "nfl_team": "CHI",
+          "player_id": "Bears",
+          "points": 2,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": "Q",
+          "name": "Caleb Douglas",
+          "nfl_team": "MIA",
+          "player_id": "42697",
+          "points": 9.4,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Dak Prescott",
+          "nfl_team": "DAL",
+          "player_id": "29369",
+          "points": 0,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Brandon Aubrey",
+          "nfl_team": "DAL",
+          "player_id": "40819",
+          "points": 0,
+          "pos": "K",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Giants",
+          "nfl_team": "NYG",
+          "player_id": "Giants",
+          "points": -2,
+          "pos": "DEF",
+          "slot": null
+        },
+        {
+          "injury": "IR-R",
+          "name": "Jeremiyah Love",
+          "nfl_team": "ARI",
+          "player_id": "42625",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "0-13",
+      "week_rank": 14
+    },
+    {
+      "team_id": "8",
+      "team": "Gowanus Heights Hex",
+      "manager": "Aaron",
+      "matchup_id": "5",
+      "points": 122.4,
+      "opponent": "THE FURY",
+      "opponent_id": "13",
+      "opponent_points": 98.4,
+      "result": "W",
+      "margin": 24.0,
+      "top_starter": {
+        "injury": null,
+        "name": "Bryce Young",
+        "nfl_team": "CAR",
+        "player_id": "40029",
+        "points": 31.3,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": "Q",
+        "name": "Sione Vaki",
+        "nfl_team": "DET",
+        "player_id": "41006",
+        "points": 4.4,
+        "pos": "RB",
+        "slot": "W/R/T"
+      },
+      "optimal_points": 147.8,
+      "points_left_on_bench": 25.4,
+      "lineup_efficiency": 0.8281,
+      "bench_mistakes": [
+        {
+          "benched": "Jameson Williams",
+          "benched_points": 25.5,
+          "started": "Sione Vaki",
+          "started_points": 4.4,
+          "cost": 21.1
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Jameson Williams",
+        "benched_pos": "WR",
+        "benched_points": 25.5,
+        "started": "Sione Vaki",
+        "started_slot": "W/R/T",
+        "started_points": 4.4,
+        "swing": 21.1
+      },
+      "total_after_best_swap": 143.5,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Bryce Young",
+          "nfl_team": "CAR",
+          "player_id": "40029",
+          "points": 31.3,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Bijan Robinson",
+          "nfl_team": "ATL",
+          "player_id": "40055",
+          "points": 11.4,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Zach Charbonnet",
+          "nfl_team": "SEA",
+          "player_id": "40075",
+          "points": 14.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Matthew Golden",
+          "nfl_team": "GB",
+          "player_id": "41808",
+          "points": 21.4,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Carnell Tate",
+          "nfl_team": "TEN",
+          "player_id": "42626",
+          "points": 17.2,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": "Q",
+          "name": "Sione Vaki",
+          "nfl_team": "DET",
+          "player_id": "41006",
+          "points": 4.4,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Jake Bates",
+          "nfl_team": "DET",
+          "player_id": "40835",
+          "points": 9.8,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "49ers",
+          "nfl_team": "SF",
+          "player_id": "49ers",
+          "points": 12,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Trey McBride",
+          "nfl_team": "ARI",
+          "player_id": "34010",
+          "points": 0,
+          "pos": "TE",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Jameson Williams",
+          "nfl_team": "DET",
+          "player_id": "33967",
+          "points": 25.5,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Tyler Allgeier",
+          "nfl_team": "ARI",
+          "player_id": "34107",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Chris Rodriguez Jr.",
+          "nfl_team": "JAX",
+          "player_id": "40231",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Hunter Henry",
+          "nfl_team": "NE",
+          "player_id": "29269",
+          "points": 4.3,
+          "pos": "TE",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "Alec Pierce",
+          "nfl_team": "IND",
+          "player_id": "34008",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        }
+      ],
+      "all_play_record": "12-1",
+      "week_rank": 2
+    },
+    {
+      "team_id": "13",
+      "team": "THE FURY",
+      "manager": "DAVID DEROSE",
+      "matchup_id": "5",
+      "points": 98.4,
+      "opponent": "Gowanus Heights Hex",
+      "opponent_id": "8",
+      "opponent_points": 122.4,
+      "result": "L",
+      "margin": 24.0,
+      "top_starter": {
+        "injury": null,
+        "name": "Caleb Williams",
+        "nfl_team": "CHI",
+        "player_id": "40900",
+        "points": 19.1,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Aaron Jones Sr.",
+        "nfl_team": "MIN",
+        "player_id": "30295",
+        "points": 6.7,
+        "pos": "RB",
+        "slot": "RB"
+      },
+      "optimal_points": 100.3,
+      "points_left_on_bench": 1.9,
+      "lineup_efficiency": 0.9811,
+      "bench_mistakes": [
+        {
+          "benched": "Jordyn Tyson",
+          "benched_points": 8.6,
+          "started": "Emanuel Wilson",
+          "started_points": 7.2,
+          "cost": 1.4
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Jordyn Tyson",
+        "benched_pos": "WR",
+        "benched_points": 8.6,
+        "started": "Emanuel Wilson",
+        "started_slot": "W/R/T",
+        "started_points": 7.2,
+        "swing": 1.4
+      },
+      "total_after_best_swap": 99.8,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Caleb Williams",
+          "nfl_team": "CHI",
+          "player_id": "40900",
+          "points": 19.1,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Christian McCaffrey",
+          "nfl_team": "SF",
+          "player_id": "30121",
+          "points": 10.6,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Aaron Jones Sr.",
+          "nfl_team": "MIN",
+          "player_id": "30295",
+          "points": 6.7,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Drake London",
+          "nfl_team": "ATL",
+          "player_id": "33963",
+          "points": 18.6,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Jalen Coker",
+          "nfl_team": "CAR",
+          "player_id": "41293",
+          "points": 9,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "George Kittle",
+          "nfl_team": "SF",
+          "player_id": "30259",
+          "points": 8,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Emanuel Wilson",
+          "nfl_team": "SEA",
+          "player_id": "40707",
+          "points": 7.2,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Chris Boswell",
+          "nfl_team": "PIT",
+          "player_id": "28188",
+          "points": 12.2,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Browns",
+          "nfl_team": "CLE",
+          "player_id": "Browns",
+          "points": 7,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": "Q",
+          "name": "Denzel Boston",
+          "nfl_team": "CLE",
+          "player_id": "42661",
+          "points": 1.2,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Rico Dowdle",
+          "nfl_team": "PIT",
+          "player_id": "33100",
+          "points": 1.5,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Jordyn Tyson",
+          "nfl_team": "NO",
+          "player_id": "42630",
+          "points": 8.6,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": "NA",
+          "name": "Brandon Aiyuk",
+          "nfl_team": "WAS",
+          "player_id": "32695",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": "IR",
+          "name": "Puka Nacua",
+          "nfl_team": "LAR",
+          "player_id": "40168",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        }
+      ],
+      "all_play_record": "7-6",
+      "week_rank": 7
+    },
+    {
+      "team_id": "11",
+      "team": "Schmul Gone Wild",
+      "manager": "Rick",
+      "matchup_id": "6",
+      "points": 71.7,
+      "opponent": "Sleeping With The Fishes",
+      "opponent_id": "12",
+      "opponent_points": 61.65,
+      "result": "W",
+      "margin": 10.05,
+      "top_starter": {
+        "injury": null,
+        "name": "Cam Ward",
+        "nfl_team": "TEN",
+        "player_id": "41786",
+        "points": 24.1,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "Xavier Restrepo",
+        "nfl_team": "TEN",
+        "player_id": "42368",
+        "points": 1.9,
+        "pos": "WR",
+        "slot": "W/R/T"
+      },
+      "optimal_points": 83.5,
+      "points_left_on_bench": 11.8,
+      "lineup_efficiency": 0.8587,
+      "bench_mistakes": [
+        {
+          "benched": "Jordan Love",
+          "benched_points": 32.1,
+          "started": "Cam Ward",
+          "started_points": 24.1,
+          "cost": 8.0
+        },
+        {
+          "benched": "Jaylen Waddle",
+          "benched_points": 5.7,
+          "started": "Xavier Restrepo",
+          "started_points": 1.9,
+          "cost": 3.8
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Jordan Love",
+        "benched_pos": "QB",
+        "benched_points": 32.1,
+        "started": "Cam Ward",
+        "started_slot": "QB",
+        "started_points": 24.1,
+        "swing": 8.0
+      },
+      "total_after_best_swap": 79.7,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Cam Ward",
+          "nfl_team": "TEN",
+          "player_id": "41786",
+          "points": 24.1,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Rhamondre Stevenson",
+          "nfl_team": "NE",
+          "player_id": "33508",
+          "points": 3.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Justice Hill",
+          "nfl_team": "BAL",
+          "player_id": "31945",
+          "points": 9.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Ja'Marr Chase",
+          "nfl_team": "CIN",
+          "player_id": "33393",
+          "points": 8,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "KC Concepcion Jr.",
+          "nfl_team": "CLE",
+          "player_id": "42646",
+          "points": 7.9,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Tyler Warren",
+          "nfl_team": "IND",
+          "player_id": "41799",
+          "points": 3.4,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "Xavier Restrepo",
+          "nfl_team": "TEN",
+          "player_id": "42368",
+          "points": 1.9,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Chase McLaughlin",
+          "nfl_team": "TB",
+          "player_id": "32417",
+          "points": 2,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Vikings",
+          "nfl_team": "MIN",
+          "player_id": "Vikings",
+          "points": 11,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": null,
+          "name": "Jaylen Waddle",
+          "nfl_team": "DEN",
+          "player_id": "33394",
+          "points": 5.7,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": "Q",
+          "name": "Jahmyr Gibbs",
+          "nfl_team": "DET",
+          "player_id": "40059",
+          "points": 0,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Jordan Love",
+          "nfl_team": "GB",
+          "player_id": "32696",
+          "points": 32.1,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Emmett Johnson",
+          "nfl_team": "KC",
+          "player_id": "42796",
+          "points": 0.4,
+          "pos": "RB",
+          "slot": null
+        }
+      ],
+      "all_play_record": "4-9",
+      "week_rank": 10
+    },
+    {
+      "team_id": "12",
+      "team": "Sleeping With The Fishes",
+      "manager": "William",
+      "matchup_id": "6",
+      "points": 61.65,
+      "opponent": "Schmul Gone Wild",
+      "opponent_id": "11",
+      "opponent_points": 71.7,
+      "result": "L",
+      "margin": 10.05,
+      "top_starter": {
+        "injury": null,
+        "name": "Fernando Mendoza",
+        "nfl_team": "LV",
+        "player_id": "42623",
+        "points": 12.45,
+        "pos": "QB",
+        "slot": "QB"
+      },
+      "worst_starter": {
+        "injury": null,
+        "name": "DeVonta Smith",
+        "nfl_team": "PHI",
+        "player_id": "33398",
+        "points": 0,
+        "pos": "WR",
+        "slot": "W/R/T"
+      },
+      "optimal_points": 69.85,
+      "points_left_on_bench": 8.2,
+      "lineup_efficiency": 0.8826,
+      "bench_mistakes": [
+        {
+          "benched": "Pat Freiermuth",
+          "benched_points": 5.2,
+          "started": "DeVonta Smith",
+          "started_points": 0,
+          "cost": 5.2
+        },
+        {
+          "benched": "Jayden Daniels",
+          "benched_points": 15.45,
+          "started": "Fernando Mendoza",
+          "started_points": 12.45,
+          "cost": 3.0
+        },
+        {
+          "benched": "Devin Singletary",
+          "benched_points": 1.3,
+          "started": "DeVonta Smith",
+          "started_points": 0,
+          "cost": 1.3
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Pat Freiermuth",
+        "benched_pos": "TE",
+        "benched_points": 5.2,
+        "started": "DeVonta Smith",
+        "started_slot": "W/R/T",
+        "started_points": 0,
+        "swing": 5.2
+      },
+      "total_after_best_swap": 66.85,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "injury": null,
+          "name": "Fernando Mendoza",
+          "nfl_team": "LV",
+          "player_id": "42623",
+          "points": 12.45,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        {
+          "injury": null,
+          "name": "Omarion Hampton",
+          "nfl_team": "LAC",
+          "player_id": "41807",
+          "points": 11.9,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Braelon Allen",
+          "nfl_team": "NYJ",
+          "player_id": "40981",
+          "points": 7.3,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        {
+          "injury": null,
+          "name": "Nico Collins",
+          "nfl_team": "HOU",
+          "player_id": "33477",
+          "points": 8.3,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Josh Cameron",
+          "nfl_team": "JAX",
+          "player_id": "42813",
+          "points": 4.9,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        {
+          "injury": null,
+          "name": "Dalton Kincaid",
+          "nfl_team": "BUF",
+          "player_id": "40048",
+          "points": 3.8,
+          "pos": "TE",
+          "slot": "TE"
+        },
+        {
+          "injury": null,
+          "name": "DeVonta Smith",
+          "nfl_team": "PHI",
+          "player_id": "33398",
+          "points": 0,
+          "pos": "WR",
+          "slot": "W/R/T"
+        },
+        {
+          "injury": null,
+          "name": "Jason Myers",
+          "nfl_team": "SEA",
+          "player_id": "28378",
+          "points": 8,
+          "pos": "K",
+          "slot": "K"
+        },
+        {
+          "injury": null,
+          "name": "Texans",
+          "nfl_team": "HOU",
+          "player_id": "Texans",
+          "points": 5,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "injury": "Q",
+          "name": "Parker Washington",
+          "nfl_team": "JAX",
+          "player_id": "40234",
+          "points": 0,
+          "pos": "WR",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Jayden Daniels",
+          "nfl_team": "WAS",
+          "player_id": "40896",
+          "points": 15.45,
+          "pos": "QB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Devin Singletary",
+          "nfl_team": "NYG",
+          "player_id": "31906",
+          "points": 1.3,
+          "pos": "RB",
+          "slot": null
+        },
+        {
+          "injury": null,
+          "name": "Pat Freiermuth",
+          "nfl_team": "PIT",
+          "player_id": "33443",
+          "points": 5.2,
+          "pos": "TE",
+          "slot": null
+        }
+      ],
+      "all_play_record": "1-12",
+      "week_rank": 13
+    }
+  ],
+  "facts": {
+    "highest_score": {
+      "team": "\u2018Ster the Pot",
+      "points": 125.7
+    },
+    "lowest_score": {
+      "team": "Canes to the Cup",
+      "points": 59
+    },
+    "average_score": 93.01,
+    "closest_game": {
+      "matchup_id": "6",
+      "winner": "Schmul Gone Wild",
+      "winner_points": 71.7,
+      "loser": "Sleeping With The Fishes",
+      "loser_points": 61.65,
+      "margin": 10.05,
+      "winner_id": "11",
+      "loser_id": "12",
+      "expected_margin": 17.56,
+      "upset_size": -17.56
+    },
+    "biggest_blowout": {
+      "matchup_id": "4",
+      "winner": "Busta Skreen",
+      "winner_points": 112.95,
+      "loser": "Canes to the Cup",
+      "loser_points": 59,
+      "margin": 53.95,
+      "winner_id": "5",
+      "loser_id": "6",
+      "expected_margin": -0.27,
+      "upset_size": 0.27
+    },
+    "unluckiest_loss": {
+      "team": "Philly Special",
+      "points": 100.45,
+      "opponent": "\u2018Ster the Pot",
+      "opponent_points": 125.7,
+      "would_have_beaten": 8,
+      "of_other_teams": 13
+    },
+    "luckiest_win": {
+      "team": "Schmul Gone Wild",
+      "points": 71.7,
+      "opponent": "Sleeping With The Fishes",
+      "opponent_points": 61.65
+    },
+    "biggest_upset": {
+      "winner": "\u2018Ster the Pot",
+      "loser": "Philly Special",
+      "score": "125.7 to 100.45",
+      "actual_margin": 25.25,
+      "winner_season_avg": 97.5,
+      "loser_season_avg": 99.16,
+      "expected_margin_for_loser": 1.66
+    },
+    "highest_scoring_player": {
+      "player": "Josh Allen",
+      "pos": "QB",
+      "team": "\u2018Ster the Pot",
+      "points": 37.7
+    },
+    "worst_starter_league_wide": {
+      "player": "Treylon Burks",
+      "pos": "WR",
+      "team": "\u2018Ster the Pot",
+      "points": 0
+    },
+    "top_5_players": [
+      {
+        "player": "Josh Allen",
+        "pos": "QB",
+        "team": "\u2018Ster the Pot",
+        "points": 37.7
+      },
+      {
+        "player": "Chuba Hubbard",
+        "pos": "RB",
+        "team": "Philly Special",
+        "points": 37.5
+      },
+      {
+        "player": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "team": "Busta Skreen",
+        "points": 35.1
+      },
+      {
+        "player": "Bryce Young",
+        "pos": "QB",
+        "team": "Gowanus Heights Hex",
+        "points": 31.3
+      },
+      {
+        "player": "Jared Goff",
+        "pos": "QB",
+        "team": "LT Bavaros",
+        "points": 28.7
+      }
+    ],
+    "biggest_bench_mistake": {
+      "team": "Gowanus Heights Hex",
+      "benched": "Jameson Williams",
+      "benched_points": 25.5,
+      "started": "Sione Vaki",
+      "started_points": 4.4,
+      "cost": 21.1
+    },
+    "would_have_won_with_one_legal_swap": [],
+    "optimal_lineup_only_note": [],
+    "bench_legends": [
+      {
+        "team": "LT Bavaros",
+        "manager": "David Kramer",
+        "benched": "Tre Tucker",
+        "benched_pos": "WR",
+        "benched_points": 14.7,
+        "started": "Stefon Diggs",
+        "started_slot": "WR",
+        "started_points": 4.8,
+        "swing": 9.9,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Canes to the Cup",
+        "manager": "Jonathan",
+        "benched": "Caleb Douglas",
+        "benched_pos": "WR",
+        "benched_points": 9.4,
+        "started": "Mike Evans",
+        "started_slot": "W/R/T",
+        "started_points": 1.8,
+        "swing": 7.6,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Dread the Bred",
+        "manager": "Jared Kramer",
+        "benched": "Austin Ekeler",
+        "benched_pos": "RB",
+        "benched_points": 8.8,
+        "started": "Samaje Perine",
+        "started_slot": "RB",
+        "started_points": 2.1,
+        "swing": 6.7,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Sleeping With The Fishes",
+        "manager": "William",
+        "benched": "Pat Freiermuth",
+        "benched_pos": "TE",
+        "benched_points": 5.2,
+        "started": "DeVonta Smith",
+        "started_slot": "W/R/T",
+        "started_points": 0,
+        "swing": 5.2,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Dread the Bred",
+        "manager": "Jared Kramer",
+        "benched": "Jordan Addison",
+        "benched_pos": "WR",
+        "benched_points": 6,
+        "started": "Rashee Rice",
+        "started_slot": "W/R/T",
+        "started_points": 2.5,
+        "swing": 3.5,
+        "is_best_swap_for_team": false,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Sleeping With The Fishes",
+        "manager": "William",
+        "benched": "Jayden Daniels",
+        "benched_pos": "QB",
+        "benched_points": 15.45,
+        "started": "Fernando Mendoza",
+        "started_slot": "QB",
+        "started_points": 12.45,
+        "swing": 3.0,
+        "is_best_swap_for_team": false,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Anchor Down",
+        "manager": "Eliza",
+        "benched": "DK Metcalf",
+        "benched_pos": "WR",
+        "benched_points": 9.1,
+        "started": "Rome Odunze",
+        "started_slot": "WR",
+        "started_points": 6.3,
+        "swing": 2.8,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "LT Bavaros",
+        "manager": "David Kramer",
+        "benched": "Cooper Kupp",
+        "benched_pos": "WR",
+        "benched_points": 6.2,
+        "started": "Stefon Diggs",
+        "started_slot": "WR",
+        "started_points": 4.8,
+        "swing": 1.4,
+        "is_best_swap_for_team": false,
+        "flipped_the_game": false
+      }
+    ],
+    "least_efficient_lineup": {
+      "team": "Gowanus Heights Hex",
+      "efficiency": 0.8281
+    },
+    "standings": [
+      {
+        "losses": 4,
+        "manager": "Aaron",
+        "name": "Gowanus Heights Hex",
+        "points_against": 1270.35,
+        "points_for": 1392.85,
+        "team_id": "8",
+        "ties": 0,
+        "wins": 10,
+        "games_played": 14,
+        "rank": 1
+      },
+      {
+        "losses": 5,
+        "manager": "Matthew",
+        "name": "\u2018Ster the Pot",
+        "points_against": 1267.55,
+        "points_for": 1393.25,
+        "team_id": "14",
+        "ties": 0,
+        "wins": 9,
+        "games_played": 14,
+        "rank": 2
+      },
+      {
+        "losses": 5,
+        "manager": "Rick",
+        "name": "Schmul Gone Wild",
+        "points_against": 1259.2,
+        "points_for": 1370.5,
+        "team_id": "11",
+        "ties": 0,
+        "wins": 9,
+        "games_played": 14,
+        "rank": 3
+      },
+      {
+        "losses": 5,
+        "manager": "Ass in a Box",
+        "name": "Ass in a Box",
+        "points_against": 1249.7,
+        "points_for": 1318.5,
+        "team_id": "4",
+        "ties": 0,
+        "wins": 9,
+        "games_played": 14,
+        "rank": 4
+      },
+      {
+        "losses": 6,
+        "manager": "David",
+        "name": "Busta Skreen",
+        "points_against": 1114.85,
+        "points_for": 1267.15,
+        "team_id": "5",
+        "ties": 0,
+        "wins": 8,
+        "games_played": 14,
+        "rank": 5
+      },
+      {
+        "losses": 6,
+        "manager": "Jared Kramer",
+        "name": "Dread the Bred",
+        "points_against": 1300.9,
+        "points_for": 1252.2,
+        "team_id": "7",
+        "ties": 0,
+        "wins": 8,
+        "games_played": 14,
+        "rank": 6
+      },
+      {
+        "losses": 7,
+        "manager": "Scott",
+        "name": "1.21 Gigawatts",
+        "points_against": 1288.25,
+        "points_for": 1402.2,
+        "team_id": "2",
+        "ties": 0,
+        "wins": 7,
+        "games_played": 14,
+        "rank": 7
+      },
+      {
+        "losses": 7,
+        "manager": "Fran",
+        "name": "Krispy",
+        "points_against": 1277.75,
+        "points_for": 1353.95,
+        "team_id": "9",
+        "ties": 0,
+        "wins": 7,
+        "games_played": 14,
+        "rank": 8
+      },
+      {
+        "losses": 7,
+        "manager": "DAVID DEROSE",
+        "name": "THE FURY",
+        "points_against": 1203.0,
+        "points_for": 1331.45,
+        "team_id": "13",
+        "ties": 0,
+        "wins": 7,
+        "games_played": 14,
+        "rank": 9
+      },
+      {
+        "losses": 8,
+        "manager": "Eliza",
+        "name": "Anchor Down",
+        "points_against": 1421.5,
+        "points_for": 1243.55,
+        "team_id": "3",
+        "ties": 0,
+        "wins": 6,
+        "games_played": 14,
+        "rank": 10
+      },
+      {
+        "losses": 8,
+        "manager": "William",
+        "name": "Sleeping With The Fishes",
+        "points_against": 1260.3,
+        "points_for": 1132.25,
+        "team_id": "12",
+        "ties": 0,
+        "wins": 6,
+        "games_played": 14,
+        "rank": 11
+      },
+      {
+        "losses": 9,
+        "manager": "Daniel Porter",
+        "name": "Philly Special",
+        "points_against": 1486.3,
+        "points_for": 1389.55,
+        "team_id": "10",
+        "ties": 0,
+        "wins": 5,
+        "games_played": 14,
+        "rank": 12
+      },
+      {
+        "losses": 10,
+        "manager": "Jonathan",
+        "name": "Canes to the Cup",
+        "points_against": 1455.6,
+        "points_for": 1216.6,
+        "team_id": "6",
+        "ties": 0,
+        "wins": 4,
+        "games_played": 14,
+        "rank": 13
+      },
+      {
+        "losses": 11,
+        "manager": "David Kramer",
+        "name": "LT Bavaros",
+        "points_against": 1360.05,
+        "points_for": 1151.3,
+        "team_id": "1",
+        "ties": 0,
+        "wins": 3,
+        "games_played": 14,
+        "rank": 14
+      }
+    ],
+    "streaks": [
+      {
+        "team": "Gowanus Heights Hex",
+        "streak": "W4",
+        "kind": "W",
+        "length": 4,
+        "results": "LLWWWLWWWLWWWW"
+      },
+      {
+        "team": "Ass in a Box",
+        "streak": "W2",
+        "kind": "W",
+        "length": 2,
+        "results": "WWWLWWWLLWLLWW"
+      },
+      {
+        "team": "1.21 Gigawatts",
+        "streak": "W2",
+        "kind": "W",
+        "length": 2,
+        "results": "LLWWLWWWLLLLWW"
+      },
+      {
+        "team": "Krispy",
+        "streak": "W2",
+        "kind": "W",
+        "length": 2,
+        "results": "LLLWLWLWWLWLWW"
+      },
+      {
+        "team": "\u2018Ster the Pot",
+        "streak": "W1",
+        "kind": "W",
+        "length": 1,
+        "results": "WWLWLLWWWLWWLW"
+      },
+      {
+        "team": "Busta Skreen",
+        "streak": "W1",
+        "kind": "W",
+        "length": 1,
+        "results": "LWLWWWWLLWWLLW"
+      },
+      {
+        "team": "Schmul Gone Wild",
+        "streak": "W1",
+        "kind": "W",
+        "length": 1,
+        "results": "LWWLWLLWWWWWLW"
+      },
+      {
+        "team": "Canes to the Cup",
+        "streak": "L8",
+        "kind": "L",
+        "length": 8,
+        "results": "WWWLLWLLLLLLLL"
+      },
+      {
+        "team": "Philly Special",
+        "streak": "L4",
+        "kind": "L",
+        "length": 4,
+        "results": "LWLLLWLWWWLLLL"
+      },
+      {
+        "team": "LT Bavaros",
+        "streak": "L2",
+        "kind": "L",
+        "length": 2,
+        "results": "LLLLLLWLLWLWLL"
+      },
+      {
+        "team": "Sleeping With The Fishes",
+        "streak": "L2",
+        "kind": "L",
+        "length": 2,
+        "results": "WWLLWLLWLLWWLL"
+      },
+      {
+        "team": "Dread the Bred",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "WLLLWWWLWWWLWL"
+      },
+      {
+        "team": "Anchor Down",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "WLWWLLLLLWLWWL"
+      },
+      {
+        "team": "THE FURY",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "WLWWWLLLWLLWWL"
+      }
+    ],
+    "record_changes": [
+      {
+        "team": "\u2018Ster the Pot",
+        "rank": 2,
+        "previous_rank": 3,
+        "change": 1
+      },
+      {
+        "team": "Schmul Gone Wild",
+        "rank": 3,
+        "previous_rank": 2,
+        "change": -1
+      },
+      {
+        "team": "Busta Skreen",
+        "rank": 5,
+        "previous_rank": 7,
+        "change": 2
+      },
+      {
+        "team": "Dread the Bred",
+        "rank": 6,
+        "previous_rank": 5,
+        "change": -1
+      },
+      {
+        "team": "1.21 Gigawatts",
+        "rank": 7,
+        "previous_rank": 8,
+        "change": 1
+      },
+      {
+        "team": "Krispy",
+        "rank": 8,
+        "previous_rank": 9,
+        "change": 1
+      },
+      {
+        "team": "THE FURY",
+        "rank": 9,
+        "previous_rank": 6,
+        "change": -3
+      }
+    ],
+    "historical": {
+      "weeks_of_history": 13,
+      "top_score_context": {
+        "team": "\u2018Ster the Pot",
+        "points": 125.7,
+        "all_time_rank": 12,
+        "is_league_record": false,
+        "last_time_higher": {
+          "season": "2026",
+          "week": 12,
+          "team": "Gowanus Heights Hex",
+          "points": 130.4
+        }
+      },
+      "low_score_context": {
+        "team": "Canes to the Cup",
+        "points": 59,
+        "is_league_low": false,
+        "worse_performances_on_record": 8
+      },
+      "league_history_average": 92.93
+    },
+    "transactions": [
+      {
+        "adds": [
+          {
+            "player": "Marvin Harrison Jr.",
+            "player_id": "40893",
+            "pos": "WR",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Sam Roush",
+            "player_id": null,
+            "pos": "TE",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "faab_bid": 0,
+        "team_ids": [
+          "14"
+        ],
+        "ts": 1796808000,
+        "type": "free_agent",
+        "teams": [
+          "\u2018Ster the Pot"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Panthers",
+            "player_id": "Panthers",
+            "pos": "DEF",
+            "team_id": "4",
+            "team": "Ass in a Box"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Packers",
+            "player_id": null,
+            "pos": "DEF",
+            "team_id": "4",
+            "team": "Ass in a Box"
+          }
+        ],
+        "faab_bid": 0,
+        "team_ids": [
+          "4"
+        ],
+        "ts": 1796808000,
+        "type": "free_agent",
+        "teams": [
+          "Ass in a Box"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Eli Raridon",
+            "player_id": "42717",
+            "pos": "TE",
+            "team_id": "5",
+            "team": "Busta Skreen"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Tyrone Tracy Jr.",
+            "player_id": null,
+            "pos": "RB",
+            "team_id": "5",
+            "team": "Busta Skreen"
+          }
+        ],
+        "faab_bid": 2,
+        "team_ids": [
+          "5"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Busta Skreen"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Harrison Wallace III",
+            "player_id": "42979",
+            "pos": "WR",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Makai Lemon",
+            "player_id": null,
+            "pos": "WR",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "faab_bid": 3,
+        "team_ids": [
+          "14"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "\u2018Ster the Pot"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Matt Gay",
+            "player_id": "31977",
+            "pos": "K",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Evan McPherson",
+            "player_id": null,
+            "pos": "K",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "faab_bid": 3,
+        "team_ids": [
+          "2"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "1.21 Gigawatts"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Hunter Henry",
+            "player_id": "29269",
+            "pos": "TE",
+            "team_id": "8",
+            "team": "Gowanus Heights Hex"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Konata Mumpfield",
+            "player_id": "42035",
+            "pos": "WR",
+            "team_id": "8",
+            "team": "Gowanus Heights Hex"
+          }
+        ],
+        "faab_bid": 5,
+        "team_ids": [
+          "8"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Gowanus Heights Hex"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Brenton Strange",
+            "player_id": "40078",
+            "pos": "TE",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "AJ Barner",
+            "player_id": null,
+            "pos": "TE",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "faab_bid": 5,
+        "team_ids": [
+          "2"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "1.21 Gigawatts"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Anthony Richardson Sr.",
+            "player_id": "40040",
+            "pos": "QB",
+            "team_id": "4",
+            "team": "Ass in a Box"
+          }
+        ],
+        "date": "12/09",
+        "drops": [],
+        "faab_bid": 7,
+        "team_ids": [
+          "4"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Ass in a Box"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Fernando Mendoza",
+            "player_id": "42623",
+            "pos": "QB",
+            "team_id": "12",
+            "team": "Sleeping With The Fishes"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Ameer Abdullah",
+            "player_id": null,
+            "pos": "RB",
+            "team_id": "12",
+            "team": "Sleeping With The Fishes"
+          }
+        ],
+        "faab_bid": 9,
+        "team_ids": [
+          "12"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Sleeping With The Fishes"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Audric Estime",
+            "player_id": "41019",
+            "pos": "RB",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Xavier Worthy",
+            "player_id": null,
+            "pos": "WR",
+            "team_id": "2",
+            "team": "1.21 Gigawatts"
+          }
+        ],
+        "faab_bid": 10,
+        "team_ids": [
+          "2"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "1.21 Gigawatts"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Shedeur Sanders",
+            "player_id": "41930",
+            "pos": "QB",
+            "team_id": "9",
+            "team": "Krispy"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Cameron Dicker",
+            "player_id": null,
+            "pos": "K",
+            "team_id": "9",
+            "team": "Krispy"
+          }
+        ],
+        "faab_bid": 17,
+        "team_ids": [
+          "9"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Krispy"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Sione Vaki",
+            "player_id": "41006",
+            "pos": "RB",
+            "team_id": "8",
+            "team": "Gowanus Heights Hex"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Kaelon Black",
+            "player_id": null,
+            "pos": "RB",
+            "team_id": "8",
+            "team": "Gowanus Heights Hex"
+          }
+        ],
+        "faab_bid": 20,
+        "team_ids": [
+          "8"
+        ],
+        "ts": 1796808000,
+        "type": "waiver",
+        "teams": [
+          "Gowanus Heights Hex"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Elic Ayomanor",
+            "player_id": null,
+            "pos": "WR",
+            "team_id": "11",
+            "team": "Schmul Gone Wild"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Kyle Pitts Sr.",
+            "player_id": null,
+            "pos": "TE",
+            "team_id": "11",
+            "team": "Schmul Gone Wild"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "11"
+        ],
+        "ts": 1796813760,
+        "type": "free_agent",
+        "teams": [
+          "Schmul Gone Wild"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Matthew Stafford",
+            "player_id": "9265",
+            "pos": "QB",
+            "team_id": "4",
+            "team": "Ass in a Box"
+          }
+        ],
+        "date": "12/09",
+        "drops": [],
+        "faab_bid": null,
+        "team_ids": [
+          "4"
+        ],
+        "ts": 1796820720,
+        "type": "free_agent",
+        "teams": [
+          "Ass in a Box"
+        ]
+      },
+      {
+        "adds": [],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Bengals",
+            "player_id": null,
+            "pos": "DEF",
+            "team_id": "13",
+            "team": "THE FURY"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "13"
+        ],
+        "ts": 1796855220,
+        "type": "free_agent",
+        "teams": [
+          "THE FURY"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Emanuel Wilson",
+            "player_id": "40707",
+            "pos": "RB",
+            "team_id": "13",
+            "team": "THE FURY"
+          }
+        ],
+        "date": "12/09",
+        "drops": [],
+        "faab_bid": null,
+        "team_ids": [
+          "13"
+        ],
+        "ts": 1796855280,
+        "type": "free_agent",
+        "teams": [
+          "THE FURY"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Falcons",
+            "player_id": "Falcons",
+            "pos": "DEF",
+            "team_id": "10",
+            "team": "Philly Special"
+          }
+        ],
+        "date": "12/09",
+        "drops": [
+          {
+            "player": "Commanders",
+            "player_id": null,
+            "pos": "DEF",
+            "team_id": "10",
+            "team": "Philly Special"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "10"
+        ],
+        "ts": 1796870160,
+        "type": "free_agent",
+        "teams": [
+          "Philly Special"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Isiah Pacheco",
+            "player_id": "34207",
+            "pos": "RB",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "date": "12/10",
+        "drops": [
+          {
+            "player": "David Montgomery",
+            "player_id": null,
+            "pos": "RB",
+            "team_id": "14",
+            "team": "\u2018Ster the Pot"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "14"
+        ],
+        "ts": 1796880420,
+        "type": "free_agent",
+        "teams": [
+          "\u2018Ster the Pot"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Cairo Santos",
+            "player_id": "28227",
+            "pos": "K",
+            "team_id": "6",
+            "team": "Canes to the Cup"
+          }
+        ],
+        "date": "12/10",
+        "drops": [
+          {
+            "player": "Mike Gesicki",
+            "player_id": null,
+            "pos": "TE",
+            "team_id": "6",
+            "team": "Canes to the Cup"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "6"
+        ],
+        "ts": 1796913840,
+        "type": "free_agent",
+        "teams": [
+          "Canes to the Cup"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Bo Nix",
+            "player_id": "40875",
+            "pos": "QB",
+            "team_id": "6",
+            "team": "Canes to the Cup"
+          }
+        ],
+        "date": "12/10",
+        "drops": [
+          {
+            "player": "Kimani Vidal",
+            "player_id": null,
+            "pos": "RB",
+            "team_id": "6",
+            "team": "Canes to the Cup"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "6"
+        ],
+        "ts": 1796913840,
+        "type": "free_agent",
+        "teams": [
+          "Canes to the Cup"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Konata Mumpfield",
+            "player_id": "42035",
+            "pos": "WR",
+            "team_id": "10",
+            "team": "Philly Special"
+          }
+        ],
+        "date": "12/12",
+        "drops": [
+          {
+            "player": "Courtland Sutton",
+            "player_id": null,
+            "pos": "WR",
+            "team_id": "10",
+            "team": "Philly Special"
+          }
+        ],
+        "faab_bid": 3,
+        "team_ids": [
+          "10"
+        ],
+        "ts": 1797064560,
+        "type": "waiver",
+        "teams": [
+          "Philly Special"
+        ]
+      },
+      {
+        "adds": [],
+        "date": "12/12",
+        "drops": [
+          {
+            "player": "Cardinals",
+            "player_id": null,
+            "pos": "DEF",
+            "team_id": "5",
+            "team": "Busta Skreen"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "5"
+        ],
+        "ts": 1797124920,
+        "type": "free_agent",
+        "teams": [
+          "Busta Skreen"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Raheim Sanders",
+            "player_id": "42139",
+            "pos": "RB",
+            "team_id": "5",
+            "team": "Busta Skreen"
+          }
+        ],
+        "date": "12/12",
+        "drops": [],
+        "faab_bid": null,
+        "team_ids": [
+          "5"
+        ],
+        "ts": 1797124980,
+        "type": "free_agent",
+        "teams": [
+          "Busta Skreen"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Lions",
+            "player_id": "Lions",
+            "pos": "DEF",
+            "team_id": "7",
+            "team": "Dread the Bred"
+          }
+        ],
+        "date": "12/13",
+        "drops": [
+          {
+            "player": "Bills",
+            "player_id": null,
+            "pos": "DEF",
+            "team_id": "7",
+            "team": "Dread the Bred"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "7"
+        ],
+        "ts": 1797180600,
+        "type": "free_agent",
+        "teams": [
+          "Dread the Bred"
+        ]
+      },
+      {
+        "adds": [
+          {
+            "player": "Xavier Restrepo",
+            "player_id": "42368",
+            "pos": "WR",
+            "team_id": "11",
+            "team": "Schmul Gone Wild"
+          }
+        ],
+        "date": "12/13",
+        "drops": [
+          {
+            "player": "Elic Ayomanor",
+            "player_id": null,
+            "pos": "WR",
+            "team_id": "11",
+            "team": "Schmul Gone Wild"
+          }
+        ],
+        "faab_bid": null,
+        "team_ids": [
+          "11"
+        ],
+        "ts": 1797183600,
+        "type": "free_agent",
+        "teams": [
+          "Schmul Gone Wild"
+        ]
+      }
+    ],
+    "trades": [],
+    "waiver_pickups": {
+      "pickups": [
+        {
+          "player": "Anthony Richardson Sr.",
+          "pos": "QB",
+          "manager": "Ass in a Box",
+          "team": "Ass in a Box",
+          "date": "12/09",
+          "faab_bid": 7,
+          "status": "started",
+          "slot": "QB",
+          "points": 28.6
+        },
+        {
+          "player": "Raheim Sanders",
+          "pos": "RB",
+          "manager": "David",
+          "team": "Busta Skreen",
+          "date": "12/12",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "RB",
+          "points": 22.7
+        },
+        {
+          "player": "Bo Nix",
+          "pos": "QB",
+          "manager": "Jonathan",
+          "team": "Canes to the Cup",
+          "date": "12/10",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "QB",
+          "points": 20.3
+        },
+        {
+          "player": "Shedeur Sanders",
+          "pos": "QB",
+          "manager": "Fran",
+          "team": "Krispy",
+          "date": "12/09",
+          "faab_bid": 17,
+          "status": "started",
+          "slot": "QB",
+          "points": 18.05
+        },
+        {
+          "player": "Matt Gay",
+          "pos": "K",
+          "manager": "Scott",
+          "team": "1.21 Gigawatts",
+          "date": "12/09",
+          "faab_bid": 3,
+          "status": "started",
+          "slot": "K",
+          "points": 16.3
+        },
+        {
+          "player": "Cairo Santos",
+          "pos": "K",
+          "manager": "Jonathan",
+          "team": "Canes to the Cup",
+          "date": "12/10",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "K",
+          "points": 13.4
+        },
+        {
+          "player": "Fernando Mendoza",
+          "pos": "QB",
+          "manager": "William",
+          "team": "Sleeping With The Fishes",
+          "date": "12/09",
+          "faab_bid": 9,
+          "status": "started",
+          "slot": "QB",
+          "points": 12.45
+        },
+        {
+          "player": "Isiah Pacheco",
+          "pos": "RB",
+          "manager": "Matthew",
+          "team": "\u2018Ster the Pot",
+          "date": "12/10",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 7.7
+        },
+        {
+          "player": "Matthew Stafford",
+          "pos": "QB",
+          "manager": "Ass in a Box",
+          "team": "Ass in a Box",
+          "date": "12/09",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 7.4
+        },
+        {
+          "player": "Emanuel Wilson",
+          "pos": "RB",
+          "manager": "DAVID DEROSE",
+          "team": "THE FURY",
+          "date": "12/09",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "W/R/T",
+          "points": 7.2
+        },
+        {
+          "player": "Konata Mumpfield",
+          "pos": "WR",
+          "manager": "Daniel Porter",
+          "team": "Philly Special",
+          "date": "12/12",
+          "faab_bid": 3,
+          "status": "started",
+          "slot": "WR",
+          "points": 4.7
+        },
+        {
+          "player": "Sione Vaki",
+          "pos": "RB",
+          "manager": "Aaron",
+          "team": "Gowanus Heights Hex",
+          "date": "12/09",
+          "faab_bid": 20,
+          "status": "started",
+          "slot": "W/R/T",
+          "points": 4.4
+        },
+        {
+          "player": "Hunter Henry",
+          "pos": "TE",
+          "manager": "Aaron",
+          "team": "Gowanus Heights Hex",
+          "date": "12/09",
+          "faab_bid": 5,
+          "status": "benched",
+          "slot": null,
+          "points": 4.3
+        },
+        {
+          "player": "Lions",
+          "pos": "DEF",
+          "manager": "Jared Kramer",
+          "team": "Dread the Bred",
+          "date": "12/13",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "DEF",
+          "points": 4
+        },
+        {
+          "player": "Marvin Harrison Jr.",
+          "pos": "WR",
+          "manager": "Matthew",
+          "team": "\u2018Ster the Pot",
+          "date": "12/09",
+          "faab_bid": 0,
+          "status": "benched",
+          "slot": null,
+          "points": 3.8
+        },
+        {
+          "player": "Panthers",
+          "pos": "DEF",
+          "manager": "Ass in a Box",
+          "team": "Ass in a Box",
+          "date": "12/09",
+          "faab_bid": 0,
+          "status": "started",
+          "slot": "DEF",
+          "points": 3
+        },
+        {
+          "player": "Falcons",
+          "pos": "DEF",
+          "manager": "Daniel Porter",
+          "team": "Philly Special",
+          "date": "12/09",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "DEF",
+          "points": 3
+        },
+        {
+          "player": "Xavier Restrepo",
+          "pos": "WR",
+          "manager": "Rick",
+          "team": "Schmul Gone Wild",
+          "date": "12/13",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "W/R/T",
+          "points": 1.9
+        },
+        {
+          "player": "Audric Estime",
+          "pos": "RB",
+          "manager": "Scott",
+          "team": "1.21 Gigawatts",
+          "date": "12/09",
+          "faab_bid": 10,
+          "status": "benched",
+          "slot": null,
+          "points": 0.8
+        },
+        {
+          "player": "Eli Raridon",
+          "pos": "TE",
+          "manager": "David",
+          "team": "Busta Skreen",
+          "date": "12/09",
+          "faab_bid": 2,
+          "status": "benched",
+          "slot": null,
+          "points": 0
+        },
+        {
+          "player": "Harrison Wallace III",
+          "pos": "WR",
+          "manager": "Matthew",
+          "team": "\u2018Ster the Pot",
+          "date": "12/09",
+          "faab_bid": 3,
+          "status": "benched",
+          "slot": null,
+          "points": 0
+        },
+        {
+          "player": "Brenton Strange",
+          "pos": "TE",
+          "manager": "Scott",
+          "team": "1.21 Gigawatts",
+          "date": "12/09",
+          "faab_bid": 5,
+          "status": "started",
+          "slot": "TE",
+          "points": 0
+        }
+      ],
+      "added_but_did_not_count": [
+        {
+          "player": "Elic Ayomanor",
+          "pos": "WR",
+          "manager": "Rick",
+          "team": "Schmul Gone Wild",
+          "date": "12/09",
+          "faab_bid": null,
+          "status": "not on the roster at kickoff",
+          "slot": null,
+          "points": null
+        }
+      ],
+      "best_add": {
+        "player": "Anthony Richardson Sr.",
+        "pos": "QB",
+        "manager": "Ass in a Box",
+        "team": "Ass in a Box",
+        "date": "12/09",
+        "faab_bid": 7,
+        "status": "started",
+        "slot": "QB",
+        "points": 28.6
+      },
+      "worst_add": {
+        "player": "Brenton Strange",
+        "pos": "TE",
+        "manager": "Scott",
+        "team": "1.21 Gigawatts",
+        "date": "12/09",
+        "faab_bid": 5,
+        "status": "started",
+        "slot": "TE",
+        "points": 0
+      }
+    },
+    "match_summaries": [
+      {
+        "winner": "\u2018Ster the Pot",
+        "winner_points": 125.7,
+        "loser": "Philly Special",
+        "loser_points": 100.45,
+        "margin": 25.25,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Josh Allen",
+          "nfl_team": "BUF",
+          "player_id": "30977",
+          "points": 37.7,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Chuba Hubbard",
+          "nfl_team": "CAR",
+          "player_id": "33514",
+          "points": 37.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Seahawks",
+          "nfl_team": "SEA",
+          "player_id": "Seahawks",
+          "points": 16,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "Ass in a Box",
+        "winner_points": 111.6,
+        "loser": "LT Bavaros",
+        "loser_points": 95.1,
+        "margin": 16.5,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Anthony Richardson Sr.",
+          "nfl_team": "IND",
+          "player_id": "40040",
+          "points": 28.6,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Jared Goff",
+          "nfl_team": "DET",
+          "player_id": "29235",
+          "points": 28.7,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Panthers",
+          "nfl_team": "CAR",
+          "player_id": "Panthers",
+          "points": 3,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "1.21 Gigawatts",
+        "winner_points": 97.65,
+        "loser": "Dread the Bred",
+        "loser_points": 71.05,
+        "margin": 26.6,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Jonathan Taylor",
+          "nfl_team": "IND",
+          "player_id": "32711",
+          "points": 19.5,
+          "pos": "RB",
+          "slot": "RB"
+        },
+        "loser_top_scorer": {
+          "injury": "Q",
+          "name": "Patrick Mahomes",
+          "nfl_team": "KC",
+          "player_id": "30123",
+          "points": 16.35,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Eagles",
+          "nfl_team": "PHI",
+          "player_id": "Eagles",
+          "points": 4,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "Krispy",
+        "winner_points": 103.35,
+        "loser": "Anchor Down",
+        "loser_points": 71.1,
+        "margin": 32.25,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Shedeur Sanders",
+          "nfl_team": "CLE",
+          "player_id": "41930",
+          "points": 18.05,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Chase Brown",
+          "nfl_team": "CIN",
+          "player_id": "40196",
+          "points": 17,
+          "pos": "RB",
+          "slot": "W/R/T"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Jaguars",
+          "nfl_team": "JAX",
+          "player_id": "Jaguars",
+          "points": 9,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "Busta Skreen",
+        "winner_points": 112.95,
+        "loser": "Canes to the Cup",
+        "loser_points": 59,
+        "margin": 53.95,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Jaxon Smith-Njigba",
+          "nfl_team": "SEA",
+          "player_id": "40041",
+          "points": 35.1,
+          "pos": "WR",
+          "slot": "WR"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Bo Nix",
+          "nfl_team": "DEN",
+          "player_id": "40875",
+          "points": 20.3,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Raiders",
+          "nfl_team": "LV",
+          "player_id": "Raiders",
+          "points": 1,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "Gowanus Heights Hex",
+        "winner_points": 122.4,
+        "loser": "THE FURY",
+        "loser_points": 98.4,
+        "margin": 24.0,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Bryce Young",
+          "nfl_team": "CAR",
+          "player_id": "40029",
+          "points": 31.3,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Caleb Williams",
+          "nfl_team": "CHI",
+          "player_id": "40900",
+          "points": 19.1,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "49ers",
+          "nfl_team": "SF",
+          "player_id": "49ers",
+          "points": 12,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      },
+      {
+        "winner": "Schmul Gone Wild",
+        "winner_points": 71.7,
+        "loser": "Sleeping With The Fishes",
+        "loser_points": 61.65,
+        "margin": 10.05,
+        "tie": false,
+        "winner_top_scorer": {
+          "injury": null,
+          "name": "Cam Ward",
+          "nfl_team": "TEN",
+          "player_id": "41786",
+          "points": 24.1,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "loser_top_scorer": {
+          "injury": null,
+          "name": "Fernando Mendoza",
+          "nfl_team": "LV",
+          "player_id": "42623",
+          "points": 12.45,
+          "pos": "QB",
+          "slot": "QB"
+        },
+        "winner_def": {
+          "injury": null,
+          "name": "Vikings",
+          "nfl_team": "MIN",
+          "player_id": "Vikings",
+          "points": 11,
+          "pos": "DEF",
+          "slot": "DEF"
+        }
+      }
+    ],
+    "studs_who_failed": {
+      "position_medians": {
+        "QB": 18.58,
+        "RB": 10,
+        "WR": 8.2,
+        "TE": 3.8,
+        "K": 9.25,
+        "DEF": 4.0
+      },
+      "busts": [
+        {
+          "player": "Joe Milton",
+          "pos": "QB",
+          "nfl_team": "PHI",
+          "points": 2.65,
+          "team": "Philly Special",
+          "manager": "Daniel Porter",
+          "position_median": 18.58,
+          "pct_of_median": 14.3,
+          "injury": null
+        },
+        {
+          "player": "Josh Downs",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "points": 1.7,
+          "team": "Busta Skreen",
+          "manager": "David",
+          "position_median": 8.2,
+          "pct_of_median": 20.7,
+          "injury": null
+        },
+        {
+          "player": "Samaje Perine",
+          "pos": "RB",
+          "nfl_team": "CIN",
+          "points": 2.1,
+          "team": "Dread the Bred",
+          "manager": "Jared Kramer",
+          "position_median": 10,
+          "pct_of_median": 21.0,
+          "injury": null
+        },
+        {
+          "player": "Tyler Bass",
+          "pos": "K",
+          "nfl_team": "BUF",
+          "points": 2,
+          "team": "Anchor Down",
+          "manager": "Eliza",
+          "position_median": 9.25,
+          "pct_of_median": 21.6,
+          "injury": null
+        },
+        {
+          "player": "Chase McLaughlin",
+          "pos": "K",
+          "nfl_team": "TB",
+          "points": 2,
+          "team": "Schmul Gone Wild",
+          "manager": "Rick",
+          "position_median": 9.25,
+          "pct_of_median": 21.6,
+          "injury": null
+        },
+        {
+          "player": "Mike Evans",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "points": 1.8,
+          "team": "Canes to the Cup",
+          "manager": "Jonathan",
+          "position_median": 8.2,
+          "pct_of_median": 22.0,
+          "injury": "Q"
+        },
+        {
+          "player": "Xavier Restrepo",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "points": 1.9,
+          "team": "Schmul Gone Wild",
+          "manager": "Rick",
+          "position_median": 8.2,
+          "pct_of_median": 23.2,
+          "injury": null
+        },
+        {
+          "player": "Broncos",
+          "pos": "DEF",
+          "nfl_team": "DEN",
+          "points": 1,
+          "team": "LT Bavaros",
+          "manager": "David Kramer",
+          "position_median": 4.0,
+          "pct_of_median": 25.0,
+          "injury": null
+        }
+      ],
+      "started_but_never_played": [
+        {
+          "player": "Brenton Strange",
+          "pos": "TE",
+          "nfl_team": "JAX",
+          "points": 0,
+          "team": "1.21 Gigawatts",
+          "manager": "Scott",
+          "position_median": 3.8,
+          "pct_of_median": 0.0,
+          "injury": null
+        },
+        {
+          "player": "Darren Waller",
+          "pos": "TE",
+          "nfl_team": "CAR",
+          "points": 0,
+          "team": "Canes to the Cup",
+          "manager": "Jonathan",
+          "position_median": 3.8,
+          "pct_of_median": 0.0,
+          "injury": "Q"
+        },
+        {
+          "player": "DeVonta Smith",
+          "pos": "WR",
+          "nfl_team": "PHI",
+          "points": 0,
+          "team": "Sleeping With The Fishes",
+          "manager": "William",
+          "position_median": 8.2,
+          "pct_of_median": 0.0,
+          "injury": null
+        },
+        {
+          "player": "Treylon Burks",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "points": 0,
+          "team": "\u2018Ster the Pot",
+          "manager": "Matthew",
+          "position_median": 8.2,
+          "pct_of_median": 0.0,
+          "injury": null
+        }
+      ]
+    },
+    "call_the_doctor": [
+      {
+        "team": "Canes to the Cup",
+        "manager": "Jonathan",
+        "points": 59,
+        "rank": 14,
+        "of": 14,
+        "result": "L",
+        "opponent": "Busta Skreen",
+        "opponent_points": 112.95,
+        "record": "4-10",
+        "reasons": [
+          "one of the week's lowest scores",
+          "record (4-10)"
+        ]
+      },
+      {
+        "team": "Sleeping With The Fishes",
+        "manager": "William",
+        "points": 61.65,
+        "rank": 13,
+        "of": 14,
+        "result": "L",
+        "opponent": "Schmul Gone Wild",
+        "opponent_points": 71.7,
+        "record": "6-8",
+        "reasons": [
+          "one of the week's lowest scores"
+        ]
+      },
+      {
+        "team": "Dread the Bred",
+        "manager": "Jared Kramer",
+        "points": 71.05,
+        "rank": 12,
+        "of": 14,
+        "result": "L",
+        "opponent": "1.21 Gigawatts",
+        "opponent_points": 97.65,
+        "record": "8-6",
+        "reasons": [
+          "one of the week's lowest scores"
+        ]
+      },
+      {
+        "team": "LT Bavaros",
+        "manager": "David Kramer",
+        "points": 95.1,
+        "rank": 9,
+        "of": 14,
+        "result": "L",
+        "opponent": "Ass in a Box",
+        "opponent_points": 111.6,
+        "record": "3-11",
+        "reasons": [
+          "record (3-11)"
+        ]
+      }
+    ],
+    "toilet_bowl": {
+      "team": "Canes to the Cup",
+      "manager": "Jonathan",
+      "points": 59
+    },
+    "waiver_wire_genius": [
+      {
+        "player": "Anthony Richardson Sr.",
+        "pos": "QB",
+        "manager": "Ass in a Box",
+        "team": "Ass in a Box",
+        "date": "12/09",
+        "faab_bid": 7,
+        "status": "started",
+        "slot": "QB",
+        "points": 28.6,
+        "top_3_on_roster": true,
+        "swung_the_game": true,
+        "team_result": "W",
+        "team_margin": 16.5
+      },
+      {
+        "player": "Raheim Sanders",
+        "pos": "RB",
+        "manager": "David",
+        "team": "Busta Skreen",
+        "date": "12/12",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "RB",
+        "points": 22.7,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "W",
+        "team_margin": 53.95
+      },
+      {
+        "player": "Bo Nix",
+        "pos": "QB",
+        "manager": "Jonathan",
+        "team": "Canes to the Cup",
+        "date": "12/10",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "QB",
+        "points": 20.3,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "L",
+        "team_margin": 53.95
+      },
+      {
+        "player": "Shedeur Sanders",
+        "pos": "QB",
+        "manager": "Fran",
+        "team": "Krispy",
+        "date": "12/09",
+        "faab_bid": 17,
+        "status": "started",
+        "slot": "QB",
+        "points": 18.05,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "W",
+        "team_margin": 32.25
+      },
+      {
+        "player": "Matt Gay",
+        "pos": "K",
+        "manager": "Scott",
+        "team": "1.21 Gigawatts",
+        "date": "12/09",
+        "faab_bid": 3,
+        "status": "started",
+        "slot": "K",
+        "points": 16.3,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "W",
+        "team_margin": 26.6
+      },
+      {
+        "player": "Cairo Santos",
+        "pos": "K",
+        "manager": "Jonathan",
+        "team": "Canes to the Cup",
+        "date": "12/10",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "K",
+        "points": 13.4,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "L",
+        "team_margin": 53.95
+      },
+      {
+        "player": "Fernando Mendoza",
+        "pos": "QB",
+        "manager": "William",
+        "team": "Sleeping With The Fishes",
+        "date": "12/09",
+        "faab_bid": 9,
+        "status": "started",
+        "slot": "QB",
+        "points": 12.45,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "L",
+        "team_margin": 10.05
+      }
+    ],
+    "empty_starting_slots": []
+  },
+  "standings_source": {
+    "weeks_counted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "expected_games": 14,
+    "agrees_with_api": false
+  },
+  "power_rankings": [
+    {
+      "team_id": "8",
+      "team": "Gowanus Heights Hex",
+      "manager": "Aaron",
+      "record": "10-4",
+      "power_score": 81.47,
+      "inputs": {
+        "season_pf": 1392.85,
+        "last2_avg": 122.58,
+        "win_pct": 71.43,
+        "stdev": 20.67,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 96.54,
+        "last2": 100.0,
+        "record": 71.43,
+        "consistency": 0.0
+      },
+      "rank": 1,
+      "display_score": 81.47,
+      "previous_rank": 1,
+      "movement": 0
+    },
+    {
+      "team_id": "14",
+      "team": "\u2018Ster the Pot",
+      "manager": "Matthew",
+      "record": "9-5",
+      "power_score": 75.25,
+      "inputs": {
+        "season_pf": 1393.25,
+        "last2_avg": 109.62,
+        "win_pct": 64.29,
+        "stdev": 17.54,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 96.68,
+        "last2": 79.46,
+        "record": 64.29,
+        "consistency": 6.41
+      },
+      "rank": 2,
+      "display_score": 75.25,
+      "previous_rank": 4,
+      "movement": 2
+    },
+    {
+      "team_id": "2",
+      "team": "1.21 Gigawatts",
+      "manager": "Scott",
+      "record": "7-7",
+      "power_score": 68.64,
+      "inputs": {
+        "season_pf": 1402.2,
+        "last2_avg": 100.22,
+        "win_pct": 50.0,
+        "stdev": 18.77,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 100.0,
+        "last2": 64.57,
+        "record": 50.0,
+        "consistency": 0.0
+      },
+      "rank": 3,
+      "display_score": 68.64,
+      "previous_rank": 3,
+      "movement": 0
+    },
+    {
+      "team_id": "9",
+      "team": "Krispy",
+      "manager": "Fran",
+      "record": "7-7",
+      "power_score": 66.15,
+      "inputs": {
+        "season_pf": 1353.95,
+        "last2_avg": 111.25,
+        "win_pct": 50.0,
+        "stdev": 18.21,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 82.13,
+        "last2": 82.05,
+        "record": 50.0,
+        "consistency": 2.83
+      },
+      "rank": 4,
+      "display_score": 66.15,
+      "previous_rank": 5,
+      "movement": 1
+    },
+    {
+      "team_id": "11",
+      "team": "Schmul Gone Wild",
+      "manager": "Rick",
+      "record": "9-5",
+      "power_score": 64.72,
+      "inputs": {
+        "season_pf": 1370.5,
+        "last2_avg": 93.15,
+        "win_pct": 64.29,
+        "stdev": 20.71,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 88.26,
+        "last2": 53.37,
+        "record": 64.29,
+        "consistency": 0.0
+      },
+      "rank": 5,
+      "display_score": 64.72,
+      "previous_rank": 2,
+      "movement": -3
+    },
+    {
+      "team_id": "4",
+      "team": "Ass in a Box",
+      "manager": "Ass in a Box",
+      "record": "9-5",
+      "power_score": 58.8,
+      "inputs": {
+        "season_pf": 1318.5,
+        "last2_avg": 97.67,
+        "win_pct": 64.29,
+        "stdev": 18.96,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 68.99,
+        "last2": 60.53,
+        "record": 64.29,
+        "consistency": 0.0
+      },
+      "rank": 6,
+      "display_score": 58.8,
+      "previous_rank": 8,
+      "movement": 2
+    },
+    {
+      "team_id": "13",
+      "team": "THE FURY",
+      "manager": "DAVID DEROSE",
+      "record": "7-7",
+      "power_score": 57.13,
+      "inputs": {
+        "season_pf": 1331.45,
+        "last2_avg": 97.25,
+        "win_pct": 50.0,
+        "stdev": 18.46,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 73.79,
+        "last2": 59.86,
+        "record": 50.0,
+        "consistency": 1.5
+      },
+      "rank": 7,
+      "display_score": 57.13,
+      "previous_rank": 6,
+      "movement": -1
+    },
+    {
+      "team_id": "10",
+      "team": "Philly Special",
+      "manager": "Daniel Porter",
+      "record": "5-9",
+      "power_score": 53.58,
+      "inputs": {
+        "season_pf": 1389.55,
+        "last2_avg": 75.95,
+        "win_pct": 35.71,
+        "stdev": 24.13,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 95.31,
+        "last2": 26.11,
+        "record": 35.71,
+        "consistency": 0.0
+      },
+      "rank": 8,
+      "display_score": 53.58,
+      "previous_rank": 7,
+      "movement": -1
+    },
+    {
+      "team_id": "5",
+      "team": "Busta Skreen",
+      "manager": "David",
+      "record": "8-6",
+      "power_score": 47.32,
+      "inputs": {
+        "season_pf": 1267.15,
+        "last2_avg": 89.33,
+        "win_pct": 57.14,
+        "stdev": 16.45,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 49.97,
+        "last2": 47.31,
+        "record": 57.14,
+        "consistency": 12.22
+      },
+      "rank": 9,
+      "display_score": 47.32,
+      "previous_rank": 11,
+      "movement": 2
+    },
+    {
+      "team_id": "3",
+      "team": "Anchor Down",
+      "manager": "Eliza",
+      "record": "6-8",
+      "power_score": 38.79,
+      "inputs": {
+        "season_pf": 1243.55,
+        "last2_avg": 88.7,
+        "win_pct": 42.86,
+        "stdev": 20.86,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 41.23,
+        "last2": 46.32,
+        "record": 42.86,
+        "consistency": 0.0
+      },
+      "rank": 10,
+      "display_score": 38.79,
+      "previous_rank": 9,
+      "movement": -1
+    },
+    {
+      "team_id": "7",
+      "team": "Dread the Bred",
+      "manager": "Jared Kramer",
+      "record": "8-6",
+      "power_score": 37.61,
+      "inputs": {
+        "season_pf": 1252.2,
+        "last2_avg": 69.65,
+        "win_pct": 57.14,
+        "stdev": 15.9,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 44.43,
+        "last2": 16.13,
+        "record": 57.14,
+        "consistency": 15.16
+      },
+      "rank": 11,
+      "display_score": 37.61,
+      "previous_rank": 10,
+      "movement": -1
+    },
+    {
+      "team_id": "6",
+      "team": "Canes to the Cup",
+      "manager": "Jonathan",
+      "record": "4-10",
+      "power_score": 25.6,
+      "inputs": {
+        "season_pf": 1216.6,
+        "last2_avg": 67.88,
+        "win_pct": 28.57,
+        "stdev": 13.83,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 31.25,
+        "last2": 13.33,
+        "record": 28.57,
+        "consistency": 26.2
+      },
+      "rank": 12,
+      "display_score": 25.6,
+      "previous_rank": 12,
+      "movement": 0
+    },
+    {
+      "team_id": "1",
+      "team": "LT Bavaros",
+      "manager": "David Kramer",
+      "record": "3-11",
+      "power_score": 15.6,
+      "inputs": {
+        "season_pf": 1151.3,
+        "last2_avg": 78.2,
+        "win_pct": 21.43,
+        "stdev": 19.6,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 7.06,
+        "last2": 29.68,
+        "record": 21.43,
+        "consistency": 0.0
+      },
+      "rank": 13,
+      "display_score": 15.6,
+      "previous_rank": 14,
+      "movement": 1
+    },
+    {
+      "team_id": "12",
+      "team": "Sleeping With The Fishes",
+      "manager": "William",
+      "record": "6-8",
+      "power_score": 10.96,
+      "inputs": {
+        "season_pf": 1132.25,
+        "last2_avg": 59.47,
+        "win_pct": 42.86,
+        "stdev": 18.28,
+        "league_avg_stdev": 18.74,
+        "weeks_counted": 14
+      },
+      "subscores": {
+        "pf": 0.0,
+        "last2": 0.0,
+        "record": 42.86,
+        "consistency": 2.46
+      },
+      "rank": 14,
+      "display_score": 10.96,
+      "previous_rank": 13,
+      "movement": -1
+    }
+  ],
+  "power_rankings_audit": "PR inputs (weights pf 0.4, last2 0.25, record 0.25, consistency 0.1; pf_mode value, consistency_mode spec)\n  Gowanus Heights Hex: PF 1392.85 -> 96.54 | L2 122.58 -> 100.0 | win% 71.43 | stdev 20.67 -> 0.0 | = 81.47\n  \u2018Ster the Pot: PF 1393.25 -> 96.68 | L2 109.62 -> 79.46 | win% 64.29 | stdev 17.54 -> 6.41 | = 75.25\n  1.21 Gigawatts: PF 1402.2 -> 100.0 | L2 100.22 -> 64.57 | win% 50.0 | stdev 18.77 -> 0.0 | = 68.64\n  Krispy: PF 1353.95 -> 82.13 | L2 111.25 -> 82.05 | win% 50.0 | stdev 18.21 -> 2.83 | = 66.15\n  Schmul Gone Wild: PF 1370.5 -> 88.26 | L2 93.15 -> 53.37 | win% 64.29 | stdev 20.71 -> 0.0 | = 64.72\n  Ass in a Box: PF 1318.5 -> 68.99 | L2 97.67 -> 60.53 | win% 64.29 | stdev 18.96 -> 0.0 | = 58.8\n  THE FURY: PF 1331.45 -> 73.79 | L2 97.25 -> 59.86 | win% 50.0 | stdev 18.46 -> 1.5 | = 57.13\n  Philly Special: PF 1389.55 -> 95.31 | L2 75.95 -> 26.11 | win% 35.71 | stdev 24.13 -> 0.0 | = 53.58\n  Busta Skreen: PF 1267.15 -> 49.97 | L2 89.33 -> 47.31 | win% 57.14 | stdev 16.45 -> 12.22 | = 47.32\n  Anchor Down: PF 1243.55 -> 41.23 | L2 88.7 -> 46.32 | win% 42.86 | stdev 20.86 -> 0.0 | = 38.79\n  Dread the Bred: PF 1252.2 -> 44.43 | L2 69.65 -> 16.13 | win% 57.14 | stdev 15.9 -> 15.16 | = 37.61\n  Canes to the Cup: PF 1216.6 -> 31.25 | L2 67.88 -> 13.33 | win% 28.57 | stdev 13.83 -> 26.2 | = 25.6\n  LT Bavaros: PF 1151.3 -> 7.06 | L2 78.2 -> 29.68 | win% 21.43 | stdev 19.6 -> 0.0 | = 15.6\n  Sleeping With The Fishes: PF 1132.25 -> 0.0 | L2 59.47 -> 0.0 | win% 42.86 | stdev 18.28 -> 2.46 | = 10.96",
+  "qc_audit": "QC audit - Bring It On Season 19 week 14, 2026\n  games counted: 7\n  max score: 125.7 (\u2018Ster the Pot)\n  min score: 59 (Canes to the Cup)\n  waiver window: the week's own transactions, from the API\n  history: 13 prior weeks\n  check: 14 teams, each exactly once\n  check: 7 games\n  check: winners and margins recomputed\n  check: totals match starter sums\n  check: high 125.7, low 59, toilet bowl matches\n  check: bench swaps legal and single; 0 genuine flip(s)\n  check: 28 K/DEF starters counted\n  check: power rankings 1-14, movement nets to zero\n  check: standings computed from weeks 1-14, 14 games each; differs from the live API totals, which is expected when re-running a past week\n  check: every cited number computed here; the model adds no arithmetic"
+}
