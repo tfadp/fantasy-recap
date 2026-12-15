@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOP Week 14</title>
+<meta name="description" content="Week 14 Recap - MOP League">
+<meta property="og:title" content="Week 14 Recap - MOP League">
+<meta property="og:description" content="MOP week 14 recap.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"><style>
+:root{
+  --paper:#eef1f3; --card:#fff; --ink:#0f1519; --dim:#5b6774; --rule:#d7dde2;
+  --accent:#a82f1a; --good:#186b3f; --bad:#a3211a; --agate:#f6f8f9;
+  --display:"Barlow Condensed","Haettenschweiler","Arial Narrow",sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --data:"Barlow","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0e1216; --card:#161b21; --ink:#e7ecf0; --dim:#98a3b0;
+    --rule:#28303a; --accent:#ff7d5e; --good:#5cc98d; --bad:#ff8f81;
+    --agate:#12171d;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0e1216; --card:#161b21; --ink:#e7ecf0; --dim:#98a3b0;
+  --rule:#28303a; --accent:#ff7d5e; --good:#5cc98d; --bad:#ff8f81;
+  --agate:#12171d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
+  font-size:17px;line-height:1.62;-webkit-text-size-adjust:100%}
+.wrap{max-width:640px;margin:0 auto;padding:26px 18px 64px}
+
+.masthead{margin-bottom:26px}
+.masthead .eyebrow{font-family:var(--data);font-size:11px;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.masthead h1{font-family:var(--display);font-weight:700;font-size:clamp(36px,10vw,58px);
+  line-height:.94;margin:8px 0 0;letter-spacing:-.01em;text-wrap:balance;
+  text-transform:uppercase}
+.masthead .dateline{font-family:var(--data);font-size:12px;color:var(--dim);
+  letter-spacing:.04em;margin-top:12px}
+
+section{margin-top:34px}
+.label{font-family:var(--data);font-size:11px;font-weight:600;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--dim);border-bottom:1px solid var(--ink);
+  padding-bottom:5px;margin-bottom:0}
+
+/* box score, only ever inside the receipts */
+.game{display:grid;grid-template-columns:1fr auto;gap:6px 14px;
+  align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule);
+  font-family:var(--data)}
+.game .teams{font-size:16px;line-height:1.35}
+.game .w{font-weight:600}
+.game .l{color:var(--dim)}
+.game .sep{color:var(--dim);font-size:13px;padding:0 2px}
+.game .score{font-family:var(--display);font-size:22px;font-weight:600;
+  font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.01em}
+.game .score .lp{color:var(--dim)}
+
+/* the write-up, which is the whole point of the page */
+.column{font-family:var(--body);font-size:18px;line-height:1.6}
+
+/* the receipts: folded away, for people who want to argue */
+.receipts{margin-top:44px;border-top:3px solid var(--ink);padding-top:0}
+.receipts summary{font-family:var(--data);font-size:12px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--dim);
+  padding:15px 0;cursor:pointer;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:12px}
+.receipts summary::-webkit-details-marker{display:none}
+.receipts summary::after{content:"Show";font-size:11px;color:var(--accent)}
+.receipts[open] summary::after{content:"Hide"}
+.receipts summary:hover{color:var(--ink)}
+.receipts section:first-of-type{margin-top:6px}
+.column p{margin:0 0 15px}
+.column p:last-child{margin-bottom:0}
+/* power rankings: the number is content, not list furniture, so it is kept
+   literal. An <ol> would renumber from 1 every time a description line
+   interrupts it, which is exactly what this format does twelve times. */
+.column p.ranked{margin:0 0 3px;font-family:var(--data);font-weight:600;
+  font-size:16px;font-variant-numeric:tabular-nums}
+.column p.ranked + p{margin:0 0 16px;color:var(--dim);font-size:16px}
+.column p.ranked .num{color:var(--accent);display:inline-block;min-width:1.6em}
+.column p strong:only-child{font-family:var(--data);font-size:12px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  display:block;margin-top:26px}
+.column p.section{font-family:var(--data);font-size:12px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);
+  margin:30px 0 12px}
+.column ul{list-style:none;padding-left:0}
+.column ul li{position:relative;padding-left:16px}
+.column ul li::before{content:"\2022";position:absolute;left:0;color:var(--accent)}
+.column hr{border:0;border-top:1px solid var(--rule);margin:30px 0}
+.column h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;
+  font-size:26px;font-weight:600;margin:34px 0 11px;line-height:1.05;
+  text-wrap:balance}
+.column ul,.column ol{margin:0 0 19px;padding-left:22px}
+.column li{margin-bottom:8px}
+.column em{font-style:italic;color:var(--dim)}
+.column strong{font-weight:600}
+.column blockquote{margin:0 0 19px;padding-left:16px;
+  border-left:3px solid var(--accent);color:var(--dim);font-style:italic}
+
+/* agate */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-family:var(--data);font-size:14px;
+  font-variant-numeric:tabular-nums;margin-top:2px}
+th{text-align:left;font-size:10px;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--dim);font-weight:600;padding:9px 8px 6px 0;border-bottom:1px solid var(--rule)}
+td{padding:7px 8px 7px 0;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+td:last-child,th:last-child{padding-right:0}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank{color:var(--dim);width:1.6em;font-size:13px}
+.pts{font-weight:600}
+.up{color:var(--good);font-size:12px}
+.down{color:var(--bad);font-size:12px}
+.muted{color:var(--dim)}
+.slot{font-size:12px;color:var(--dim);letter-spacing:.03em;text-transform:uppercase}
+
+nav{margin-top:40px;padding-top:16px;border-top:3px solid var(--ink);
+  font-family:var(--data);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 16px}
+nav a{color:var(--accent);text-decoration:none}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{margin-top:22px;font-family:var(--data);font-size:11px;color:var(--dim);
+  letter-spacing:.03em}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body><div class="wrap"><header class="masthead">
+<div class="eyebrow">MOP &middot; Week 14, 2026</div>
+<h1>Week 14 Recap - MOP League</h1>
+<div class="dateline">Tuesday, December 15</div>
+</header>
+<div class="column"><p>Windsor Terror lost to the worst points-for roster in MOP, 74.31 to 105.59, and soneal718 has nowhere to hide. Oliver is 3–11 with two straight wins and is now bullying people from the basement. Dan&#x27;s 149.89 was the best score of the week, though it was aimed at a team that mustered 72.24, so hold the parade. Zain started Joe Milton for 2.96 with Shedeur Sanders (15.7) idle on the bench he built himself - that is not variance, that is taste. RobotBuddha scored 72.24 with a perfect lineup. Nothing to fix.</p>
+<p class="section">Match Summaries</p>
+<p>NJIGGAS (148.38) def. LLTM for commish  (115.32)</p>
+<p>Great answer, wrong question. Jaxon Smith-Njigba (42.1) and Jameson Williams (31.5) handled it by 33.06, and Chuba Hubbard (39.5) carried yogz as far as one man can carry a corpse. bbasse3267 to 10–4, yogz to 5–9.</p>
+<p>BaruchAtahAdonai M. (149.0) def. T-Mac n CMCheese (136.11)</p>
+<p>Signed Saturday, paid Sunday. Anthony Richardson Sr. (26.5), added 12/13, and Matthew Golden (25.4) got it done by 12.89, while rthd20&#x27;s 136.11 would have beaten seven of the other eleven teams and beat nobody. Tony Pollard (24.8) deserved a better address. jxllokreflo to 9–5, rthd20 to 7–7.</p>
+<p>Kindofblue (149.89) def. All Hail the Robot Buddha (72.24)</p>
+<p>Closed casket. Josh Allen (36.14) and Drake London (26.6) built the week&#x27;s best score and the 77.65 was decided before the afternoon games, with Amon-Ra St. Brown (25.2) the only pulse on the other side. Dan to 10–4, RobotBuddha to 2–12 on six straight losses.</p>
+<p>Based God (121.73) def. I want Moore (120.94)</p>
+<p>Won by a defense. The Seattle Seahawks (21.25) were juliansryan&#x27;s leading man and it was enough by 0.79, because Trey started a running back who scored 0.0 and left Chase Brown (21.0) on the bench to watch the best record in MOP take a loss. juliansryan to 8–6, Trey to 11–3.</p>
+<p>i jus went up in my Price (105.59) def. Windsor Terror (74.31)</p>
+<p>The basement bit back. Cam Ward (21.54) and Ladd McConkey (18.0) got Oliver home by 31.28, and Windsor&#x27;s leading man was Jayden Daniels on 14.66, which tells you everything about the 74.31. oliverslater to 3–11 on two straight wins, soneal718 to 4–10 on three straight losses.</p>
+<p>Olave me or Hate me… (139.98) def. #surfordrown (103.11)</p>
+<p>Finally, the team name earns its keep. Chris Olave (27.6) and James Cook III (26.7) made the 36.87 look like paperwork, and Josh Jacobs (18.1) was the best Zain had to offer. zazach to 8–6 on three straight wins, xainshawty to 7–7.</p>
+<hr>
+<p class="section">Biggest Losers (Bench Legends)</p>
+<p>Bryce Young (28.18, rthd20) - A 13.92 swing over C.J. Stroud at quarterback, and that one move wins the game. He benched the right answer and lost by 12.89.</p>
+<p>Chase Brown (21.0, treypaulino) - Flipped the game. One swap at running back, and 11–3 is 12–3.</p>
+<p>Xavier Hutchinson (16.7, soneal718) - Signed 12/09, benched immediately, 13.3 points watching his team lose to the 3–11 side.</p>
+<p>Jaylen Wright (14.7, xainshawty) - A 14.7 swing at a running back slot that produced nothing. Nowhere near 36.87, still unforgivable.</p>
+<p>Caleb Douglas (12.4, yogz) - Pure upside left on the table in a game gone by 33.06.</p>
+<p>Sione Vaki (6.4, treypaulino) - Second man on that bench who beat the same empty chair.</p>
+<p class="section">Studs Who Failed</p>
+<p>Mike Evans (2.8, yogz) - Two points, and now Questionable. Grim December.</p>
+<p>Joe Milton (2.96, xainshawty) - A starting quarterback worth less than a tight end.</p>
+<p>Mack Hollins (3.4, soneal718) - Receiver in name only.</p>
+<p>Kyren Williams (3.5, bbasse3267) - A starting back, invisible, won anyway.</p>
+<p>Josh Downs (3.7, RobotBuddha) - No pulse in the league&#x27;s worst score.</p>
+<p>Las Vegas Raiders (2.0, bbasse3267) - Eleven men, two points, worst add in MOP.</p>
+<p>Omar Cooper Jr. (4.9, bbasse3267) - Flex slot, nothing in it.</p>
+<p>Kirk Cousins (6.54, RobotBuddha) - The quarterback that 72.24 was built on.</p>
+<p class="section">Started A Zero</p>
+<p>yogz started DeVonta Smith for 0.0, the worst start in the league this week, and the man who would have replaced him sat on the bench. RobotBuddha took a 0.0 from Darren Waller at tight end. Zain&#x27;s running back slot gave him 0.0, and Trey&#x27;s did too, which cost him the closest game in MOP. Four blanks in one week, and every one of them was a lineup decision.</p>
+<p class="section">Call the Doctor</p>
+<p>All Hail the Robot Buddha (2–12, 72.24) - 12th of 12. Here for both, and six straight losses is the honest verdict.</p>
+<p>Windsor Terror (4–10, 74.31) - 11th of 12. Here for the score, and losing with it to the 3–11 team is the punishment.</p>
+<p>#surfordrown (7–7, 103.11) - 10th of 12. Here for the score, with the least efficient lineup in MOP behind it.</p>
+<p>i jus went up in my Price (3–11, 105.59) - Record only. Won, and still one of the four worst teams in the league.</p>
+<p class="section">Waiver Wire Genius</p>
+<p>jxllokreflo -&gt; Anthony Richardson Sr. (26.5) - Signed 12/13, started at quarterback, and bigger on his own than the 12.89 he won by. Best add in MOP and it wasn&#x27;t close.</p>
+<p class="section">Toilet Bowl Performance</p>
+<p>All Hail the Robot Buddha (72.24) - 0–11 in all-play on a perfect lineup. Nobody in this league would have lost to it, and nothing could have been done.</p>
+<hr>
+<p class="section">Power Rankings (with Movement)</p>
+<p class="ranked"><span class="num">1.</span> BaruchAtahAdonai M. - 80.2 - 9–5 (up 1)</p>
+<p>1920.4 points for, most in the league, two straight wins.</p>
+<p class="ranked"><span class="num">2.</span> T-Mac n CMCheese - 77.7 - 7–7 (down 1)</p>
+<p>136.11 and a loss by 12.89.</p>
+<p class="ranked"><span class="num">3.</span> NJIGGAS - 74.7 - 10–4 (-)</p>
+<p>148.38 and a 9–2 all-play week.</p>
+<p class="ranked"><span class="num">4.</span> Kindofblue - 59.8 - 10–4 (up 2)</p>
+<p>149.89, best in MOP this week, and an 11–0 all-play.</p>
+<p class="ranked"><span class="num">5.</span> Olave me or Hate me… - 54.9 - 8–6 (up 2)</p>
+<p>139.98 and three straight wins.</p>
+<p class="ranked"><span class="num">6.</span> I want Moore - 54.0 - 11–3 (down 2)</p>
+<p>Best record in MOP and a loss by 0.79.</p>
+<p class="ranked"><span class="num">7.</span> Based God - 43.0 - 8–6 (up 2)</p>
+<p>121.73, won the closest game of the week.</p>
+<p class="ranked"><span class="num">8.</span> #surfordrown - 38.7 - 7–7 (down 3)</p>
+<p>Least efficient lineup of the week at 0.7898.</p>
+<p class="ranked"><span class="num">9.</span> LLTM for commish  - 37.9 - 5–9 (down 1)</p>
+<p>115.32 and two straight losses.</p>
+<p class="ranked"><span class="num">10.</span> Windsor Terror - 27.5 - 4–10 (-)</p>
+<p>74.31 and three straight losses.</p>
+<p class="ranked"><span class="num">11.</span> i jus went up in my Price - 21.4 - 3–11 (up 1)</p>
+<p>1297.8 points for, last in MOP, and two straight wins.</p>
+<p class="ranked"><span class="num">12.</span> All Hail the Robot Buddha - 19.8 - 2–12 (down 1)</p>
+<p>1862.6 points against and six straight losses.</p></div><details class="receipts" open><summary>The receipts</summary><section><p class="label">Box score</p><div class="game"><div class="teams"><span class="w">NJIGGAS</span><span class="sep"> def. </span><span class="l">LLTM for commish </span></div><div class="score">148.38<span class="lp">&thinsp;&ndash;&thinsp;115.32</span></div></div><div class="game"><div class="teams"><span class="w">BaruchAtahAdonai M.</span><span class="sep"> def. </span><span class="l">T-Mac n CMCheese</span></div><div class="score">149.0<span class="lp">&thinsp;&ndash;&thinsp;136.11</span></div></div><div class="game"><div class="teams"><span class="w">Kindofblue</span><span class="sep"> def. </span><span class="l">All Hail the Robot Buddha</span></div><div class="score">149.89<span class="lp">&thinsp;&ndash;&thinsp;72.24</span></div></div><div class="game"><div class="teams"><span class="w">Based God</span><span class="sep"> def. </span><span class="l">I want Moore</span></div><div class="score">121.73<span class="lp">&thinsp;&ndash;&thinsp;120.94</span></div></div><div class="game"><div class="teams"><span class="w">i jus went up in my Price</span><span class="sep"> def. </span><span class="l">Windsor Terror</span></div><div class="score">105.59<span class="lp">&thinsp;&ndash;&thinsp;74.31</span></div></div><div class="game"><div class="teams"><span class="w">Olave me or Hate me…</span><span class="sep"> def. </span><span class="l">#surfordrown</span></div><div class="score">139.98<span class="lp">&thinsp;&ndash;&thinsp;103.11</span></div></div></section><section><p class="label">Standings</p><div class="scroll"><table><thead><tr><th></th><th>Team</th><th class="n">Rec</th><th class="n">PF</th></tr></thead><tbody><tr><td class="rank">1</td><td>I want Moore</td><td class="n">11&#8211;3</td><td class="n pts">1690.49</td></tr><tr><td class="rank">2</td><td>NJIGGAS</td><td class="n">10&#8211;4</td><td class="n pts">1908.47</td></tr><tr><td class="rank">3</td><td>Kindofblue</td><td class="n">10&#8211;4</td><td class="n pts">1615.49</td></tr><tr><td class="rank">4</td><td>BaruchAtahAdonai M.</td><td class="n">9&#8211;5</td><td class="n pts">1920.4</td></tr><tr><td class="rank">5</td><td>Olave me or Hate me… <span class="up">&#9650;2</span></td><td class="n">8&#8211;6</td><td class="n pts">1648.74</td></tr><tr><td class="rank">6</td><td>Based God <span class="up">&#9650;2</span></td><td class="n">8&#8211;6</td><td class="n pts">1617.04</td></tr><tr><td class="rank">7</td><td>T-Mac n CMCheese <span class="down">&#9660;2</span></td><td class="n">7&#8211;7</td><td class="n pts">1907.62</td></tr><tr><td class="rank">8</td><td>#surfordrown <span class="down">&#9660;2</span></td><td class="n">7&#8211;7</td><td class="n pts">1618.26</td></tr><tr><td class="rank">9</td><td>LLTM for commish </td><td class="n">5&#8211;9</td><td class="n pts">1577.64</td></tr><tr><td class="rank">10</td><td>Windsor Terror</td><td class="n">4&#8211;10</td><td class="n pts">1614.91</td></tr><tr><td class="rank">11</td><td>i jus went up in my Price <span class="up">&#9650;1</span></td><td class="n">3&#8211;11</td><td class="n pts">1297.8</td></tr><tr><td class="rank">12</td><td>All Hail the Robot Buddha <span class="down">&#9660;1</span></td><td class="n">2&#8211;12</td><td class="n pts">1429.07</td></tr></tbody></table></div></section><section><p class="label">Top performers</p><div class="scroll"><table><thead><tr><th>Player</th><th>Team</th><th class="n">Pts</th></tr></thead><tbody><tr><td>Jaxon Smith-Njigba <span class="slot">WR</span></td><td class="muted">NJIGGAS</td><td class="n pts">42.1</td></tr><tr><td>Chuba Hubbard <span class="slot">RB</span></td><td class="muted">LLTM for commish </td><td class="n pts">39.5</td></tr><tr><td>Josh Allen <span class="slot">QB</span></td><td class="muted">Kindofblue</td><td class="n pts">36.14</td></tr><tr><td>Jameson Williams <span class="slot">WR</span></td><td class="muted">NJIGGAS</td><td class="n pts">31.5</td></tr><tr><td>Chris Olave <span class="slot">WR</span></td><td class="muted">Olave me or Hate me…</td><td class="n pts">27.6</td></tr></tbody></table></div></section><section><p class="label">Waiver wire</p><div class="scroll"><table><thead><tr><th>Pickup</th><th>By</th><th>Used</th><th class="n">Pts</th></tr></thead><tbody><tr><td>Anthony Richardson Sr. <span class="slot">QB</span></td><td class="muted">jxllokreflo</td><td class="slot">started QB</td><td class="n pts">26.5</td></tr><tr><td>Xavier Hutchinson <span class="slot">WR</span></td><td class="muted">soneal718</td><td class="slot">benched</td><td class="n pts">16.7</td></tr><tr><td>Shedeur Sanders <span class="slot">QB</span></td><td class="muted">xainshawty</td><td class="slot">benched</td><td class="n pts">15.7</td></tr><tr><td>Jaylen Wright <span class="slot">RB</span></td><td class="muted">xainshawty</td><td class="slot">benched</td><td class="n pts">14.7</td></tr><tr><td>Fernando Mendoza <span class="slot">QB</span></td><td class="muted">oliverslater</td><td class="slot">benched</td><td class="n pts">10.34</td></tr><tr><td>Isiah Pacheco <span class="slot">RB</span></td><td class="muted">yogz</td><td class="slot">benched</td><td class="n pts">8.7</td></tr><tr><td>Xavier Restrepo <span class="slot">WR</span></td><td class="muted">soneal718</td><td class="slot">started WR</td><td class="n pts">5.9</td></tr><tr><td>Tyrone Tracy Jr. <span class="slot">RB</span></td><td class="muted">zazach</td><td class="slot">benched</td><td class="n pts">2.2</td></tr><tr><td>Las Vegas Raiders <span class="slot">DEF</span></td><td class="muted">bbasse3267</td><td class="slot">started DEF</td><td class="n pts">2.0</td></tr><tr><td>Audric Estime <span class="slot">RB</span></td><td class="muted">xainshawty</td><td class="slot">benched</td><td class="n pts">0.8</td></tr></tbody></table></div></section></details>
+<nav></nav>
+<footer>Every number pulled straight from the league. Take it up with the API.</footer></div></body></html>
