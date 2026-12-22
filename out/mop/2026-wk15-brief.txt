@@ -1,0 +1,129 @@
+MOP — 2026 Week 15
+
+SCOREBOARD
+  Olave me or Hate me… 140.34 def. BaruchAtahAdonai M. 108.4  (by 31.94)
+  T-Mac n CMCheese 198.7 def. NJIGGAS 124.93  (by 73.77)
+  Kindofblue 124.49 def. Based God 107.93  (by 16.56)
+  #surfordrown 116.09 def. LLTM for commish  96.51  (by 19.58)
+
+THE WEEK IN ONE GLANCE
+  high: T-Mac n CMCheese 198.7
+  low:  i jus went up in my Price 87.96
+  league average: 121.82
+  closest: Kindofblue over Based God by 16.56
+  blowout: T-Mac n CMCheese over NJIGGAS by 73.77
+  upset: Olave me or Hate me… (117.77 avg) beat BaruchAtahAdonai M. (137.17 avg), 140.34 to 108.4
+  unlucky: NJIGGAS scored 124.93 and still lost to T-Mac n CMCheese (198.7); that score would have beaten 8 of the other 11 teams
+  lucky:   #surfordrown won with just 116.09 against LLTM for commish 's 96.51
+
+PLAYERS
+    34.1  Tetairoa McMillan (WR, T-Mac n CMCheese)
+   33.54  Josh Allen (QB, Kindofblue)
+   32.54  Caleb Williams (QB, Olave me or Hate me…)
+    30.5  Bryce Young (QB, T-Mac n CMCheese)
+    30.2  Jahmyr Gibbs (RB, I want Moore)
+  worst start: Drake London (WR) 0.0 for Kindofblue
+
+BENCH LEGENDS (losing teams, single legal swap only)
+  Braelon Allen (20.6, juliansryan) - would have replaced Emeka Egbuka (4.1) at FLEX, +16.5
+  Harrison Wallace III (19.4, juliansryan) - would have replaced Emeka Egbuka (4.1) at FLEX, +15.3
+  Dak Prescott (28.04, jxllokreflo) - would have replaced Anthony Richardson Sr. (16.4) at QB, +11.64
+  RJ Harvey (11.7, jxllokreflo) - would have replaced Carnell Tate (5.1) at FLEX, +6.6
+  NOT a flip: Based God only clears 124.49 with a full optimal lineup (144.53), which is several swaps. Do not write this as could-have-won.
+
+STUDS WHO FAILED (played, under 50% of this week's positional median)
+  Cincinnati Bengals (DEF, I want Moore) -3.0 vs DEF median 6.38 = -47.0%
+  Jacory Croskey-Merritt (RB, LLTM for commish ) 1.4 vs RB median 13.65 = 10.3%, Questionable now - listed after the game, so he got hurt in it or since; he was active at kickoff
+  Josh Downs (WR, Fail the Robot Buddha) 1.6 vs WR median 13.9 = 11.5%
+  Minnesota Vikings (DEF, #surfordrown) 0.75 vs DEF median 6.38 = 11.8%
+  Dalton Kincaid (TE, Olave me or Hate me…) 1.6 vs TE median 12.15 = 13.2%
+  Denzel Boston (WR, i jus went up in my Price) 2.6 vs WR median 13.9 = 18.7%
+  Rashee Rice (WR, I want Moore) 2.7 vs WR median 13.9 = 19.4%
+  Philadelphia Eagles (DEF, LLTM for commish ) 1.75 vs DEF median 6.38 = 27.4%
+
+STARTED A ZERO (bye, inactive or scratched; not a bust, a lineup problem)
+  Kindofblue started Drake London (WR) [Out as of today, not necessarily at kickoff] for 0.0
+  LLTM for commish  started Mike Gesicki (TE) for 0.0
+  i jus went up in my Price started Ollie Gordon II (RB) [Out as of today, not necessarily at kickoff] for 0.0
+
+CALL THE DOCTOR (bottom scorers)
+  i jus went up in my Price (3-11, 87.96) - rank 12/12 this week; here for: one of the week's lowest scores, record (3-11)
+  LLTM for commish  (5-9, 96.51) - rank 11/12 this week; here for: one of the week's lowest scores
+  Windsor Terror (4-10, 103.03) - rank 10/12 this week; here for: one of the week's lowest scores
+  Fail the Robot Buddha (2-12, 103.68) - rank 9/12 this week; here for: record (2-12)
+
+TOILET BOWL: i jus went up in my Price 87.96
+
+WAIVER WIRE GENIUS (started, 10+, top-3 or swung the game)
+  juliansryan -> Tommy Tremble 17.0 (top-3 on roster)
+
+STANDINGS
+   1. I want Moore  11-3  PF 1690.49  PA 1440.11
+   2. NJIGGAS  10-4  PF 1908.47  PA 1598.45
+   3. Kindofblue  10-4  PF 1615.49  PA 1504.53
+   4. BaruchAtahAdonai M.  9-5  PF 1920.4  PA 1593.4
+   5. Olave me or Hate me…  8-6  PF 1648.74  PA 1536.2
+   6. Based God  8-6  PF 1617.04  PA 1695.77
+   7. T-Mac n CMCheese  7-7  PF 1907.62  PA 1666.44
+   8. #surfordrown  7-7  PF 1618.26  PA 1692.48
+   9. LLTM for commish   5-9  PF 1577.64  PA 1748.91
+  10. Windsor Terror  4-10  PF 1614.91  PA 1806.57
+  11. i jus went up in my Price  3-11  PF 1297.8  PA 1700.47
+  12. Fail the Robot Buddha  2-12  PF 1429.07  PA 1862.6
+
+STREAKS
+  Olave me or Hate me…: 4 straight wins  (WWLLLWLWWLLWWWW)
+  Kindofblue: 3 straight wins  (WLWWWWWLLWWLWWW)
+  i jus went up in my Price: 2 straight wins  (LLWLLLLLLLLLWW)
+  Fail the Robot Buddha: 6 straight losses  (LWLLLLLWLLLLLL)
+  LLTM for commish : 3 straight losses  (WWLWLLLLLLWWLLL)
+  Windsor Terror: 3 straight losses  (LLLLWWLLWLWLLL)
+
+HISTORY (42 prior weeks on record)
+  T-Mac n CMCheese's 198.7 is the best since Chase-ing Championships put up 215.63 in 2024 week 14
+
+WAIVER PICKUPS, BY POINTS SCORED THIS WEEK
+  1. Harrison Wallace III (juliansryan, 12/16) — 19.4 points (benched)
+  2. Tommy Tremble (juliansryan, 12/16) — 17.0 points (started at TE)
+  3. Sam Darnold (xainshawty, 12/16) — 16.74 points (started at QB)
+  4. Antonio Williams (treypaulino, 12/16) — 14.6 points (benched)
+  5. Seth McGowan (bbasse3267, 12/18) — 11.5 points (started at RB)
+  6. Josh Williams (oliverslater, 12/16) — 8.2 points (benched)
+  7. Denzel Boston (oliverslater, 12/19) — 2.6 points (started at FLEX)
+  best add: Tommy Tremble — 17.0 for juliansryan
+  worst add: Denzel Boston — started at FLEX, 2.6 for oliverslater
+
+PLAYOFF PICTURE (replaces the Power Rankings for the rest of the season)
+  Playoffs start week 15, 7 teams.
+  MADE THE PLAYOFFS (seed order):
+    #1 I want Moore (treypaulino, 11-3)
+    #2 NJIGGAS (bbasse3267, 10-4)
+    #3 Kindofblue (tfadp, 10-4)
+    #4 BaruchAtahAdonai M. (jxllokreflo, 9-5)
+    #5 Olave me or Hate me… (zazach, 8-6)
+    #6 Based God (juliansryan, 8-6)
+    #7 T-Mac n CMCheese (rthd20, 7-7)
+  FIRST-ROUND BYE: #1 I want Moore (treypaulino, 11-3)
+  MISSED THE PLAYOFFS: #surfordrown (xainshawty, 7-7); LLTM for commish  (yogz, 5-9); Windsor Terror (soneal718, 4-10); i jus went up in my Price (oliverslater, 3-11); Fail the Robot Buddha (RobotBuddha, 2-12)
+  FIRST TEAM OUT: #surfordrown (xainshawty, 7-7)
+  CHAMPIONSHIP BRACKET:
+    [round 1, week 15] #4 BaruchAtahAdonai M. (jxllokreflo, 9-5) vs #5 Olave me or Hate me… (zazach, 8-6) - 108.4 to 140.34 - ADVANCES/WINS: #5 Olave me or Hate me… (zazach, 8-6)
+    [round 1, week 15] #2 NJIGGAS (bbasse3267, 10-4) vs #7 T-Mac n CMCheese (rthd20, 7-7) - 124.93 to 198.7 - ADVANCES/WINS: #7 T-Mac n CMCheese (rthd20, 7-7)
+    [round 1, week 15] #3 Kindofblue (tfadp, 10-4) vs #6 Based God (juliansryan, 8-6) - 124.49 to 107.93 - ADVANCES/WINS: #3 Kindofblue (tfadp, 10-4)
+    [round 2, week 16] #1 I want Moore (treypaulino, 11-3) waits for the winner
+  LOSERS BRACKET (teams that missed; do not say what winning or losing it means):
+    [round 1, week 15] LLTM for commish  (yogz, 5-9) vs #surfordrown (xainshawty, 7-7) - 96.51 to 116.09 - higher score: #surfordrown (xainshawty, 7-7)
+    [round 2, week 16] Fail the Robot Buddha (RobotBuddha, 2-12) waits for the winner
+    [round 2, week 16] i jus went up in my Price (oliverslater, 3-11) vs Windsor Terror (soneal718, 4-10) - upcoming
+
+MOVES
+  free_agent: dropped Spencer Rattler off T-Mac n CMCheese
+  free_agent: Spencer Rattler to T-Mac n CMCheese; dropped Samaje Perine off T-Mac n CMCheese
+  free_agent: Denzel Boston to i jus went up in my Price; dropped Elic Ayomanor off i jus went up in my Price
+  free_agent: Seth McGowan to NJIGGAS; dropped J.J. McCarthy off NJIGGAS
+  free_agent: dropped Denzel Boston off T-Mac n CMCheese
+  free_agent: Antonio Williams to I want Moore; dropped Buffalo Bills off I want Moore
+  free_agent: Sam Darnold to #surfordrown; dropped Jaylen Wright off #surfordrown
+  free_agent: Josh Williams to i jus went up in my Price
+  free_agent: Tommy Tremble to Based God; dropped Tucker Kraft off Based God
+  free_agent: Harrison Wallace III to Based God; dropped Adonai Mitchell off Based God

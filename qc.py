@@ -52,7 +52,11 @@ def run(a, lw, power=None, previous_power=None, standings_source=None):
     checks.append(f"{len(ids)} teams, each exactly once")
 
     # --- matchup count ----------------------------------------------------
-    expected = len(roster_ids) // 2
+    # In playoff weeks Sleeper leaves bye and eliminated teams unpaired
+    # (matchup_id None), so only the paired teams owe a game.
+    unpaired = {t["team_id"] for m in lw["matchups"]
+                if m.get("matchup_id") in (None, "None") for t in m["teams"]}
+    expected = (len(roster_ids) - len(unpaired)) // 2
     if len(a["games"]) and len(a["games"]) != expected:
         _fail(f"{len(a['games'])} games for {len(roster_ids)} teams; expected {expected}")
     checks.append(f"{len(a['games'])} games")

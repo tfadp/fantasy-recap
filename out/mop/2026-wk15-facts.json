@@ -1,0 +1,4081 @@
+{
+  "league": "MOP",
+  "source": "sleeper",
+  "season": "2026",
+  "week": 15,
+  "games": [
+    {
+      "matchup_id": "1",
+      "winner": "Olave me or Hate me\u2026",
+      "winner_points": 140.34,
+      "loser": "BaruchAtahAdonai M.",
+      "loser_points": 108.4,
+      "margin": 31.94,
+      "winner_id": "12",
+      "loser_id": "2",
+      "expected_margin": -19.4,
+      "upset_size": 19.4
+    },
+    {
+      "matchup_id": "2",
+      "winner": "T-Mac n CMCheese",
+      "winner_points": 198.7,
+      "loser": "NJIGGAS",
+      "loser_points": 124.93,
+      "margin": 73.77,
+      "winner_id": "6",
+      "loser_id": "9",
+      "expected_margin": -0.06,
+      "upset_size": 0.06
+    },
+    {
+      "matchup_id": "3",
+      "winner": "Kindofblue",
+      "winner_points": 124.49,
+      "loser": "Based God",
+      "loser_points": 107.93,
+      "margin": 16.56,
+      "winner_id": "11",
+      "loser_id": "3",
+      "expected_margin": -0.11,
+      "upset_size": 0.11
+    },
+    {
+      "matchup_id": "5",
+      "winner": "#surfordrown",
+      "winner_points": 116.09,
+      "loser": "LLTM for commish ",
+      "loser_points": 96.51,
+      "margin": 19.58,
+      "winner_id": "1",
+      "loser_id": "7",
+      "expected_margin": 2.9,
+      "upset_size": -2.9
+    }
+  ],
+  "teams": [
+    {
+      "team_id": "2",
+      "team": "BaruchAtahAdonai M.",
+      "manager": "jxllokreflo",
+      "matchup_id": "1",
+      "points": 108.4,
+      "opponent": "Olave me or Hate me\u2026",
+      "opponent_id": "12",
+      "opponent_points": 140.34,
+      "result": "L",
+      "margin": 31.94,
+      "top_starter": {
+        "player_id": "7564",
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "nfl_team": "CIN",
+        "slot": "WR",
+        "points": 27.1,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "8131",
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "nfl_team": "NYG",
+        "slot": "TE",
+        "points": 4.0,
+        "injury": null
+      },
+      "optimal_points": 133.14,
+      "points_left_on_bench": 24.74,
+      "lineup_efficiency": 0.8142,
+      "bench_mistakes": [
+        {
+          "benched": "Dak Prescott",
+          "benched_points": 28.04,
+          "started": "Anthony Richardson Sr.",
+          "started_points": 16.4,
+          "cost": 11.64
+        },
+        {
+          "benched": "RJ Harvey",
+          "benched_points": 11.7,
+          "started": "Carnell Tate",
+          "started_points": 5.1,
+          "cost": 6.6
+        },
+        {
+          "benched": "Pittsburgh Steelers",
+          "benched_points": 13.0,
+          "started": "Houston Texans",
+          "started_points": 6.5,
+          "cost": 6.5
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Dak Prescott",
+        "benched_pos": "QB",
+        "benched_points": 28.04,
+        "started": "Anthony Richardson Sr.",
+        "started_slot": "QB",
+        "started_points": 16.4,
+        "swing": 11.64
+      },
+      "total_after_best_swap": 120.04,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "pos": "QB",
+          "nfl_team": "IND",
+          "slot": "QB",
+          "points": 16.4,
+          "injury": null
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "nfl_team": "DAL",
+          "slot": "RB",
+          "points": 9.8,
+          "injury": null
+        },
+        {
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "pos": "RB",
+          "nfl_team": "BAL",
+          "slot": "RB",
+          "points": 13.4,
+          "injury": null
+        },
+        {
+          "player_id": "12501",
+          "name": "Matthew Golden",
+          "pos": "WR",
+          "nfl_team": "GB",
+          "slot": "WR",
+          "points": 8.4,
+          "injury": null
+        },
+        {
+          "player_id": "7564",
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "nfl_team": "CIN",
+          "slot": "WR",
+          "points": 27.1,
+          "injury": null
+        },
+        {
+          "player_id": "8131",
+          "name": "Isaiah Likely",
+          "pos": "TE",
+          "nfl_team": "NYG",
+          "slot": "TE",
+          "points": 4.0,
+          "injury": null
+        },
+        {
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "pos": "WR",
+          "nfl_team": "NYJ",
+          "slot": "FLEX",
+          "points": 17.7,
+          "injury": null
+        },
+        {
+          "player_id": "13279",
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "slot": "FLEX",
+          "points": 5.1,
+          "injury": "Out"
+        },
+        {
+          "player_id": "HOU",
+          "name": "Houston Texans",
+          "pos": "DEF",
+          "nfl_team": "HOU",
+          "slot": "DEF",
+          "points": 6.5,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "nfl_team": "DEN",
+          "slot": null,
+          "points": 11.7,
+          "injury": null
+        },
+        {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "pos": "RB",
+          "nfl_team": "KC",
+          "slot": null,
+          "points": 1.9,
+          "injury": null
+        },
+        {
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "nfl_team": "DAL",
+          "slot": null,
+          "points": 28.04,
+          "injury": null
+        },
+        {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "pos": "WR",
+          "nfl_team": "JAX",
+          "slot": null,
+          "points": 0.0,
+          "injury": null
+        },
+        {
+          "player_id": "PIT",
+          "name": "Pittsburgh Steelers",
+          "pos": "DEF",
+          "nfl_team": "PIT",
+          "slot": null,
+          "points": 13.0,
+          "injury": null
+        }
+      ],
+      "all_play_record": "5-6",
+      "week_rank": 7
+    },
+    {
+      "team_id": "12",
+      "team": "Olave me or Hate me\u2026",
+      "manager": "zazach",
+      "matchup_id": "1",
+      "points": 140.34,
+      "opponent": "BaruchAtahAdonai M.",
+      "opponent_id": "2",
+      "opponent_points": 108.4,
+      "result": "W",
+      "margin": 31.94,
+      "top_starter": {
+        "player_id": "11560",
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "nfl_team": "CHI",
+        "slot": "QB",
+        "points": 32.54,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "10236",
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "nfl_team": "BUF",
+        "slot": "TE",
+        "points": 1.6,
+        "injury": null
+      },
+      "optimal_points": 143.34,
+      "points_left_on_bench": 3.0,
+      "lineup_efficiency": 0.9791,
+      "bench_mistakes": [
+        {
+          "benched": "Tyrone Tracy Jr.",
+          "benched_points": 13.1,
+          "started": "Jaylen Waddle",
+          "started_points": 10.4,
+          "cost": 2.7
+        },
+        {
+          "benched": "Tank Dell",
+          "benched_points": 11.8,
+          "started": "Jaylen Waddle",
+          "started_points": 10.4,
+          "cost": 1.4
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Tyrone Tracy Jr.",
+        "benched_pos": "RB",
+        "benched_points": 13.1,
+        "started": "Jaylen Waddle",
+        "started_slot": "FLEX",
+        "started_points": 10.4,
+        "swing": 2.7
+      },
+      "total_after_best_swap": 143.04,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "pos": "QB",
+          "nfl_team": "CHI",
+          "slot": "QB",
+          "points": 32.54,
+          "injury": null
+        },
+        {
+          "player_id": "8138",
+          "name": "James Cook III",
+          "pos": "RB",
+          "nfl_team": "BUF",
+          "slot": "RB",
+          "points": 11.5,
+          "injury": null
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "nfl_team": "JAX",
+          "slot": "RB",
+          "points": 13.9,
+          "injury": null
+        },
+        {
+          "player_id": "8144",
+          "name": "Chris Olave",
+          "pos": "WR",
+          "nfl_team": "NO",
+          "slot": "WR",
+          "points": 19.4,
+          "injury": null
+        },
+        {
+          "player_id": "8134",
+          "name": "Khalil Shakir",
+          "pos": "WR",
+          "nfl_team": "BUF",
+          "slot": "WR",
+          "points": 25.0,
+          "injury": null
+        },
+        {
+          "player_id": "10236",
+          "name": "Dalton Kincaid",
+          "pos": "TE",
+          "nfl_team": "BUF",
+          "slot": "TE",
+          "points": 1.6,
+          "injury": null
+        },
+        {
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "pos": "WR",
+          "nfl_team": "DEN",
+          "slot": "FLEX",
+          "points": 10.4,
+          "injury": null
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "pos": "RB",
+          "nfl_team": "LV",
+          "slot": "FLEX",
+          "points": 22.5,
+          "injury": null
+        },
+        {
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
+          "pos": "DEF",
+          "nfl_team": "CLE",
+          "slot": "DEF",
+          "points": 3.5,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "pos": "RB",
+          "nfl_team": "NYG",
+          "slot": null,
+          "points": 13.1,
+          "injury": null
+        },
+        {
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "pos": "RB",
+          "nfl_team": "HOU",
+          "slot": null,
+          "points": 4.6,
+          "injury": null
+        },
+        {
+          "player_id": "3271",
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "nfl_team": "LAR",
+          "slot": null,
+          "points": 1.4,
+          "injury": null
+        },
+        {
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "pos": "WR",
+          "nfl_team": "TB",
+          "slot": null,
+          "points": 0.0,
+          "injury": null
+        },
+        {
+          "player_id": "9502",
+          "name": "Tank Dell",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "slot": null,
+          "points": 11.8,
+          "injury": "Questionable"
+        }
+      ],
+      "all_play_record": "9-2",
+      "week_rank": 3
+    },
+    {
+      "team_id": "6",
+      "team": "T-Mac n CMCheese",
+      "manager": "rthd20",
+      "matchup_id": "2",
+      "points": 198.7,
+      "opponent": "NJIGGAS",
+      "opponent_id": "9",
+      "opponent_points": 124.93,
+      "result": "W",
+      "margin": 73.77,
+      "top_starter": {
+        "player_id": "12526",
+        "name": "Tetairoa McMillan",
+        "pos": "WR",
+        "nfl_team": "CAR",
+        "slot": "WR",
+        "points": 34.1,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "5844",
+        "name": "T.J. Hockenson",
+        "pos": "TE",
+        "nfl_team": "MIN",
+        "slot": "TE",
+        "points": 15.2,
+        "injury": "Questionable"
+      },
+      "optimal_points": 202.2,
+      "points_left_on_bench": 3.5,
+      "lineup_efficiency": 0.9827,
+      "bench_mistakes": [
+        {
+          "benched": "Sean Tucker",
+          "benched_points": 21.3,
+          "started": "Tony Pollard",
+          "started_points": 17.8,
+          "cost": 3.5
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Sean Tucker",
+        "benched_pos": "RB",
+        "benched_points": 21.3,
+        "started": "Tony Pollard",
+        "started_slot": "RB",
+        "started_points": 17.8,
+        "swing": 3.5
+      },
+      "total_after_best_swap": 202.2,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "nfl_team": "CAR",
+          "slot": "QB",
+          "points": 30.5,
+          "injury": null
+        },
+        {
+          "player_id": "5967",
+          "name": "Tony Pollard",
+          "pos": "RB",
+          "nfl_team": "TEN",
+          "slot": "RB",
+          "points": 17.8,
+          "injury": null
+        },
+        {
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "nfl_team": "SF",
+          "slot": "RB",
+          "points": 28.2,
+          "injury": null
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "nfl_team": "CIN",
+          "slot": "WR",
+          "points": 21.6,
+          "injury": null
+        },
+        {
+          "player_id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR",
+          "nfl_team": "CAR",
+          "slot": "WR",
+          "points": 34.1,
+          "injury": null
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "pos": "TE",
+          "nfl_team": "MIN",
+          "slot": "TE",
+          "points": 15.2,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "6794",
+          "name": "Justin Jefferson",
+          "pos": "WR",
+          "nfl_team": "MIN",
+          "slot": "FLEX",
+          "points": 19.4,
+          "injury": null
+        },
+        {
+          "player_id": "11586",
+          "name": "Blake Corum",
+          "pos": "RB",
+          "nfl_team": "LAR",
+          "slot": "FLEX",
+          "points": 23.4,
+          "injury": null
+        },
+        {
+          "player_id": "SF",
+          "name": "San Francisco 49ers",
+          "pos": "DEF",
+          "nfl_team": "SF",
+          "slot": "DEF",
+          "points": 8.5,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "12518",
+          "name": "Tyler Warren",
+          "pos": "TE",
+          "nfl_team": "IND",
+          "slot": null,
+          "points": 12.5,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "pos": "RB",
+          "nfl_team": "TB",
+          "slot": null,
+          "points": 21.3,
+          "injury": null
+        },
+        {
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "nfl_team": "SEA",
+          "slot": null,
+          "points": 7.7,
+          "injury": "Out"
+        },
+        {
+          "player_id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "nfl_team": "HOU",
+          "slot": null,
+          "points": 10.9,
+          "injury": null
+        }
+      ],
+      "all_play_record": "11-0",
+      "week_rank": 1
+    },
+    {
+      "team_id": "9",
+      "team": "NJIGGAS",
+      "manager": "bbasse3267",
+      "matchup_id": "2",
+      "points": 124.93,
+      "opponent": "T-Mac n CMCheese",
+      "opponent_id": "6",
+      "opponent_points": 198.7,
+      "result": "L",
+      "margin": 73.77,
+      "top_starter": {
+        "player_id": "8183",
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "nfl_team": "SF",
+        "slot": "QB",
+        "points": 23.58,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "1466",
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "nfl_team": "KC",
+        "slot": "TE",
+        "points": 11.2,
+        "injury": null
+      },
+      "optimal_points": 124.93,
+      "points_left_on_bench": 0.0,
+      "lineup_efficiency": 1.0,
+      "bench_mistakes": [],
+      "best_legal_swap": null,
+      "total_after_best_swap": 124.93,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "nfl_team": "SF",
+          "slot": "QB",
+          "points": 23.58,
+          "injury": null
+        },
+        {
+          "player_id": "13424",
+          "name": "Seth McGowan",
+          "pos": "RB",
+          "nfl_team": "IND",
+          "slot": "RB",
+          "points": 11.5,
+          "injury": null
+        },
+        {
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "nfl_team": "LAR",
+          "slot": "RB",
+          "points": 13.9,
+          "injury": null
+        },
+        {
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "pos": "WR",
+          "nfl_team": "DET",
+          "slot": "WR",
+          "points": 13.8,
+          "injury": null
+        },
+        {
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "pos": "WR",
+          "nfl_team": "PIT",
+          "slot": "WR",
+          "points": 12.7,
+          "injury": null
+        },
+        {
+          "player_id": "1466",
+          "name": "Travis Kelce",
+          "pos": "TE",
+          "nfl_team": "KC",
+          "slot": "TE",
+          "points": 11.2,
+          "injury": null
+        },
+        {
+          "player_id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl_team": "SEA",
+          "slot": "FLEX",
+          "points": 17.5,
+          "injury": null
+        },
+        {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "slot": "FLEX",
+          "points": 14.0,
+          "injury": null
+        },
+        {
+          "player_id": "GB",
+          "name": "Green Bay Packers",
+          "pos": "DEF",
+          "nfl_team": "GB",
+          "slot": "DEF",
+          "points": 6.75,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "pos": "RB",
+          "nfl_team": "TB",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "pos": "RB",
+          "nfl_team": "CLE",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
+          "pos": "WR",
+          "nfl_team": "NYJ",
+          "slot": null,
+          "points": 2.4,
+          "injury": null
+        },
+        {
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "slot": null,
+          "points": 9.5,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "pos": "TE",
+          "nfl_team": "JAX",
+          "slot": null,
+          "points": 4.0,
+          "injury": null
+        }
+      ],
+      "all_play_record": "8-3",
+      "week_rank": 4
+    },
+    {
+      "team_id": "3",
+      "team": "Based God",
+      "manager": "juliansryan",
+      "matchup_id": "3",
+      "points": 107.93,
+      "opponent": "Kindofblue",
+      "opponent_id": "11",
+      "opponent_points": 124.49,
+      "result": "L",
+      "margin": 16.56,
+      "top_starter": {
+        "player_id": "12519",
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "nfl_team": "CHI",
+        "slot": "WR",
+        "points": 21.2,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "12514",
+        "name": "Emeka Egbuka",
+        "pos": "WR",
+        "nfl_team": "TB",
+        "slot": "FLEX",
+        "points": 4.1,
+        "injury": null
+      },
+      "optimal_points": 144.53,
+      "points_left_on_bench": 36.6,
+      "lineup_efficiency": 0.7468,
+      "bench_mistakes": [
+        {
+          "benched": "Braelon Allen",
+          "benched_points": 20.6,
+          "started": "Emeka Egbuka",
+          "started_points": 4.1,
+          "cost": 16.5
+        },
+        {
+          "benched": "Harrison Wallace III",
+          "benched_points": 19.4,
+          "started": "Emeka Egbuka",
+          "started_points": 4.1,
+          "cost": 15.3
+        },
+        {
+          "benched": "Hunter Henry",
+          "benched_points": 15.0,
+          "started": "Emeka Egbuka",
+          "started_points": 4.1,
+          "cost": 10.9
+        },
+        {
+          "benched": "Josh Cameron",
+          "benched_points": 4.5,
+          "started": "Emeka Egbuka",
+          "started_points": 4.1,
+          "cost": 0.4
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Braelon Allen",
+        "benched_pos": "RB",
+        "benched_points": 20.6,
+        "started": "Emeka Egbuka",
+        "started_slot": "FLEX",
+        "started_points": 4.1,
+        "swing": 16.5
+      },
+      "total_after_best_swap": 124.43,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": true,
+      "starters": [
+        {
+          "player_id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "nfl_team": "CIN",
+          "slot": "QB",
+          "points": 17.18,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "pos": "RB",
+          "nfl_team": "ATL",
+          "slot": "RB",
+          "points": 11.5,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "nfl_team": "NE",
+          "slot": "RB",
+          "points": 16.4,
+          "injury": null
+        },
+        {
+          "player_id": "12519",
+          "name": "Luther Burden III",
+          "pos": "WR",
+          "nfl_team": "CHI",
+          "slot": "WR",
+          "points": 21.2,
+          "injury": null
+        },
+        {
+          "player_id": "7569",
+          "name": "Nico Collins",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "slot": "WR",
+          "points": 8.7,
+          "injury": null
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "pos": "TE",
+          "nfl_team": "CAR",
+          "slot": "TE",
+          "points": 17.0,
+          "injury": null
+        },
+        {
+          "player_id": "13298",
+          "name": "KC Concepcion Jr.",
+          "pos": "WR",
+          "nfl_team": "CLE",
+          "slot": "FLEX",
+          "points": 5.6,
+          "injury": null
+        },
+        {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "pos": "WR",
+          "nfl_team": "TB",
+          "slot": "FLEX",
+          "points": 4.1,
+          "injury": null
+        },
+        {
+          "player_id": "SEA",
+          "name": "Seattle Seahawks",
+          "pos": "DEF",
+          "nfl_team": "SEA",
+          "slot": "DEF",
+          "points": 6.25,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "pos": "RB",
+          "nfl_team": "NYJ",
+          "slot": null,
+          "points": 20.6,
+          "injury": null
+        },
+        {
+          "player_id": "13287",
+          "name": "Jeremiyah Love",
+          "pos": "RB",
+          "nfl_team": "ARI",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        },
+        {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "pos": "WR",
+          "nfl_team": "JAX",
+          "slot": null,
+          "points": 4.5,
+          "injury": null
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "pos": "WR",
+          "nfl_team": "ARI",
+          "slot": null,
+          "points": 19.4,
+          "injury": null
+        },
+        {
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "pos": "TE",
+          "nfl_team": "NE",
+          "slot": null,
+          "points": 15.0,
+          "injury": null
+        },
+        {
+          "player_id": "KC",
+          "name": "Kansas City Chiefs",
+          "pos": "DEF",
+          "nfl_team": "KC",
+          "slot": null,
+          "points": 5.5,
+          "injury": null
+        }
+      ],
+      "all_play_record": "4-7",
+      "week_rank": 8
+    },
+    {
+      "team_id": "11",
+      "team": "Kindofblue",
+      "manager": "tfadp",
+      "matchup_id": "3",
+      "points": 124.49,
+      "opponent": "Based God",
+      "opponent_id": "3",
+      "opponent_points": 107.93,
+      "result": "W",
+      "margin": 16.56,
+      "top_starter": {
+        "player_id": "4984",
+        "name": "Josh Allen",
+        "pos": "QB",
+        "nfl_team": "BUF",
+        "slot": "QB",
+        "points": 33.54,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "8112",
+        "name": "Drake London",
+        "pos": "WR",
+        "nfl_team": "ATL",
+        "slot": "WR",
+        "points": 0.0,
+        "injury": "Out"
+      },
+      "optimal_points": 149.49,
+      "points_left_on_bench": 25.0,
+      "lineup_efficiency": 0.8328,
+      "bench_mistakes": [
+        {
+          "benched": "Tre Tucker",
+          "benched_points": 9.5,
+          "started": "Drake London",
+          "started_points": 0.0,
+          "cost": 9.5
+        },
+        {
+          "benched": "Raheim Sanders",
+          "benched_points": 12.2,
+          "started": "Jaylen Warren",
+          "started_points": 4.9,
+          "cost": 7.3
+        },
+        {
+          "benched": "Ted Hurst III",
+          "benched_points": 3.9,
+          "started": "Drake London",
+          "started_points": 0.0,
+          "cost": 3.9
+        },
+        {
+          "benched": "Kyle Pitts Sr.",
+          "benched_points": 17.7,
+          "started": "George Kittle",
+          "started_points": 13.8,
+          "cost": 3.9
+        },
+        {
+          "benched": "Dylan Sampson",
+          "benched_points": 8.2,
+          "started": "Jaylen Warren",
+          "started_points": 4.9,
+          "cost": 3.3
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Tre Tucker",
+        "benched_pos": "WR",
+        "benched_points": 9.5,
+        "started": "Drake London",
+        "started_slot": "WR",
+        "started_points": 0.0,
+        "swing": 9.5
+      },
+      "total_after_best_swap": 133.99,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl_team": "BUF",
+          "slot": "QB",
+          "points": 33.54,
+          "injury": null
+        },
+        {
+          "player_id": "8228",
+          "name": "Jaylen Warren",
+          "pos": "RB",
+          "nfl_team": "PIT",
+          "slot": "RB",
+          "points": 4.9,
+          "injury": null
+        },
+        {
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
+          "pos": "RB",
+          "nfl_team": "MIN",
+          "slot": "RB",
+          "points": 9.3,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "9997",
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "nfl_team": "BAL",
+          "slot": "WR",
+          "points": 10.4,
+          "injury": null
+        },
+        {
+          "player_id": "8112",
+          "name": "Drake London",
+          "pos": "WR",
+          "nfl_team": "ATL",
+          "slot": "WR",
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "4217",
+          "name": "George Kittle",
+          "pos": "TE",
+          "nfl_team": "SF",
+          "slot": "TE",
+          "points": 13.8,
+          "injury": null
+        },
+        {
+          "player_id": "12492",
+          "name": "Pat Bryant",
+          "pos": "WR",
+          "nfl_team": "DEN",
+          "slot": "FLEX",
+          "points": 21.4,
+          "injury": null
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "slot": "FLEX",
+          "points": 16.9,
+          "injury": null
+        },
+        {
+          "player_id": "WAS",
+          "name": "Washington Commanders",
+          "pos": "DEF",
+          "nfl_team": "WAS",
+          "slot": "DEF",
+          "points": 14.25,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "pos": "WR",
+          "nfl_team": "LV",
+          "slot": null,
+          "points": 9.5,
+          "injury": null
+        },
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "pos": "RB",
+          "nfl_team": "CLE",
+          "slot": null,
+          "points": 8.2,
+          "injury": null
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "pos": "RB",
+          "nfl_team": "CLE",
+          "slot": null,
+          "points": 12.2,
+          "injury": null
+        },
+        {
+          "player_id": "13317",
+          "name": "Ted Hurst III",
+          "pos": "WR",
+          "nfl_team": "TB",
+          "slot": null,
+          "points": 3.9,
+          "injury": null
+        },
+        {
+          "player_id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nfl_team": "ATL",
+          "slot": null,
+          "points": 17.7,
+          "injury": null
+        }
+      ],
+      "all_play_record": "7-4",
+      "week_rank": 5
+    },
+    {
+      "team_id": "1",
+      "team": "#surfordrown",
+      "manager": "xainshawty",
+      "matchup_id": "5",
+      "points": 116.09,
+      "opponent": "LLTM for commish ",
+      "opponent_id": "7",
+      "opponent_points": 96.51,
+      "result": "W",
+      "margin": 19.58,
+      "top_starter": {
+        "player_id": "11604",
+        "name": "Brock Bowers",
+        "pos": "TE",
+        "nfl_team": "LV",
+        "slot": "TE",
+        "points": 20.0,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "11646",
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "nfl_team": "CAR",
+        "slot": "WR",
+        "points": 4.8,
+        "injury": null
+      },
+      "optimal_points": 141.25,
+      "points_left_on_bench": 25.16,
+      "lineup_efficiency": 0.8219,
+      "bench_mistakes": [
+        {
+          "benched": "Audric Estime",
+          "benched_points": 21.3,
+          "started": "Jordyn Tyson",
+          "started_points": 7.8,
+          "cost": 13.5
+        },
+        {
+          "benched": "Joe Milton",
+          "benched_points": 22.8,
+          "started": "Sam Darnold",
+          "started_points": 16.74,
+          "cost": 6.06
+        },
+        {
+          "benched": "Makai Lemon",
+          "benched_points": 10.4,
+          "started": "Jalen Coker",
+          "started_points": 4.8,
+          "cost": 5.6
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Audric Estime",
+        "benched_pos": "RB",
+        "benched_points": 21.3,
+        "started": "Jordyn Tyson",
+        "started_slot": "FLEX",
+        "started_points": 7.8,
+        "swing": 13.5
+      },
+      "total_after_best_swap": 129.59,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "pos": "QB",
+          "nfl_team": "SEA",
+          "slot": "QB",
+          "points": 16.74,
+          "injury": null
+        },
+        {
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "nfl_team": "CHI",
+          "slot": "RB",
+          "points": 16.5,
+          "injury": null
+        },
+        {
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "pos": "RB",
+          "nfl_team": "GB",
+          "slot": "RB",
+          "points": 17.5,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "8167",
+          "name": "Christian Watson",
+          "pos": "WR",
+          "nfl_team": "GB",
+          "slot": "WR",
+          "points": 17.6,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "pos": "WR",
+          "nfl_team": "CAR",
+          "slot": "WR",
+          "points": 4.8,
+          "injury": null
+        },
+        {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "nfl_team": "LV",
+          "slot": "TE",
+          "points": 20.0,
+          "injury": null
+        },
+        {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "pos": "RB",
+          "nfl_team": "NO",
+          "slot": "FLEX",
+          "points": 14.4,
+          "injury": null
+        },
+        {
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
+          "pos": "WR",
+          "nfl_team": "NO",
+          "slot": "FLEX",
+          "points": 7.8,
+          "injury": null
+        },
+        {
+          "player_id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "nfl_team": "MIN",
+          "slot": "DEF",
+          "points": 0.75,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "pos": "QB",
+          "nfl_team": "PHI",
+          "slot": null,
+          "points": 22.8,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "pos": "RB",
+          "nfl_team": "NO",
+          "slot": null,
+          "points": 21.3,
+          "injury": null
+        },
+        {
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "pos": "QB",
+          "nfl_team": "CLE",
+          "slot": null,
+          "points": 6.52,
+          "injury": null
+        },
+        {
+          "player_id": "13294",
+          "name": "Makai Lemon",
+          "pos": "WR",
+          "nfl_team": "PHI",
+          "slot": null,
+          "points": 10.4,
+          "injury": null
+        },
+        {
+          "player_id": "9482",
+          "name": "Michael Mayer",
+          "pos": "TE",
+          "nfl_team": "LV",
+          "slot": null,
+          "points": 3.8,
+          "injury": null
+        },
+        {
+          "player_id": "9493",
+          "name": "Puka Nacua",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        }
+      ],
+      "all_play_record": "6-5",
+      "week_rank": 6
+    },
+    {
+      "team_id": "7",
+      "team": "LLTM for commish ",
+      "manager": "yogz",
+      "matchup_id": "5",
+      "points": 96.51,
+      "opponent": "#surfordrown",
+      "opponent_id": "1",
+      "opponent_points": 116.09,
+      "result": "L",
+      "margin": 19.58,
+      "top_starter": {
+        "player_id": "7594",
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "nfl_team": "CAR",
+        "slot": "RB",
+        "points": 26.0,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "4993",
+        "name": "Mike Gesicki",
+        "pos": "TE",
+        "nfl_team": "CIN",
+        "slot": "TE",
+        "points": 0.0,
+        "injury": null
+      },
+      "optimal_points": 103.31,
+      "points_left_on_bench": 6.8,
+      "lineup_efficiency": 0.9342,
+      "bench_mistakes": [],
+      "best_legal_swap": null,
+      "total_after_best_swap": 96.51,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "nfl_team": "KC",
+          "slot": "QB",
+          "points": 6.46,
+          "injury": null
+        },
+        {
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl_team": "CAR",
+          "slot": "RB",
+          "points": 26.0,
+          "injury": null
+        },
+        {
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "nfl_team": "WAS",
+          "slot": "RB",
+          "points": 1.4,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "slot": "WR",
+          "points": 15.6,
+          "injury": "Out"
+        },
+        {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "nfl_team": "PHI",
+          "slot": "WR",
+          "points": 19.9,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "pos": "TE",
+          "nfl_team": "CIN",
+          "slot": "TE",
+          "points": 0.0,
+          "injury": null
+        },
+        {
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "nfl_team": "IND",
+          "slot": "FLEX",
+          "points": 9.6,
+          "injury": null
+        },
+        {
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "slot": "FLEX",
+          "points": 15.8,
+          "injury": null
+        },
+        {
+          "player_id": "PHI",
+          "name": "Philadelphia Eagles",
+          "pos": "DEF",
+          "nfl_team": "PHI",
+          "slot": "DEF",
+          "points": 1.75,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "slot": null,
+          "points": 8.2,
+          "injury": null
+        },
+        {
+          "player_id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "nfl_team": "MIA",
+          "slot": null,
+          "points": 3.6,
+          "injury": null
+        },
+        {
+          "player_id": "13417",
+          "name": "De'Zhaun Stribling",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        },
+        {
+          "player_id": "5859",
+          "name": "A.J. Brown",
+          "pos": "WR",
+          "nfl_team": "NE",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        },
+        {
+          "player_id": "6803",
+          "name": "Brandon Aiyuk",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "pos": "RB",
+          "nfl_team": "DET",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        }
+      ],
+      "all_play_record": "1-10",
+      "week_rank": 11
+    },
+    {
+      "team_id": "4",
+      "team": "I want Moore",
+      "manager": "treypaulino",
+      "matchup_id": "None",
+      "points": 149.8,
+      "opponent": null,
+      "opponent_id": null,
+      "opponent_points": null,
+      "result": null,
+      "margin": null,
+      "top_starter": {
+        "player_id": "9221",
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "nfl_team": "DET",
+        "slot": "RB",
+        "points": 30.2,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "10229",
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "nfl_team": "KC",
+        "slot": "WR",
+        "points": 2.7,
+        "injury": null
+      },
+      "optimal_points": 163.5,
+      "points_left_on_bench": 13.7,
+      "lineup_efficiency": 0.9162,
+      "bench_mistakes": [
+        {
+          "benched": "Antonio Williams",
+          "benched_points": 14.6,
+          "started": "Rashee Rice",
+          "started_points": 2.7,
+          "cost": 11.9
+        },
+        {
+          "benched": "Kyle Monangai",
+          "benched_points": 12.9,
+          "started": "Chase Brown",
+          "started_points": 11.1,
+          "cost": 1.8
+        },
+        {
+          "benched": "Keenan Allen",
+          "benched_points": 3.3,
+          "started": "Rashee Rice",
+          "started_points": 2.7,
+          "cost": 0.6
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Antonio Williams",
+        "benched_pos": "WR",
+        "benched_points": 14.6,
+        "started": "Rashee Rice",
+        "started_slot": "WR",
+        "started_points": 2.7,
+        "swing": 11.9
+      },
+      "total_after_best_swap": 161.7,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "nfl_team": "GB",
+          "slot": "QB",
+          "points": 27.3,
+          "injury": null
+        },
+        {
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl_team": "DET",
+          "slot": "RB",
+          "points": 30.2,
+          "injury": null
+        },
+        {
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "nfl_team": "CIN",
+          "slot": "RB",
+          "points": 11.1,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "10229",
+          "name": "Rashee Rice",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "slot": "WR",
+          "points": 2.7,
+          "injury": null
+        },
+        {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "pos": "WR",
+          "nfl_team": "BUF",
+          "slot": "WR",
+          "points": 29.3,
+          "injury": null
+        },
+        {
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
+          "pos": "TE",
+          "nfl_team": "CLE",
+          "slot": "TE",
+          "points": 18.4,
+          "injury": null
+        },
+        {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "slot": "FLEX",
+          "points": 12.4,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "11632",
+          "name": "Malik Nabers",
+          "pos": "WR",
+          "nfl_team": "NYG",
+          "slot": "FLEX",
+          "points": 21.4,
+          "injury": null
+        },
+        {
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
+          "pos": "DEF",
+          "nfl_team": "CIN",
+          "slot": "DEF",
+          "points": -3.0,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10859",
+          "name": "Sam LaPorta",
+          "pos": "TE",
+          "nfl_team": "DET",
+          "slot": null,
+          "points": 6.3,
+          "injury": null
+        },
+        {
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "pos": "RB",
+          "nfl_team": "CHI",
+          "slot": null,
+          "points": 12.9,
+          "injury": null
+        },
+        {
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "slot": null,
+          "points": 14.6,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "slot": null,
+          "points": 3.3,
+          "injury": null
+        },
+        {
+          "player_id": "3163",
+          "name": "Jared Goff",
+          "pos": "QB",
+          "nfl_team": "DET",
+          "slot": null,
+          "points": 6.58,
+          "injury": null
+        }
+      ],
+      "all_play_record": "10-1",
+      "week_rank": 2
+    },
+    {
+      "team_id": "5",
+      "team": "Windsor Terror",
+      "manager": "soneal718",
+      "matchup_id": "None",
+      "points": 103.03,
+      "opponent": null,
+      "opponent_id": null,
+      "opponent_points": null,
+      "result": null,
+      "margin": null,
+      "top_starter": {
+        "player_id": "8151",
+        "name": "Kenneth Walker III",
+        "pos": "RB",
+        "nfl_team": "KC",
+        "slot": "RB",
+        "points": 24.8,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "6786",
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "nfl_team": "DAL",
+        "slot": "WR",
+        "points": 4.1,
+        "injury": null
+      },
+      "optimal_points": 115.83,
+      "points_left_on_bench": 12.8,
+      "lineup_efficiency": 0.8895,
+      "bench_mistakes": [
+        {
+          "benched": "Xavier Restrepo",
+          "benched_points": 14.6,
+          "started": "CeeDee Lamb",
+          "started_points": 4.1,
+          "cost": 10.5
+        },
+        {
+          "benched": "Mack Hollins",
+          "benched_points": 8.2,
+          "started": "CeeDee Lamb",
+          "started_points": 4.1,
+          "cost": 4.1
+        },
+        {
+          "benched": "Xavier Hutchinson",
+          "benched_points": 6.4,
+          "started": "CeeDee Lamb",
+          "started_points": 4.1,
+          "cost": 2.3
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Xavier Restrepo",
+        "benched_pos": "WR",
+        "benched_points": 14.6,
+        "started": "CeeDee Lamb",
+        "started_slot": "WR",
+        "started_points": 4.1,
+        "swing": 10.5
+      },
+      "total_after_best_swap": 113.53,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "pos": "QB",
+          "nfl_team": "WAS",
+          "slot": "QB",
+          "points": 15.78,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
+          "pos": "RB",
+          "nfl_team": "KC",
+          "slot": "RB",
+          "points": 24.8,
+          "injury": null
+        },
+        {
+          "player_id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "nfl_team": "DEN",
+          "slot": "RB",
+          "points": 18.2,
+          "injury": null
+        },
+        {
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "slot": "WR",
+          "points": 4.1,
+          "injury": null
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "pos": "WR",
+          "nfl_team": "JAX",
+          "slot": "WR",
+          "points": 8.3,
+          "injury": null
+        },
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "pos": "TE",
+          "nfl_team": "TB",
+          "slot": "TE",
+          "points": 5.2,
+          "injury": null
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "pos": "RB",
+          "nfl_team": "NYJ",
+          "slot": "FLEX",
+          "points": 5.9,
+          "injury": null
+        },
+        {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "pos": "RB",
+          "nfl_team": "BAL",
+          "slot": "FLEX",
+          "points": 13.0,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "DEN",
+          "name": "Denver Broncos",
+          "pos": "DEF",
+          "nfl_team": "DEN",
+          "slot": "DEF",
+          "points": 7.75,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "10218",
+          "name": "Xavier Hutchinson",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "slot": null,
+          "points": 6.4,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "pos": "TE",
+          "nfl_team": "CHI",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "slot": null,
+          "points": 14.6,
+          "injury": null
+        },
+        {
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "pos": "WR",
+          "nfl_team": "NE",
+          "slot": null,
+          "points": 8.2,
+          "injury": null
+        },
+        {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "nfl_team": "JAX",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "pos": "TE",
+          "nfl_team": "WAS",
+          "slot": null,
+          "points": 1.9,
+          "injury": null
+        }
+      ],
+      "all_play_record": "2-9",
+      "week_rank": 10
+    },
+    {
+      "team_id": "8",
+      "team": "i jus went up in my Price",
+      "manager": "oliverslater",
+      "matchup_id": "None",
+      "points": 87.96,
+      "opponent": null,
+      "opponent_id": null,
+      "opponent_points": null,
+      "result": null,
+      "margin": null,
+      "top_starter": {
+        "player_id": "9756",
+        "name": "Jordan Addison",
+        "pos": "WR",
+        "nfl_team": "MIN",
+        "slot": "WR",
+        "points": 23.6,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "12495",
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "nfl_team": "MIA",
+        "slot": "RB",
+        "points": 0.0,
+        "injury": "Out"
+      },
+      "optimal_points": 115.36,
+      "points_left_on_bench": 27.4,
+      "lineup_efficiency": 0.7625,
+      "bench_mistakes": [
+        {
+          "benched": "Emanuel Wilson",
+          "benched_points": 11.6,
+          "started": "Ollie Gordon II",
+          "started_points": 0.0,
+          "cost": 11.6
+        },
+        {
+          "benched": "Fernando Mendoza",
+          "benched_points": 28.96,
+          "started": "Cam Ward",
+          "started_points": 18.76,
+          "cost": 10.2
+        },
+        {
+          "benched": "Josh Williams",
+          "benched_points": 8.2,
+          "started": "Ollie Gordon II",
+          "started_points": 0.0,
+          "cost": 8.2
+        },
+        {
+          "benched": "Jordan Mason",
+          "benched_points": 3.8,
+          "started": "Ollie Gordon II",
+          "started_points": 0.0,
+          "cost": 3.8
+        },
+        {
+          "benched": "Will Shipley",
+          "benched_points": 1.7,
+          "started": "Ollie Gordon II",
+          "started_points": 0.0,
+          "cost": 1.7
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Emanuel Wilson",
+        "benched_pos": "RB",
+        "benched_points": 11.6,
+        "started": "Ollie Gordon II",
+        "started_slot": "RB",
+        "started_points": 0.0,
+        "swing": 11.6
+      },
+      "total_after_best_swap": 99.56,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "pos": "QB",
+          "nfl_team": "TEN",
+          "slot": "QB",
+          "points": 18.76,
+          "injury": null
+        },
+        {
+          "player_id": "4866",
+          "name": "Saquon Barkley",
+          "pos": "RB",
+          "nfl_team": "PHI",
+          "slot": "RB",
+          "points": 7.6,
+          "injury": "Out"
+        },
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "pos": "RB",
+          "nfl_team": "MIA",
+          "slot": "RB",
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "pos": "WR",
+          "nfl_team": "MIN",
+          "slot": "WR",
+          "points": 23.6,
+          "injury": null
+        },
+        {
+          "player_id": "11620",
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "nfl_team": "CHI",
+          "slot": "WR",
+          "points": 15.2,
+          "injury": null
+        },
+        {
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "nfl_team": "PIT",
+          "slot": "TE",
+          "points": 9.4,
+          "injury": null
+        },
+        {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "nfl_team": "CLE",
+          "slot": "FLEX",
+          "points": 2.6,
+          "injury": null
+        },
+        {
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "pos": "WR",
+          "nfl_team": "LAC",
+          "slot": "FLEX",
+          "points": 4.3,
+          "injury": null
+        },
+        {
+          "player_id": "TB",
+          "name": "Tampa Bay Buccaneers",
+          "pos": "DEF",
+          "nfl_team": "TB",
+          "slot": "DEF",
+          "points": 6.5,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "pos": "RB",
+          "nfl_team": "SEA",
+          "slot": null,
+          "points": 11.6,
+          "injury": null
+        },
+        {
+          "player_id": "11577",
+          "name": "Will Shipley",
+          "pos": "RB",
+          "nfl_team": "PHI",
+          "slot": null,
+          "points": 1.7,
+          "injury": "Questionable"
+        },
+        {
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "pos": "RB",
+          "nfl_team": "TB",
+          "slot": null,
+          "points": 8.2,
+          "injury": null
+        },
+        {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "pos": "QB",
+          "nfl_team": "LV",
+          "slot": null,
+          "points": 28.96,
+          "injury": null
+        },
+        {
+          "player_id": "2133",
+          "name": "Davante Adams",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        },
+        {
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "pos": "RB",
+          "nfl_team": "MIN",
+          "slot": null,
+          "points": 3.8,
+          "injury": null
+        }
+      ],
+      "all_play_record": "0-11",
+      "week_rank": 12
+    },
+    {
+      "team_id": "10",
+      "team": "Fail the Robot Buddha",
+      "manager": "RobotBuddha",
+      "matchup_id": "None",
+      "points": 103.68,
+      "opponent": null,
+      "opponent_id": null,
+      "opponent_points": null,
+      "result": null,
+      "margin": null,
+      "top_starter": {
+        "player_id": "1166",
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "nfl_team": "MIN",
+        "slot": "QB",
+        "points": 20.78,
+        "injury": null
+      },
+      "worst_starter": {
+        "player_id": "9500",
+        "name": "Josh Downs",
+        "pos": "WR",
+        "nfl_team": "KC",
+        "slot": "WR",
+        "points": 1.6,
+        "injury": null
+      },
+      "optimal_points": 108.48,
+      "points_left_on_bench": 4.8,
+      "lineup_efficiency": 0.9558,
+      "bench_mistakes": [
+        {
+          "benched": "Courtland Sutton",
+          "benched_points": 3.6,
+          "started": "Josh Downs",
+          "started_points": 1.6,
+          "cost": 2.0
+        }
+      ],
+      "best_legal_swap": {
+        "benched": "Courtland Sutton",
+        "benched_pos": "WR",
+        "benched_points": 3.6,
+        "started": "Josh Downs",
+        "started_slot": "WR",
+        "started_points": 1.6,
+        "swing": 2.0
+      },
+      "total_after_best_swap": 105.68,
+      "would_have_won": false,
+      "would_have_won_optimal_lineup_only": false,
+      "starters": [
+        {
+          "player_id": "1166",
+          "name": "Kirk Cousins",
+          "pos": "QB",
+          "nfl_team": "MIN",
+          "slot": "QB",
+          "points": 20.78,
+          "injury": null
+        },
+        {
+          "player_id": "12507",
+          "name": "Omarion Hampton",
+          "pos": "RB",
+          "nfl_team": "LAC",
+          "slot": "RB",
+          "points": 8.6,
+          "injury": null
+        },
+        {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "pos": "RB",
+          "nfl_team": "NYG",
+          "slot": "RB",
+          "points": 19.2,
+          "injury": null
+        },
+        {
+          "player_id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR",
+          "nfl_team": "DET",
+          "slot": "WR",
+          "points": 6.4,
+          "injury": "Out"
+        },
+        {
+          "player_id": "9500",
+          "name": "Josh Downs",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "slot": "WR",
+          "points": 1.6,
+          "injury": null
+        },
+        {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "pos": "TE",
+          "nfl_team": "ARI",
+          "slot": "TE",
+          "points": 13.1,
+          "injury": null
+        },
+        {
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "slot": "FLEX",
+          "points": 13.4,
+          "injury": "Doubtful"
+        },
+        {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "pos": "WR",
+          "nfl_team": "SEA",
+          "slot": "FLEX",
+          "points": 16.6,
+          "injury": null
+        },
+        {
+          "player_id": "CHI",
+          "name": "Chicago Bears",
+          "pos": "DEF",
+          "nfl_team": "CHI",
+          "slot": "DEF",
+          "points": 4.0,
+          "injury": null
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "11564",
+          "name": "Drake Maye",
+          "pos": "QB",
+          "nfl_team": "NE",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "2505",
+          "name": "Darren Waller",
+          "pos": "TE",
+          "nfl_team": "CAR",
+          "slot": null,
+          "points": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player_id": "3286",
+          "name": "Demarcus Robinson",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "slot": null,
+          "points": 0.0,
+          "injury": null
+        },
+        {
+          "player_id": "5045",
+          "name": "Courtland Sutton",
+          "pos": "WR",
+          "nfl_team": "DEN",
+          "slot": null,
+          "points": 3.6,
+          "injury": null
+        },
+        {
+          "player_id": "8126",
+          "name": "Wan'Dale Robinson",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "slot": null,
+          "points": 0.0,
+          "injury": "IR"
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "pos": "RB",
+          "nfl_team": "ARI",
+          "slot": null,
+          "points": 6.4,
+          "injury": null
+        }
+      ],
+      "all_play_record": "3-8",
+      "week_rank": 9
+    }
+  ],
+  "facts": {
+    "highest_score": {
+      "team": "T-Mac n CMCheese",
+      "points": 198.7
+    },
+    "lowest_score": {
+      "team": "i jus went up in my Price",
+      "points": 87.96
+    },
+    "average_score": 121.82,
+    "closest_game": {
+      "matchup_id": "3",
+      "winner": "Kindofblue",
+      "winner_points": 124.49,
+      "loser": "Based God",
+      "loser_points": 107.93,
+      "margin": 16.56,
+      "winner_id": "11",
+      "loser_id": "3",
+      "expected_margin": -0.11,
+      "upset_size": 0.11
+    },
+    "biggest_blowout": {
+      "matchup_id": "2",
+      "winner": "T-Mac n CMCheese",
+      "winner_points": 198.7,
+      "loser": "NJIGGAS",
+      "loser_points": 124.93,
+      "margin": 73.77,
+      "winner_id": "6",
+      "loser_id": "9",
+      "expected_margin": -0.06,
+      "upset_size": 0.06
+    },
+    "unluckiest_loss": {
+      "team": "NJIGGAS",
+      "points": 124.93,
+      "opponent": "T-Mac n CMCheese",
+      "opponent_points": 198.7,
+      "would_have_beaten": 8,
+      "of_other_teams": 11
+    },
+    "luckiest_win": {
+      "team": "#surfordrown",
+      "points": 116.09,
+      "opponent": "LLTM for commish ",
+      "opponent_points": 96.51
+    },
+    "biggest_upset": {
+      "winner": "Olave me or Hate me\u2026",
+      "loser": "BaruchAtahAdonai M.",
+      "score": "140.34 to 108.4",
+      "actual_margin": 31.94,
+      "winner_season_avg": 117.77,
+      "loser_season_avg": 137.17,
+      "expected_margin_for_loser": 19.4
+    },
+    "highest_scoring_player": {
+      "player": "Tetairoa McMillan",
+      "pos": "WR",
+      "team": "T-Mac n CMCheese",
+      "points": 34.1
+    },
+    "worst_starter_league_wide": {
+      "player": "Drake London",
+      "pos": "WR",
+      "team": "Kindofblue",
+      "points": 0.0
+    },
+    "top_5_players": [
+      {
+        "player": "Tetairoa McMillan",
+        "pos": "WR",
+        "team": "T-Mac n CMCheese",
+        "points": 34.1
+      },
+      {
+        "player": "Josh Allen",
+        "pos": "QB",
+        "team": "Kindofblue",
+        "points": 33.54
+      },
+      {
+        "player": "Caleb Williams",
+        "pos": "QB",
+        "team": "Olave me or Hate me\u2026",
+        "points": 32.54
+      },
+      {
+        "player": "Bryce Young",
+        "pos": "QB",
+        "team": "T-Mac n CMCheese",
+        "points": 30.5
+      },
+      {
+        "player": "Jahmyr Gibbs",
+        "pos": "RB",
+        "team": "I want Moore",
+        "points": 30.2
+      }
+    ],
+    "biggest_bench_mistake": {
+      "team": "Based God",
+      "benched": "Braelon Allen",
+      "benched_points": 20.6,
+      "started": "Emeka Egbuka",
+      "started_points": 4.1,
+      "cost": 16.5
+    },
+    "would_have_won_with_one_legal_swap": [],
+    "optimal_lineup_only_note": [
+      {
+        "team": "Based God",
+        "scored": 107.93,
+        "optimal": 144.53,
+        "opponent_points": 124.49
+      }
+    ],
+    "bench_legends": [
+      {
+        "team": "Based God",
+        "manager": "juliansryan",
+        "benched": "Braelon Allen",
+        "benched_pos": "RB",
+        "benched_points": 20.6,
+        "started": "Emeka Egbuka",
+        "started_slot": "FLEX",
+        "started_points": 4.1,
+        "swing": 16.5,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "Based God",
+        "manager": "juliansryan",
+        "benched": "Harrison Wallace III",
+        "benched_pos": "WR",
+        "benched_points": 19.4,
+        "started": "Emeka Egbuka",
+        "started_slot": "FLEX",
+        "started_points": 4.1,
+        "swing": 15.3,
+        "is_best_swap_for_team": false,
+        "flipped_the_game": false
+      },
+      {
+        "team": "BaruchAtahAdonai M.",
+        "manager": "jxllokreflo",
+        "benched": "Dak Prescott",
+        "benched_pos": "QB",
+        "benched_points": 28.04,
+        "started": "Anthony Richardson Sr.",
+        "started_slot": "QB",
+        "started_points": 16.4,
+        "swing": 11.64,
+        "is_best_swap_for_team": true,
+        "flipped_the_game": false
+      },
+      {
+        "team": "BaruchAtahAdonai M.",
+        "manager": "jxllokreflo",
+        "benched": "RJ Harvey",
+        "benched_pos": "RB",
+        "benched_points": 11.7,
+        "started": "Carnell Tate",
+        "started_slot": "FLEX",
+        "started_points": 5.1,
+        "swing": 6.6,
+        "is_best_swap_for_team": false,
+        "flipped_the_game": false
+      }
+    ],
+    "least_efficient_lineup": {
+      "team": "Based God",
+      "efficiency": 0.7468
+    },
+    "standings": [
+      {
+        "team_id": "4",
+        "name": "I want Moore",
+        "manager": "treypaulino",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "points_for": 1690.49,
+        "points_against": 1440.11,
+        "games_played": 14,
+        "rank": 1
+      },
+      {
+        "team_id": "9",
+        "name": "NJIGGAS",
+        "manager": "bbasse3267",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 1908.47,
+        "points_against": 1598.45,
+        "games_played": 14,
+        "rank": 2
+      },
+      {
+        "team_id": "11",
+        "name": "Kindofblue",
+        "manager": "tfadp",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "points_for": 1615.49,
+        "points_against": 1504.53,
+        "games_played": 14,
+        "rank": 3
+      },
+      {
+        "team_id": "2",
+        "name": "BaruchAtahAdonai M.",
+        "manager": "jxllokreflo",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "points_for": 1920.4,
+        "points_against": 1593.4,
+        "games_played": 14,
+        "rank": 4
+      },
+      {
+        "team_id": "12",
+        "name": "Olave me or Hate me\u2026",
+        "manager": "zazach",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 1648.74,
+        "points_against": 1536.2,
+        "games_played": 14,
+        "rank": 5
+      },
+      {
+        "team_id": "3",
+        "name": "Based God",
+        "manager": "juliansryan",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "points_for": 1617.04,
+        "points_against": 1695.77,
+        "games_played": 14,
+        "rank": 6
+      },
+      {
+        "team_id": "6",
+        "name": "T-Mac n CMCheese",
+        "manager": "rthd20",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 1907.62,
+        "points_against": 1666.44,
+        "games_played": 14,
+        "rank": 7
+      },
+      {
+        "team_id": "1",
+        "name": "#surfordrown",
+        "manager": "xainshawty",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "points_for": 1618.26,
+        "points_against": 1692.48,
+        "games_played": 14,
+        "rank": 8
+      },
+      {
+        "team_id": "7",
+        "name": "LLTM for commish ",
+        "manager": "yogz",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "points_for": 1577.64,
+        "points_against": 1748.91,
+        "games_played": 14,
+        "rank": 9
+      },
+      {
+        "team_id": "5",
+        "name": "Windsor Terror",
+        "manager": "soneal718",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "points_for": 1614.91,
+        "points_against": 1806.57,
+        "games_played": 14,
+        "rank": 10
+      },
+      {
+        "team_id": "8",
+        "name": "i jus went up in my Price",
+        "manager": "oliverslater",
+        "wins": 3,
+        "losses": 11,
+        "ties": 0,
+        "points_for": 1297.8,
+        "points_against": 1700.47,
+        "games_played": 14,
+        "rank": 11
+      },
+      {
+        "team_id": "10",
+        "name": "Fail the Robot Buddha",
+        "manager": "RobotBuddha",
+        "wins": 2,
+        "losses": 12,
+        "ties": 0,
+        "points_for": 1429.07,
+        "points_against": 1862.6,
+        "games_played": 14,
+        "rank": 12
+      }
+    ],
+    "streaks": [
+      {
+        "team": "Olave me or Hate me\u2026",
+        "streak": "W4",
+        "kind": "W",
+        "length": 4,
+        "results": "WWLLLWLWWLLWWWW"
+      },
+      {
+        "team": "Kindofblue",
+        "streak": "W3",
+        "kind": "W",
+        "length": 3,
+        "results": "WLWWWWWLLWWLWWW"
+      },
+      {
+        "team": "i jus went up in my Price",
+        "streak": "W2",
+        "kind": "W",
+        "length": 2,
+        "results": "LLWLLLLLLLLLWW"
+      },
+      {
+        "team": "#surfordrown",
+        "streak": "W1",
+        "kind": "W",
+        "length": 1,
+        "results": "WLWWLWWWLLLWLLW"
+      },
+      {
+        "team": "T-Mac n CMCheese",
+        "streak": "W1",
+        "kind": "W",
+        "length": 1,
+        "results": "LWLWLLWWWWLLWLW"
+      },
+      {
+        "team": "Fail the Robot Buddha",
+        "streak": "L6",
+        "kind": "L",
+        "length": 6,
+        "results": "LWLLLLLWLLLLLL"
+      },
+      {
+        "team": "LLTM for commish ",
+        "streak": "L3",
+        "kind": "L",
+        "length": 3,
+        "results": "WWLWLLLLLLWWLLL"
+      },
+      {
+        "team": "Windsor Terror",
+        "streak": "L3",
+        "kind": "L",
+        "length": 3,
+        "results": "LLLLWWLLWLWLLL"
+      },
+      {
+        "team": "NJIGGAS",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "LWWLWWWLWWWWLWL"
+      },
+      {
+        "team": "BaruchAtahAdonai M.",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "LLWLWWLWWWWLWWL"
+      },
+      {
+        "team": "Based God",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "WLWWWLWLLWLWLWL"
+      },
+      {
+        "team": "I want Moore",
+        "streak": "L1",
+        "kind": "L",
+        "length": 1,
+        "results": "WWLWWLWWWWWWWL"
+      }
+    ],
+    "record_changes": [],
+    "historical": {
+      "weeks_of_history": 42,
+      "top_score_context": {
+        "team": "T-Mac n CMCheese",
+        "points": 198.7,
+        "all_time_rank": 2,
+        "is_league_record": false,
+        "last_time_higher": {
+          "season": "2024",
+          "week": 14,
+          "team": "Chase-ing Championships",
+          "points": 215.63
+        }
+      },
+      "low_score_context": {
+        "team": "i jus went up in my Price",
+        "points": 87.96,
+        "is_league_low": false,
+        "worse_performances_on_record": 55
+      },
+      "league_history_average": 119.58
+    },
+    "transactions": [
+      {
+        "type": "free_agent",
+        "date": "12/20",
+        "team_ids": [
+          "6"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "11562",
+            "player": "Spencer Rattler",
+            "pos": "QB",
+            "team_id": "6",
+            "team": "T-Mac n CMCheese"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797786737976,
+        "teams": [
+          "T-Mac n CMCheese"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/19",
+        "team_ids": [
+          "6"
+        ],
+        "adds": [
+          {
+            "player_id": "11562",
+            "player": "Spencer Rattler",
+            "pos": "QB",
+            "team_id": "6",
+            "team": "T-Mac n CMCheese"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4147",
+            "player": "Samaje Perine",
+            "pos": "RB",
+            "team_id": "6",
+            "team": "T-Mac n CMCheese"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797728227308,
+        "teams": [
+          "T-Mac n CMCheese"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/19",
+        "team_ids": [
+          "8"
+        ],
+        "adds": [
+          {
+            "player_id": "13346",
+            "player": "Denzel Boston",
+            "pos": "WR",
+            "team_id": "8",
+            "team": "i jus went up in my Price"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12499",
+            "player": "Elic Ayomanor",
+            "pos": "WR",
+            "team_id": "8",
+            "team": "i jus went up in my Price"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797721242441,
+        "teams": [
+          "i jus went up in my Price"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/18",
+        "team_ids": [
+          "9"
+        ],
+        "adds": [
+          {
+            "player_id": "13424",
+            "player": "Seth McGowan",
+            "pos": "RB",
+            "team_id": "9",
+            "team": "NJIGGAS"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "11565",
+            "player": "J.J. McCarthy",
+            "pos": "QB",
+            "team_id": "9",
+            "team": "NJIGGAS"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797617501027,
+        "teams": [
+          "NJIGGAS"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "6"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "13346",
+            "player": "Denzel Boston",
+            "pos": "WR",
+            "team_id": "6",
+            "team": "T-Mac n CMCheese"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797449050859,
+        "teams": [
+          "T-Mac n CMCheese"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "4"
+        ],
+        "adds": [
+          {
+            "player_id": "13301",
+            "player": "Antonio Williams",
+            "pos": "WR",
+            "team_id": "4",
+            "team": "I want Moore"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "BUF",
+            "player": "Buffalo Bills",
+            "pos": "DEF",
+            "team_id": "4",
+            "team": "I want Moore"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797445835582,
+        "teams": [
+          "I want Moore"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "1"
+        ],
+        "adds": [
+          {
+            "player_id": "4943",
+            "player": "Sam Darnold",
+            "pos": "QB",
+            "team_id": "1",
+            "team": "#surfordrown"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "11643",
+            "player": "Jaylen Wright",
+            "pos": "RB",
+            "team_id": "1",
+            "team": "#surfordrown"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797431025018,
+        "teams": [
+          "#surfordrown"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "8"
+        ],
+        "adds": [
+          {
+            "player_id": "12787",
+            "player": "Josh Williams",
+            "pos": "RB",
+            "team_id": "8",
+            "team": "i jus went up in my Price"
+          }
+        ],
+        "drops": [],
+        "faab_bid": null,
+        "ts": 1797427843090,
+        "teams": [
+          "i jus went up in my Price"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "3"
+        ],
+        "adds": [
+          {
+            "player_id": "7694",
+            "player": "Tommy Tremble",
+            "pos": "TE",
+            "team_id": "3",
+            "team": "Based God"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "9484",
+            "player": "Tucker Kraft",
+            "pos": "TE",
+            "team_id": "3",
+            "team": "Based God"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797408718507,
+        "teams": [
+          "Based God"
+        ]
+      },
+      {
+        "type": "free_agent",
+        "date": "12/16",
+        "team_ids": [
+          "3"
+        ],
+        "adds": [
+          {
+            "player_id": "13670",
+            "player": "Harrison Wallace III",
+            "pos": "WR",
+            "team_id": "3",
+            "team": "Based God"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "11625",
+            "player": "Adonai Mitchell",
+            "pos": "WR",
+            "team_id": "3",
+            "team": "Based God"
+          }
+        ],
+        "faab_bid": null,
+        "ts": 1797408610757,
+        "teams": [
+          "Based God"
+        ]
+      }
+    ],
+    "trades": [],
+    "waiver_pickups": {
+      "pickups": [
+        {
+          "player": "Harrison Wallace III",
+          "pos": "WR",
+          "manager": "juliansryan",
+          "team": "Based God",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 19.4
+        },
+        {
+          "player": "Tommy Tremble",
+          "pos": "TE",
+          "manager": "juliansryan",
+          "team": "Based God",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "TE",
+          "points": 17.0
+        },
+        {
+          "player": "Sam Darnold",
+          "pos": "QB",
+          "manager": "xainshawty",
+          "team": "#surfordrown",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "QB",
+          "points": 16.74
+        },
+        {
+          "player": "Antonio Williams",
+          "pos": "WR",
+          "manager": "treypaulino",
+          "team": "I want Moore",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 14.6
+        },
+        {
+          "player": "Seth McGowan",
+          "pos": "RB",
+          "manager": "bbasse3267",
+          "team": "NJIGGAS",
+          "date": "12/18",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "RB",
+          "points": 11.5
+        },
+        {
+          "player": "Josh Williams",
+          "pos": "RB",
+          "manager": "oliverslater",
+          "team": "i jus went up in my Price",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 8.2
+        },
+        {
+          "player": "Denzel Boston",
+          "pos": "WR",
+          "manager": "oliverslater",
+          "team": "i jus went up in my Price",
+          "date": "12/19",
+          "faab_bid": null,
+          "status": "started",
+          "slot": "FLEX",
+          "points": 2.6
+        }
+      ],
+      "added_but_did_not_count": [
+        {
+          "player": "Spencer Rattler",
+          "pos": "QB",
+          "manager": "rthd20",
+          "team": "T-Mac n CMCheese",
+          "date": "12/19",
+          "faab_bid": null,
+          "status": "not on the roster at kickoff",
+          "slot": null,
+          "points": null
+        }
+      ],
+      "best_add": {
+        "player": "Tommy Tremble",
+        "pos": "TE",
+        "manager": "juliansryan",
+        "team": "Based God",
+        "date": "12/16",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "TE",
+        "points": 17.0
+      },
+      "worst_add": {
+        "player": "Denzel Boston",
+        "pos": "WR",
+        "manager": "oliverslater",
+        "team": "i jus went up in my Price",
+        "date": "12/19",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "FLEX",
+        "points": 2.6
+      },
+      "added_and_benched": [
+        {
+          "player": "Harrison Wallace III",
+          "pos": "WR",
+          "manager": "juliansryan",
+          "team": "Based God",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 19.4
+        },
+        {
+          "player": "Antonio Williams",
+          "pos": "WR",
+          "manager": "treypaulino",
+          "team": "I want Moore",
+          "date": "12/16",
+          "faab_bid": null,
+          "status": "benched",
+          "slot": null,
+          "points": 14.6
+        }
+      ]
+    },
+    "match_summaries": [
+      {
+        "winner": "Olave me or Hate me\u2026",
+        "winner_points": 140.34,
+        "loser": "BaruchAtahAdonai M.",
+        "loser_points": 108.4,
+        "margin": 31.94,
+        "tie": false,
+        "winner_top_scorer": {
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "pos": "QB",
+          "nfl_team": "CHI",
+          "slot": "QB",
+          "points": 32.54,
+          "injury": null
+        },
+        "loser_top_scorer": {
+          "player_id": "7564",
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "nfl_team": "CIN",
+          "slot": "WR",
+          "points": 27.1,
+          "injury": null
+        },
+        "winner_def": {
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
+          "pos": "DEF",
+          "nfl_team": "CLE",
+          "slot": "DEF",
+          "points": 3.5,
+          "injury": null
+        }
+      },
+      {
+        "winner": "T-Mac n CMCheese",
+        "winner_points": 198.7,
+        "loser": "NJIGGAS",
+        "loser_points": 124.93,
+        "margin": 73.77,
+        "tie": false,
+        "winner_top_scorer": {
+          "player_id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR",
+          "nfl_team": "CAR",
+          "slot": "WR",
+          "points": 34.1,
+          "injury": null
+        },
+        "loser_top_scorer": {
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "nfl_team": "SF",
+          "slot": "QB",
+          "points": 23.58,
+          "injury": null
+        },
+        "winner_def": {
+          "player_id": "SF",
+          "name": "San Francisco 49ers",
+          "pos": "DEF",
+          "nfl_team": "SF",
+          "slot": "DEF",
+          "points": 8.5,
+          "injury": null
+        }
+      },
+      {
+        "winner": "Kindofblue",
+        "winner_points": 124.49,
+        "loser": "Based God",
+        "loser_points": 107.93,
+        "margin": 16.56,
+        "tie": false,
+        "winner_top_scorer": {
+          "player_id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl_team": "BUF",
+          "slot": "QB",
+          "points": 33.54,
+          "injury": null
+        },
+        "loser_top_scorer": {
+          "player_id": "12519",
+          "name": "Luther Burden III",
+          "pos": "WR",
+          "nfl_team": "CHI",
+          "slot": "WR",
+          "points": 21.2,
+          "injury": null
+        },
+        "winner_def": {
+          "player_id": "WAS",
+          "name": "Washington Commanders",
+          "pos": "DEF",
+          "nfl_team": "WAS",
+          "slot": "DEF",
+          "points": 14.25,
+          "injury": null
+        }
+      },
+      {
+        "winner": "#surfordrown",
+        "winner_points": 116.09,
+        "loser": "LLTM for commish ",
+        "loser_points": 96.51,
+        "margin": 19.58,
+        "tie": false,
+        "winner_top_scorer": {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "nfl_team": "LV",
+          "slot": "TE",
+          "points": 20.0,
+          "injury": null
+        },
+        "loser_top_scorer": {
+          "player_id": "7594",
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl_team": "CAR",
+          "slot": "RB",
+          "points": 26.0,
+          "injury": null
+        },
+        "winner_def": {
+          "player_id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "nfl_team": "MIN",
+          "slot": "DEF",
+          "points": 0.75,
+          "injury": null
+        }
+      }
+    ],
+    "studs_who_failed": {
+      "position_medians": {
+        "QB": 19.77,
+        "RB": 13.65,
+        "WR": 13.9,
+        "TE": 12.15,
+        "DEF": 6.38
+      },
+      "busts": [
+        {
+          "player": "Cincinnati Bengals",
+          "pos": "DEF",
+          "nfl_team": "CIN",
+          "points": -3.0,
+          "team": "I want Moore",
+          "manager": "treypaulino",
+          "position_median": 6.38,
+          "pct_of_median": -47.0,
+          "injury": null
+        },
+        {
+          "player": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "nfl_team": "WAS",
+          "points": 1.4,
+          "team": "LLTM for commish ",
+          "manager": "yogz",
+          "position_median": 13.65,
+          "pct_of_median": 10.3,
+          "injury": "Questionable"
+        },
+        {
+          "player": "Josh Downs",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "points": 1.6,
+          "team": "Fail the Robot Buddha",
+          "manager": "RobotBuddha",
+          "position_median": 13.9,
+          "pct_of_median": 11.5,
+          "injury": null
+        },
+        {
+          "player": "Minnesota Vikings",
+          "pos": "DEF",
+          "nfl_team": "MIN",
+          "points": 0.75,
+          "team": "#surfordrown",
+          "manager": "xainshawty",
+          "position_median": 6.38,
+          "pct_of_median": 11.8,
+          "injury": null
+        },
+        {
+          "player": "Dalton Kincaid",
+          "pos": "TE",
+          "nfl_team": "BUF",
+          "points": 1.6,
+          "team": "Olave me or Hate me\u2026",
+          "manager": "zazach",
+          "position_median": 12.15,
+          "pct_of_median": 13.2,
+          "injury": null
+        },
+        {
+          "player": "Denzel Boston",
+          "pos": "WR",
+          "nfl_team": "CLE",
+          "points": 2.6,
+          "team": "i jus went up in my Price",
+          "manager": "oliverslater",
+          "position_median": 13.9,
+          "pct_of_median": 18.7,
+          "injury": null
+        },
+        {
+          "player": "Rashee Rice",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "points": 2.7,
+          "team": "I want Moore",
+          "manager": "treypaulino",
+          "position_median": 13.9,
+          "pct_of_median": 19.4,
+          "injury": null
+        },
+        {
+          "player": "Philadelphia Eagles",
+          "pos": "DEF",
+          "nfl_team": "PHI",
+          "points": 1.75,
+          "team": "LLTM for commish ",
+          "manager": "yogz",
+          "position_median": 6.38,
+          "pct_of_median": 27.4,
+          "injury": null
+        }
+      ],
+      "started_but_never_played": [
+        {
+          "player": "Drake London",
+          "pos": "WR",
+          "nfl_team": "ATL",
+          "points": 0.0,
+          "team": "Kindofblue",
+          "manager": "tfadp",
+          "position_median": 13.9,
+          "pct_of_median": 0.0,
+          "injury": "Out"
+        },
+        {
+          "player": "Mike Gesicki",
+          "pos": "TE",
+          "nfl_team": "CIN",
+          "points": 0.0,
+          "team": "LLTM for commish ",
+          "manager": "yogz",
+          "position_median": 12.15,
+          "pct_of_median": 0.0,
+          "injury": null
+        },
+        {
+          "player": "Ollie Gordon II",
+          "pos": "RB",
+          "nfl_team": "MIA",
+          "points": 0.0,
+          "team": "i jus went up in my Price",
+          "manager": "oliverslater",
+          "position_median": 13.65,
+          "pct_of_median": 0.0,
+          "injury": "Out"
+        }
+      ]
+    },
+    "call_the_doctor": [
+      {
+        "team": "i jus went up in my Price",
+        "manager": "oliverslater",
+        "points": 87.96,
+        "rank": 12,
+        "of": 12,
+        "result": null,
+        "opponent": null,
+        "opponent_points": null,
+        "record": "3-11",
+        "reasons": [
+          "one of the week's lowest scores",
+          "record (3-11)"
+        ]
+      },
+      {
+        "team": "LLTM for commish ",
+        "manager": "yogz",
+        "points": 96.51,
+        "rank": 11,
+        "of": 12,
+        "result": "L",
+        "opponent": "#surfordrown",
+        "opponent_points": 116.09,
+        "record": "5-9",
+        "reasons": [
+          "one of the week's lowest scores"
+        ]
+      },
+      {
+        "team": "Windsor Terror",
+        "manager": "soneal718",
+        "points": 103.03,
+        "rank": 10,
+        "of": 12,
+        "result": null,
+        "opponent": null,
+        "opponent_points": null,
+        "record": "4-10",
+        "reasons": [
+          "one of the week's lowest scores"
+        ]
+      },
+      {
+        "team": "Fail the Robot Buddha",
+        "manager": "RobotBuddha",
+        "points": 103.68,
+        "rank": 9,
+        "of": 12,
+        "result": null,
+        "opponent": null,
+        "opponent_points": null,
+        "record": "2-12",
+        "reasons": [
+          "record (2-12)"
+        ]
+      }
+    ],
+    "toilet_bowl": {
+      "team": "i jus went up in my Price",
+      "manager": "oliverslater",
+      "points": 87.96
+    },
+    "waiver_wire_genius": [
+      {
+        "player": "Tommy Tremble",
+        "pos": "TE",
+        "manager": "juliansryan",
+        "team": "Based God",
+        "date": "12/16",
+        "faab_bid": null,
+        "status": "started",
+        "slot": "TE",
+        "points": 17.0,
+        "top_3_on_roster": true,
+        "swung_the_game": false,
+        "team_result": "L",
+        "team_margin": 16.56
+      }
+    ],
+    "empty_starting_slots": []
+  },
+  "standings_source": {
+    "weeks_counted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "expected_games": 14,
+    "agrees_with_api": false
+  },
+  "power_rankings": [
+    {
+      "team_id": "6",
+      "team": "T-Mac n CMCheese",
+      "manager": "rthd20",
+      "record": "7-7",
+      "power_score": 76.68,
+      "inputs": {
+        "season_pf": 1907.62,
+        "last2_avg": 167.41,
+        "win_pct": 50.0,
+        "stdev": 25.87,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 97.95,
+        "last2": 100.0,
+        "record": 50.0,
+        "consistency": 0.0
+      },
+      "rank": 1,
+      "display_score": 76.68,
+      "previous_rank": 2,
+      "movement": 1
+    },
+    {
+      "team_id": "9",
+      "team": "NJIGGAS",
+      "manager": "bbasse3267",
+      "record": "10-4",
+      "power_score": 74.6,
+      "inputs": {
+        "season_pf": 1908.47,
+        "last2_avg": 136.66,
+        "win_pct": 71.43,
+        "stdev": 18.56,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 98.08,
+        "last2": 61.3,
+        "record": 71.43,
+        "consistency": 21.83
+      },
+      "rank": 2,
+      "display_score": 74.6,
+      "previous_rank": 3,
+      "movement": 1
+    },
+    {
+      "team_id": "2",
+      "team": "BaruchAtahAdonai M.",
+      "manager": "jxllokreflo",
+      "record": "9-5",
+      "power_score": 68.89,
+      "inputs": {
+        "season_pf": 1920.4,
+        "last2_avg": 128.7,
+        "win_pct": 64.29,
+        "stdev": 25.13,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 100.0,
+        "last2": 51.28,
+        "record": 64.29,
+        "consistency": 0.0
+      },
+      "rank": 3,
+      "display_score": 68.89,
+      "previous_rank": 1,
+      "movement": -2
+    },
+    {
+      "team_id": "4",
+      "team": "I want Moore",
+      "manager": "treypaulino",
+      "record": "11-3",
+      "power_score": 59.79,
+      "inputs": {
+        "season_pf": 1690.49,
+        "last2_avg": 135.37,
+        "win_pct": 78.57,
+        "stdev": 28.17,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 63.07,
+        "last2": 59.67,
+        "record": 78.57,
+        "consistency": 0.0
+      },
+      "rank": 4,
+      "display_score": 59.79,
+      "previous_rank": 6,
+      "movement": 2
+    },
+    {
+      "team_id": "12",
+      "team": "Olave me or Hate me\u2026",
+      "manager": "zazach",
+      "record": "8-6",
+      "power_score": 55.12,
+      "inputs": {
+        "season_pf": 1648.74,
+        "last2_avg": 140.16,
+        "win_pct": 57.14,
+        "stdev": 19.32,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 56.37,
+        "last2": 65.7,
+        "record": 57.14,
+        "consistency": 18.63
+      },
+      "rank": 5,
+      "display_score": 55.12,
+      "previous_rank": 5,
+      "movement": 0
+    },
+    {
+      "team_id": "11",
+      "team": "Kindofblue",
+      "manager": "tfadp",
+      "record": "10-4",
+      "power_score": 53.95,
+      "inputs": {
+        "season_pf": 1615.49,
+        "last2_avg": 137.19,
+        "win_pct": 71.43,
+        "stdev": 23.3,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 51.03,
+        "last2": 61.96,
+        "record": 71.43,
+        "consistency": 1.86
+      },
+      "rank": 6,
+      "display_score": 53.95,
+      "previous_rank": 4,
+      "movement": -2
+    },
+    {
+      "team_id": "3",
+      "team": "Based God",
+      "manager": "juliansryan",
+      "record": "8-6",
+      "power_score": 43.25,
+      "inputs": {
+        "season_pf": 1617.04,
+        "last2_avg": 114.83,
+        "win_pct": 57.14,
+        "stdev": 24.8,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 51.28,
+        "last2": 33.82,
+        "record": 57.14,
+        "consistency": 0.0
+      },
+      "rank": 7,
+      "display_score": 43.25,
+      "previous_rank": 7,
+      "movement": 0
+    },
+    {
+      "team_id": "1",
+      "team": "#surfordrown",
+      "manager": "xainshawty",
+      "record": "7-7",
+      "power_score": 39.9,
+      "inputs": {
+        "season_pf": 1618.26,
+        "last2_avg": 109.6,
+        "win_pct": 50.0,
+        "stdev": 34.81,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 51.47,
+        "last2": 27.24,
+        "record": 50.0,
+        "consistency": 0.0
+      },
+      "rank": 8,
+      "display_score": 39.9,
+      "previous_rank": 8,
+      "movement": 0
+    },
+    {
+      "team_id": "7",
+      "team": "LLTM for commish ",
+      "manager": "yogz",
+      "record": "5-9",
+      "power_score": 33.26,
+      "inputs": {
+        "season_pf": 1577.64,
+        "last2_avg": 105.91,
+        "win_pct": 35.71,
+        "stdev": 22.06,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 44.95,
+        "last2": 22.59,
+        "record": 35.71,
+        "consistency": 7.09
+      },
+      "rank": 9,
+      "display_score": 33.26,
+      "previous_rank": 9,
+      "movement": 0
+    },
+    {
+      "team_id": "5",
+      "team": "Windsor Terror",
+      "manager": "soneal718",
+      "record": "4-10",
+      "power_score": 27.74,
+      "inputs": {
+        "season_pf": 1614.91,
+        "last2_avg": 88.67,
+        "win_pct": 28.57,
+        "stdev": 25.72,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 50.93,
+        "last2": 0.89,
+        "record": 28.57,
+        "consistency": 0.0
+      },
+      "rank": 10,
+      "display_score": 27.74,
+      "previous_rank": 10,
+      "movement": 0
+    },
+    {
+      "team_id": "10",
+      "team": "Fail the Robot Buddha",
+      "manager": "RobotBuddha",
+      "record": "2-12",
+      "power_score": 14.68,
+      "inputs": {
+        "season_pf": 1429.07,
+        "last2_avg": 87.96,
+        "win_pct": 14.29,
+        "stdev": 17.4,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 21.08,
+        "last2": 0.0,
+        "record": 14.29,
+        "consistency": 26.71
+      },
+      "rank": 11,
+      "display_score": 14.68,
+      "previous_rank": 12,
+      "movement": 1
+    },
+    {
+      "team_id": "8",
+      "team": "i jus went up in my Price",
+      "manager": "oliverslater",
+      "record": "3-11",
+      "power_score": 9.81,
+      "inputs": {
+        "season_pf": 1297.8,
+        "last2_avg": 96.78,
+        "win_pct": 21.43,
+        "stdev": 19.77,
+        "league_avg_stdev": 23.74,
+        "weeks_counted": 15
+      },
+      "subscores": {
+        "pf": 0.0,
+        "last2": 11.1,
+        "record": 21.43,
+        "consistency": 16.73
+      },
+      "rank": 12,
+      "display_score": 9.81,
+      "previous_rank": 11,
+      "movement": -1
+    }
+  ],
+  "playoffs": {
+    "playoff_week_start": 15,
+    "playoff_teams": 7,
+    "regular_season_over": true,
+    "in_playoff_weeks": true,
+    "seeds_ok": true,
+    "made_it": [
+      "#1 I want Moore (treypaulino, 11-3)",
+      "#2 NJIGGAS (bbasse3267, 10-4)",
+      "#3 Kindofblue (tfadp, 10-4)",
+      "#4 BaruchAtahAdonai M. (jxllokreflo, 9-5)",
+      "#5 Olave me or Hate me\u2026 (zazach, 8-6)",
+      "#6 Based God (juliansryan, 8-6)",
+      "#7 T-Mac n CMCheese (rthd20, 7-7)"
+    ],
+    "byes": [
+      "#1 I want Moore (treypaulino, 11-3)"
+    ],
+    "missed": [
+      "#surfordrown (xainshawty, 7-7)",
+      "LLTM for commish  (yogz, 5-9)",
+      "Windsor Terror (soneal718, 4-10)",
+      "i jus went up in my Price (oliverslater, 3-11)",
+      "Fail the Robot Buddha (RobotBuddha, 2-12)"
+    ],
+    "first_out": "#surfordrown (xainshawty, 7-7)",
+    "championship": [
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#4 BaruchAtahAdonai M. (jxllokreflo, 9-5)",
+        "t2": "#5 Olave me or Hate me\u2026 (zazach, 8-6)",
+        "winner": null,
+        "score": "108.4 to 140.34",
+        "higher_score": "#5 Olave me or Hate me\u2026 (zazach, 8-6)"
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#2 NJIGGAS (bbasse3267, 10-4)",
+        "t2": "#7 T-Mac n CMCheese (rthd20, 7-7)",
+        "winner": null,
+        "score": "124.93 to 198.7",
+        "higher_score": "#7 T-Mac n CMCheese (rthd20, 7-7)"
+      },
+      {
+        "kind": "winners",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "#3 Kindofblue (tfadp, 10-4)",
+        "t2": "#6 Based God (juliansryan, 8-6)",
+        "winner": null,
+        "score": "124.49 to 107.93",
+        "higher_score": "#3 Kindofblue (tfadp, 10-4)"
+      },
+      {
+        "kind": "winners",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "#1 I want Moore (treypaulino, 11-3)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      }
+    ],
+    "consolation": [
+      {
+        "kind": "losers",
+        "round": 1,
+        "week": 15,
+        "what": null,
+        "t1": "LLTM for commish  (yogz, 5-9)",
+        "t2": "#surfordrown (xainshawty, 7-7)",
+        "winner": null,
+        "score": "96.51 to 116.09",
+        "higher_score": "#surfordrown (xainshawty, 7-7)"
+      },
+      {
+        "kind": "losers",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "Fail the Robot Buddha (RobotBuddha, 2-12)",
+        "t2": "bye",
+        "winner": null,
+        "score": null
+      },
+      {
+        "kind": "losers",
+        "round": 2,
+        "week": 16,
+        "what": null,
+        "t1": "i jus went up in my Price (oliverslater, 3-11)",
+        "t2": "Windsor Terror (soneal718, 4-10)",
+        "winner": null,
+        "score": null
+      }
+    ]
+  },
+  "power_rankings_audit": "PR inputs (weights pf 0.4, last2 0.25, record 0.25, consistency 0.1; pf_mode value, consistency_mode spec)\n  T-Mac n CMCheese: PF 1907.62 -> 97.95 | L2 167.41 -> 100.0 | win% 50.0 | stdev 25.87 -> 0.0 | = 76.68\n  NJIGGAS: PF 1908.47 -> 98.08 | L2 136.66 -> 61.3 | win% 71.43 | stdev 18.56 -> 21.83 | = 74.6\n  BaruchAtahAdonai M.: PF 1920.4 -> 100.0 | L2 128.7 -> 51.28 | win% 64.29 | stdev 25.13 -> 0.0 | = 68.89\n  I want Moore: PF 1690.49 -> 63.07 | L2 135.37 -> 59.67 | win% 78.57 | stdev 28.17 -> 0.0 | = 59.79\n  Olave me or Hate me\u2026: PF 1648.74 -> 56.37 | L2 140.16 -> 65.7 | win% 57.14 | stdev 19.32 -> 18.63 | = 55.12\n  Kindofblue: PF 1615.49 -> 51.03 | L2 137.19 -> 61.96 | win% 71.43 | stdev 23.3 -> 1.86 | = 53.95\n  Based God: PF 1617.04 -> 51.28 | L2 114.83 -> 33.82 | win% 57.14 | stdev 24.8 -> 0.0 | = 43.25\n  #surfordrown: PF 1618.26 -> 51.47 | L2 109.6 -> 27.24 | win% 50.0 | stdev 34.81 -> 0.0 | = 39.9\n  LLTM for commish : PF 1577.64 -> 44.95 | L2 105.91 -> 22.59 | win% 35.71 | stdev 22.06 -> 7.09 | = 33.26\n  Windsor Terror: PF 1614.91 -> 50.93 | L2 88.67 -> 0.89 | win% 28.57 | stdev 25.72 -> 0.0 | = 27.74\n  Fail the Robot Buddha: PF 1429.07 -> 21.08 | L2 87.96 -> 0.0 | win% 14.29 | stdev 17.4 -> 26.71 | = 14.68\n  i jus went up in my Price: PF 1297.8 -> 0.0 | L2 96.78 -> 11.1 | win% 21.43 | stdev 19.77 -> 16.73 | = 9.81",
+  "qc_audit": "QC audit - MOP week 15, 2026\n  games counted: 4\n  max score: 198.7 (T-Mac n CMCheese)\n  min score: 87.96 (i jus went up in my Price)\n  waiver window: the week's own transactions, from the API\n  history: 42 prior weeks\n  check: 12 teams, each exactly once\n  check: 4 games\n  check: winners and margins recomputed\n  check: totals match starter sums\n  check: high 198.7, low 87.96, toilet bowl matches\n  check: bench swaps legal and single; 0 genuine flip(s)\n  check: 12 K/DEF starters counted\n  check: power rankings 1-12, movement nets to zero\n  check: standings computed from weeks 1-14, 14 games each; differs from the live API totals, which is expected when re-running a past week\n  check: every cited number computed here; the model adds no arithmetic"
+}
